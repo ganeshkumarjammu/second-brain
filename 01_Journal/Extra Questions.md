@@ -1,5 +1,7 @@
 All optional. **Open one, copy it, paste it in your daily note.** One a day is plenty. The copy button is in the corner of the box.
 
+👉 means something to do. If it's a task, add it with `Ctrl+Alt+L` → **Task**.
+
 ## 😊 Me
 
 > [!question]- 🏃 My body
@@ -8,7 +10,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 🏃 What did I eat that was good for me?
 >
-> 🏃 How will I sleep better tonight?
+> 👉 When will I move tomorrow?
+>
+> 👉 What time will I sleep tonight?
 > ```
 
 > [!question]- 👀 Getting to know me
@@ -18,6 +22,10 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 > 👀 What made me angry or jealous?
 >
 > 👀 What did I notice about myself?
+>
+> 👉 What will I do more of?
+>
+> 👉 What will I stop doing?
 > ```
 
 > [!question]- 📖 Something new
@@ -26,7 +34,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 📖 What did I learn outside class?
 >
-> 📖 What do I want to learn next?
+> 👉 What will I learn next?
+>
+> 👉 Who will I teach it to?
 > ```
 
 > [!question]- 🤞 My word
@@ -35,7 +45,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 🤞 Was I honest when it was hard?
 >
-> 🤞 What do I need to put right?
+> 👉 What will I put right, and when?
+>
+> 👉 What promise will I keep tomorrow?
 > ```
 
 ## ✅ My work
@@ -46,7 +58,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 🏁 What have I started and not finished?
 >
-> 🏁 What is the last step, and when will I do it?
+> 👉 Which one will I finish first?
+>
+> 👉 What day will it be done?
 > ```
 
 > [!question]- 🙌 Nobody asked me
@@ -55,7 +69,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 🙌 What did I see that needed doing?
 >
-> 🙌 What will I take care of tomorrow?
+> 👉 What will I take care of tomorrow?
+>
+> 👉 Who will I tell that I'm doing it?
 > ```
 
 > [!question]- ⏰ I didn't feel like it
@@ -64,7 +80,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > ⏰ What did I put off?
 >
-> ⏰ When exactly will I do it?
+> 👉 What time will I start it tomorrow?
+>
+> 👉 What will I put away so I can start?
 > ```
 
 > [!question]- 🔎 Check once more
@@ -73,7 +91,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 🔎 What small mistake did I find?
 >
-> 🔎 What would a stranger notice in my work?
+> 👉 What will I check before I hand it in?
+>
+> 👉 Who will I ask to look at it?
 > ```
 
 > [!question]- 💡 Make it simple
@@ -82,7 +102,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 💡 Can I say it in one line?
 >
-> 💡 What is the one thing that matters most?
+> 👉 What one thing will I do first?
+>
+> 👉 What will I leave out?
 > ```
 
 > [!question]- 🔁 Make it easier
@@ -91,7 +113,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 🔁 What makes it slow?
 >
-> 🔁 Can a list or a fixed time do it for me?
+> 👉 What list or fixed time will I set up?
+>
+> 👉 What will I try for one week?
 > ```
 
 ## 👥 Other people
@@ -102,7 +126,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 👋 What do they enjoy?
 >
-> 👋 Who should I call after a long time?
+> 👉 Who will I say hello to tomorrow?
+>
+> 👉 Who will I call this week?
 > ```
 
 > [!question]- 🤝 Someone did better
@@ -111,7 +137,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 🤝 Whose good work did I praise?
 >
-> 🤝 What can I share that will help others?
+> 👉 Who will I help tomorrow, and how?
+>
+> 👉 What will I share with them?
 > ```
 
 > [!question]- 🌟 What people are good at
@@ -120,7 +148,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 🌟 What is a friend really good at?
 >
-> 🌟 Have I told them?
+> 👉 When will I tell them?
+>
+> 👉 What will I ask them to show me?
 > ```
 
 > [!question]- 👂 Talking and listening
@@ -129,7 +159,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 👂 Did they understand me?
 >
-> 👂 What could I say more simply?
+> 👉 What will I ask before I answer?
+>
+> 👉 What will I say more simply?
 > ```
 
 > [!question]- 👥 Working together
@@ -139,6 +171,10 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 > 👥 Whose idea was better than mine?
 >
 > 👥 Who was left out?
+>
+> 👉 Who will I ask to join?
+>
+> 👉 Which part will I take?
 > ```
 
 > [!question]- 💛 Someone's hard day
@@ -147,7 +183,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 💛 How did they feel?
 >
-> 💛 What did I do for them?
+> 👉 What will I do for them?
+>
+> 👉 When will I ask how they are?
 > ```
 
 > [!question]- 🪞 I do it first
@@ -156,7 +194,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 🪞 Do I do what I tell others to do?
 >
-> 🪞 Who learns from how I behave?
+> 👉 What will I do first, before I ask others?
+>
+> 👉 Which good habit will I show them?
 > ```
 
 ## 🌧️ Hard days
@@ -169,7 +209,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 🧩 What are three ways to fix it?
 >
-> 🧩 What is the smallest first step?
+> 👉 Which way will I try first?
+>
+> 👉 What is the smallest first step?
 > ```
 
 > [!question]- 🌊 Plans changed
@@ -179,6 +221,10 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 > 🌊 How did I handle it?
 >
 > 🌊 What good can come from it?
+>
+> 👉 What is my new plan?
+>
+> 👉 What will I do first?
 > ```
 
 > [!question]- 💬 Someone corrected me
@@ -187,7 +233,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 💬 Which part is true?
 >
-> 💬 What will I do differently?
+> 👉 What will I do differently tomorrow?
+>
+> 👉 When will I ask them if it got better?
 > ```
 
 > [!question]- 🩹 Words that hurt
@@ -196,7 +244,9 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 🩹 Will it matter in a year?
 >
-> 🩹 How will I use it to get better?
+> 👉 What will I get better at because of it?
+>
+> 👉 What will I do instead of answering back?
 > ```
 
 > [!question]- 🍃 Big feelings
@@ -205,7 +255,11 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 🍃 What started it?
 >
-> 🍃 What is not in my hands? What is?
+> 🍃 What is not in my hands?
+>
+> 👉 What will I do about the part that is?
+>
+> 👉 What will I do to calm down?
 > ```
 
 ## 🧭 Looking ahead
@@ -216,14 +270,18 @@ All optional. **Open one, copy it, paste it in your daily note.** One a day is p
 >
 > 🔀 Why did I choose it?
 >
-> 🔀 What did I forget to check first?
+> 👉 What will I check before I choose next time?
+>
+> 👉 Who will I ask first?
 > ```
 
 > [!question]- 🌱 Three years from now
 > ```text
 > 🌱 What did I do today that will still matter?
 >
-> 🌱 What small thing should I start now?
->
 > 🌱 What feels good today but costs me later?
+>
+> 👉 What small thing will I start this week?
+>
+> 👉 What will I do every day for it?
 > ```
