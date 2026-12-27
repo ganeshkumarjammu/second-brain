@@ -29,7 +29,7 @@ tags: [journal/daily]
 
 ## 🌙 End of the day
 **🌟 What went well or worked today?**
-**😊 Who and what made my day better?**
+**😊 Who or what made my day better?**
 
 
 **🔧 What didn't go well or didn't work today?**
