@@ -3,50 +3,71 @@ type: dashboard
 tags: [meta/dashboard]
 ---
 
-# 📚 Reading Dashboard
+# 📚 Reading
 
-## 📖 Currently reading
-```dataview
-TABLE WITHOUT ID file.link AS "Title", author AS "Author", started AS "Started"
-FROM "04_Resources/Books"
-WHERE status = "reading"
+## Reading now
+```base
+filters:
+  and:
+    - 'file.inFolder("04_Resources/Books")'
+    - 'status == "reading"'
+views:
+  - type: table
+    name: Books
+    order:
+      - file.name
+      - author
+      - started
 ```
 
-## ✅ Finished
-```dataview
-TABLE WITHOUT ID file.link AS "Title", author AS "Author", finished AS "Finished", rating AS "★"
-FROM "04_Resources/Books"
-WHERE status = "finished"
-SORT finished DESC
+## Finished
+```base
+filters:
+  and:
+    - 'file.inFolder("04_Resources/Books")'
+    - 'status == "finished"'
+views:
+  - type: table
+    name: Books
+    order:
+      - file.name
+      - author
+      - finished
+      - rating
 ```
 
-## 📥 To read
-```dataview
-TABLE WITHOUT ID file.link AS "Title", author AS "Author", area AS "Area"
-FROM "04_Resources/Books"
-WHERE status = "to-read"
+## To read
+```base
+filters:
+  and:
+    - 'file.inFolder("04_Resources/Books")'
+    - 'status == "to-read"'
+views:
+  - type: table
+    name: Books
+    order:
+      - file.name
+      - author
+      - area
 ```
 
-## 🗞 Articles
-```dataview
-TABLE WITHOUT ID file.link AS "Article", author AS "Author", file.cday AS "Saved"
-FROM "04_Resources/Articles"
-SORT file.cday DESC
-LIMIT 25
-```
-
-## 🎧 Videos & podcasts
-```dataview
-LIST
-FROM "04_Resources/Videos-and-Podcasts"
-SORT file.cday DESC
-LIMIT 20
-```
-
-## 🎓 Courses
-```dataview
-TABLE WITHOUT ID file.link AS "Course", status AS "Status"
-FROM "04_Resources/Courses"
+## Articles, videos and courses
+```base
+filters:
+  and:
+    - 'file.inFolder("04_Resources/Articles") || file.inFolder("04_Resources/Videos-and-Podcasts") || file.inFolder("04_Resources/Courses")'
+    - '!file.name.startsWith("_About")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - author
+      - file.folder
+    sort:
+      - property: file.ctime
+        direction: DESC
+    limit: 25
 ```
 
 ---

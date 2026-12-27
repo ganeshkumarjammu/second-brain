@@ -5,43 +5,35 @@ tags: [meta/dashboard]
 
 # 🔁 Review Hub
 
-The system only works if you close the loop. This page is the loop.
+| How often | Time | Do |
+| --- | --- | --- |
+| Every evening | 5 min | **Yukti → Plan tomorrow** |
+| Every week | 30 min | **Yukti → Review**, then a weekly note from `T - Weekly Review` |
+| Every month | 60 min | A monthly note from `T - Monthly Review` |
+| Every 3 months | 2 hours | The checklist below |
+| Every year | Half a day | A yearly note from `T - Yearly Review` |
 
-| Cadence | Time | Purpose |
-|---|---|---|
-| Daily | 10 min | Steer |
-| Weekly | 30 min | Clear + correct |
-| Monthly | 60 min | Audit + rebalance |
-| Quarterly | 2 hr | Re-aim |
-| Yearly | half day | Redefine |
-
----
-
-## 📅 Recent dailies
-```dataview
-TABLE WITHOUT ID file.link AS "Day", mood AS "Mood", energy AS "Energy"
-FROM "01_Journal/Daily"
-SORT file.name DESC
-LIMIT 10
+## My reviews
+```base
+filters:
+  and:
+    - 'file.inFolder("01_Journal/Weekly") || file.inFolder("01_Journal/Monthly") || file.inFolder("01_Journal/Yearly")'
+    - '!file.name.startsWith("_About")'
+views:
+  - type: table
+    name: Reviews
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.name
+        direction: DESC
+    limit: 12
 ```
 
-## 🗓 Weekly reviews
-```dataview
-LIST
-FROM "01_Journal/Weekly"
-SORT file.name DESC
-LIMIT 8
+## My routines this year
+```yukti-year
 ```
-
-## 🌙 Monthly reviews
-```dataview
-LIST
-FROM "01_Journal/Monthly"
-SORT file.name DESC
-LIMIT 12
-```
-
----
 
 ## 🧾 Quarterly review checklist
 - [ ] Read the last 3 monthly reviews back to back — what pattern repeats?

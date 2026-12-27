@@ -59,7 +59,21 @@ review-cadence: quarterly
 Weeks lived: ____ / ~4,000
 > Not morbid. Clarifying. Most things you're anxious about won't matter in a month.
 
-## 📝 Notes in this area
-```dataview
-LIST FROM #area/self SORT file.mtime DESC LIMIT 20
+## 📝 Notes and projects in this area
+```base
+filters:
+  and:
+    - 'file.hasLink(this.file) || file.hasTag("area/self")'
+    - 'file.name != this.file.name'
+    - '!file.inFolder("08_Meta")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 20
 ```

@@ -1,6 +1,6 @@
 ---
 type: literature
-created: <% tp.date.now("YYYY-MM-DD") %>
+created: "{{date:YYYY-MM-DD}}"
 source-type: article
 author:
 url:
@@ -10,7 +10,7 @@ rating:
 tags: [type/literature]
 ---
 
-# <% tp.file.title %>
+# {{title}}
 
 **Author:** 
 **Link:** 

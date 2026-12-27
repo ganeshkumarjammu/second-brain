@@ -23,6 +23,8 @@ review-cadence: weekly
 
 
 ## 🔁 Habits
+*To tick these off and see your days in a row, add them as routines: **Yukti → Today → Add routine**.*
+
 | Habit | Cue | Frequency | Streak |
 |---|---|---|---|
 | Sleep by 11pm |  | daily |  |
@@ -47,14 +49,23 @@ review-cadence: weekly
 |---|---|---|
 |  |  |  |
 
-## 🚀 Projects
-```dataview
-LIST FROM "03_Projects" WHERE contains(string(area), "Health") AND status = "active"
-```
-
-## 📝 Notes in this area
-```dataview
-LIST FROM #area/health SORT file.mtime DESC LIMIT 20
+## 📝 Notes and projects in this area
+```base
+filters:
+  and:
+    - 'file.hasLink(this.file) || file.hasTag("area/health")'
+    - 'file.name != this.file.name'
+    - '!file.inFolder("08_Meta")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 20
 ```
 
 ## 🪞 Review prompts

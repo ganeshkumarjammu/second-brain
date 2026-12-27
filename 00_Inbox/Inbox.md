@@ -10,7 +10,7 @@ Empty this to zero every week. Non-negotiable — an inbox that's never emptied 
 
 ## Quick capture
 <!-- Dump lines here. Process during the weekly review. -->
-<!-- If the line is an idea, prefix it with #idea so it reaches the Home dashboard. -->
+<!-- If the line is an idea, start it with #idea so it shows up on the Home page. -->
 - 
 
 ---
@@ -20,7 +20,7 @@ For each item ask: **what is this, and what do I do with it?**
 
 | It is... | Send it to |
 |---|---|
-| A task | today's Daily Note or a Project |
+| A task | [[Tasks Inbox]], or its project in `03_Projects` |
 | A commitment with an end date | `03_Projects` |
 | An ongoing responsibility | `02_Areas` |
 | Notes about a source | `05_Notes/Literature` |
@@ -32,11 +32,3 @@ For each item ask: **what is this, and what do I do with it?**
 | No longer relevant | delete — genuinely, delete it |
 
 **Default to delete.** Most captured things are not worth keeping. A vault of 200 useful notes beats one of 5,000 unread ones.
-
-## Loose files sitting in the Inbox folder
-```dataview
-LIST
-FROM "00_Inbox"
-WHERE file.name != "Inbox"
-SORT file.ctime ASC
-```

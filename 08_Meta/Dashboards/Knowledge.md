@@ -3,84 +3,98 @@ type: dashboard
 tags: [meta/dashboard]
 ---
 
-# 🧠 Knowledge Dashboard
+# 🧠 Knowledge
 
-Where raw input becomes actual understanding.
+`Capture → Fleeting → Literature → Permanent → Use it`
 
-## The pipeline
-`Capture → Fleeting → Literature → Permanent → Expressed`
+## Fleeting: decide within a week
+```base
+filters:
+  and:
+    - 'file.inFolder("05_Notes/Fleeting")'
+    - '!file.name.startsWith("_About")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - file.ctime
+    sort:
+      - property: file.ctime
+        direction: ASC
+```
 
-| Stage | Count |
-|---|---|
-| Fleeting | `$= dv.pages('"05_Notes/Fleeting"').length` |
-| Literature | `$= dv.pages('"05_Notes/Literature"').length` |
-| Permanent | `$= dv.pages('"05_Notes/Permanent"').length` |
-| Questions | `$= dv.pages('"05_Notes/Questions"').length` |
+## Literature: notes about a source
+```base
+filters:
+  and:
+    - 'file.inFolder("05_Notes/Literature")'
+    - '!file.name.startsWith("_About")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - author
+      - area
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 20
+```
 
-*(Inline JS counts require Dataview's "Enable JavaScript Queries" + "Enable Inline JavaScript Queries" settings.)*
+## Permanent: ideas in my own words
+```base
+filters:
+  and:
+    - 'file.inFolder("05_Notes/Permanent")'
+    - '!file.name.startsWith("_About")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - area
+      - confidence
+    sort:
+      - property: file.mtime
+        direction: DESC
+```
+
+## Open questions
+```base
+filters:
+  and:
+    - 'file.inFolder("05_Notes/Questions")'
+    - '!file.name.startsWith("_About")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - area
+      - status
+    sort:
+      - property: status
+        direction: DESC
+```
+
+## Mental models
+```base
+filters:
+  and:
+    - 'file.inFolder("04_Resources/Mental-Models")'
+    - '!file.name.startsWith("_About")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
+```
 
 ---
 
-## 🌱 Fleeting — needs processing
-```dataview
-LIST
-FROM "05_Notes/Fleeting"
-SORT file.cday ASC
-```
-
-## 📖 Literature notes
-```dataview
-TABLE WITHOUT ID file.link AS "Note", author AS "Author", area AS "Area"
-FROM "05_Notes/Literature"
-SORT file.mtime DESC
-LIMIT 20
-```
-
-## 💎 Permanent notes
-```dataview
-TABLE WITHOUT ID file.link AS "Idea", area AS "Area", confidence AS "Confidence"
-FROM "05_Notes/Permanent"
-SORT file.mtime DESC
-```
-
-## 🔗 Most-connected ideas (your hubs)
-```dataview
-TABLE WITHOUT ID file.link AS "Note", length(file.inlinks) AS "Backlinks"
-FROM "05_Notes/Permanent"
-SORT length(file.inlinks) DESC
-LIMIT 10
-```
-
-## 🕳 Weakly connected — go link these
-```dataview
-TABLE WITHOUT ID file.link AS "Note", length(file.outlinks) AS "Links out"
-FROM "05_Notes/Permanent"
-WHERE length(file.outlinks) < 2
-SORT file.mtime DESC
-```
-
-## ❓ Open questions
-```dataview
-TABLE WITHOUT ID file.link AS "Question", area AS "Area", status AS "Status"
-FROM "05_Notes/Questions"
-SORT status ASC
-```
-
-## 🧩 Mental models
-```dataview
-LIST
-FROM "04_Resources/Mental-Models"
-SORT file.name ASC
-```
-
----
-
-## 🎲 Serendipity — pick a random old note and reread it
-```dataview
-LIST
-FROM "05_Notes/Permanent"
-WHERE file.mtime <= date(today) - dur(30 days)
-SORT file.mtime ASC
-LIMIT 3
-```
-> Rereading old notes is not nostalgia. It's how you notice that two ideas you learned months apart are actually the same idea.
+> Once a week, open an old permanent note and link it to a new one. That's how you notice that two ideas you learned months apart are the same idea.

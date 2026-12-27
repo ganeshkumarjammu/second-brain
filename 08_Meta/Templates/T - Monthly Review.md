@@ -1,12 +1,11 @@
 ---
 type: monthly
-month: <% tp.date.now("YYYY-MM") %>
+month: "{{date:YYYY-MM}}"
+tasks: false
 tags: [journal/monthly]
 ---
 
-# <% tp.date.now("MMMM YYYY") %>
-
-← [[<% tp.date.now("YYYY-MM", "P-1M") %>]] | [[<% tp.date.now("YYYY") %>|Year]] | [[<% tp.date.now("YYYY-MM", "P1M") %>]] →
+# {{date:MMMM YYYY}}
 
 ## 📖 The month in one paragraph
 
@@ -34,11 +33,21 @@ tags: [journal/monthly]
 **Skill measurably better than last month:**
 
 ## 🔗 Permanent notes written
-```dataview
-LIST
-FROM "05_Notes/Permanent"
-WHERE file.cday >= date(today) - dur(30 days)
-SORT file.cday DESC
+```base
+filters:
+  and:
+    - 'file.inFolder("05_Notes/Permanent")'
+    - '!file.name.startsWith("_About")'
+    - 'file.ctime > now() - "30 days"'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - area
+    sort:
+      - property: file.ctime
+        direction: DESC
 ```
 
 ## 🩺 Area audit

@@ -1,10 +1,11 @@
 ---
 type: yearly
-year: <% tp.date.now("YYYY") %>
+year: "{{date:YYYY}}"
+tasks: false
 tags: [journal/yearly]
 ---
 
-# <% tp.date.now("YYYY") %>
+# {{date:YYYY}}
 
 ## 🧭 Theme of the year
 

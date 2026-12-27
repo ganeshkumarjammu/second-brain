@@ -38,10 +38,21 @@ review-cadence: monthly
 |  |  |  |
 
 ## 👤 All people notes
-```dataview
-TABLE WITHOUT ID file.link AS "Person", relationship AS "Relationship", last-contact AS "Last contact"
-FROM "06_People"
-SORT last-contact ASC
+```base
+filters:
+  and:
+    - 'file.inFolder("06_People")'
+    - '!file.name.startsWith("_About")'
+views:
+  - type: table
+    name: People
+    order:
+      - file.name
+      - relationship
+      - last-contact
+    sort:
+      - property: last-contact
+        direction: ASC
 ```
 
 ## 🪞 Review prompts
@@ -51,7 +62,21 @@ SORT last-contact ASC
 - When did I last reach out to someone with no agenda?
 - Am I a person others would want in *their* inner circle?
 
-## 📝 Notes in this area
-```dataview
-LIST FROM #area/relationships SORT file.mtime DESC LIMIT 20
+## 📝 Notes and projects in this area
+```base
+filters:
+  and:
+    - 'file.hasLink(this.file) || file.hasTag("area/relationships")'
+    - 'file.name != this.file.name'
+    - '!file.inFolder("08_Meta")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 20
 ```

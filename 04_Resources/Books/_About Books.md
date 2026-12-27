@@ -1,1 +1,1 @@
-One note per book, template `T - Book Note`. Set frontmatter `status` to to-read / reading / finished so the Reading dashboard picks it up. No note, no read.
+One note per book, template `T - Book Note`. Set `status` to `to-read`, `reading` or `finished`, and the Reading page picks it up.

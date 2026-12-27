@@ -1,12 +1,12 @@
 ---
 type: question
-created: <% tp.date.now("YYYY-MM-DD") %>
+created: "{{date:YYYY-MM-DD}}"
 status: open
 area:
 tags: [type/question]
 ---
 
-# ❓ <% tp.file.title %>
+# ❓ {{title}}
 
 ## The question, sharpened
 <!-- Vague questions get vague answers. Make it answerable. -->
@@ -30,7 +30,7 @@ tags: [type/question]
 
 ## Current best answer
 <!-- Update this over time. Date each revision. -->
-**<% tp.date.now("YYYY-MM-DD") %>:**
+**{{date:YYYY-MM-DD}}:**
 
 ## Related
 - [[ ]]

@@ -1,12 +1,13 @@
 ---
 type: skill
-created: <% tp.date.now("YYYY-MM-DD") %>
+created: "{{date:YYYY-MM-DD}}"
 level: beginner
 area: Skills-and-Craft
+tasks: false
 tags: [type/skill]
 ---
 
-# 🛠 <% tp.file.title %>
+# 🛠 {{title}}
 
 ## Why this skill
 **What it unlocks:**
@@ -33,7 +34,7 @@ tags: [type/skill]
 ## Practice log
 | Date | Time | What I practiced | What was hard |
 |---|---|---|---|
-| <% tp.date.now("YYYY-MM-DD") %> |  |  |  |
+| {{date:YYYY-MM-DD}} |  |  |  |
 
 ## Things I got wrong (and the correction)
 - 
@@ -43,4 +44,3 @@ tags: [type/skill]
 
 ## Teach-back
 <!-- Explain the core of this skill to a smart 12-year-old. If you can't, you don't have it yet. -->
-

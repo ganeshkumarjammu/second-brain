@@ -1,66 +1,42 @@
 ---
 type: meta
+tasks: false
 tags: [meta]
 ---
 
-# 🗓 First 30 Days — how to make this stick
+# 🗓 First 30 days
 
-Most vaults die in week two, not because the structure was wrong but because someone tried to do all of it on day one. Do this instead.
+Don't use everything on day one. Add one habit a week.
 
-## Week 1 — capture only
-Goal: build the reflex of writing things down. Nothing else.
+## Week 1: write and tick
+- [ ] Turn on the two plugins and open Yukti
+- [ ] Keep 2 or 3 projects and delete the other examples
+- [ ] Log something with `Ctrl+Alt+L` every day, even one line
+- [ ] Finish one task a day from **Today**
 
-- [ ] Install Obsidian, open this folder as a vault
-- [ ] Install **Templater**, **Dataview**, **Calendar**, **Periodic Notes**
-- [ ] Set the settings listed in [[START-HERE]]
-- [ ] Write a Daily Note every day. Even three lines counts.
-- [ ] Throw everything into `00_Inbox` without organizing
-- [ ] Do **not** reorganize folders this week
+**Done well = 5 daily notes.**
 
-**Success = 5 daily notes.** Nothing more.
+## Week 2: plan
+- [ ] Press **Plan tomorrow** every evening
+- [ ] Add one routine of 5 minutes
+- [ ] Do the first weekly review: 30 minutes on Sunday
 
-## Week 2 — process
-- [ ] Do your first Weekly Review (30 min, Sunday)
-- [ ] Empty the Inbox to zero
-- [ ] Write your first 3 Literature notes from whatever you're reading
-- [ ] Fill in 3 Area notes — just "current state" and "the standard"
+**Done well = an empty inbox once.**
 
-**Success = Inbox at zero once.**
+## Week 3: learn
+- [ ] Write 3 notes about something you read or watched
+- [ ] Turn the best one into a permanent note, in your own words
+- [ ] Write down 3 questions you want to answer
 
-## Week 3 — distill
-- [ ] Write 5 Permanent notes, each in your own words, each linked to 2 others
-- [ ] Create 1 project note for something you're actually doing
-- [ ] Add 3 people to `06_People`
-- [ ] Write 3 open Questions
+**Done well = one note that makes sense without its source.**
 
-**Success = 5 Permanent notes that make sense without their source.**
+## Week 4: look back
+- [ ] Do the monthly review
+- [ ] Use your notes for one real thing: a post, a decision, an explanation
+- [ ] Delete the folders and templates you never opened
 
-## Week 4 — express + review
-- [ ] Do the Monthly Review
-- [ ] Produce **one thing** out of your notes: a post, a summary, a decision, a taught explanation
-- [ ] Prune: delete notes that aren't earning their space
-- [ ] Adjust the system — remove anything you didn't use even once
-
-**Success = one output that came from the vault.**
-
----
-
-## Rules for staying alive past day 30
-
-1. **Lower the bar on bad days.** A one-line daily note keeps the streak; a skipped day kills it.
-2. **Never reorganize instead of writing.** Folder-fiddling is procrastination wearing a productivity costume.
-3. **Delete aggressively.** Value comes from density, not volume.
-4. **If a template annoys you, cut sections out of it.** These are yours now.
-5. **The weekly review is the keystone.** If you keep exactly one habit, keep that one.
-
-## What "getting smarter" actually looks like here
-
-It's not the note count. It's these, measured monthly:
-
-- Can I explain more things clearly than last month?
-- Have I changed my mind about anything, with reasons?
-- Do I ask sharper questions?
-- Did I *use* a note I wrote months ago?
-- Did I produce something someone else found valuable?
-
-If those trend up, the system works. If only the note count trends up, you're hoarding — go back to [[How to Take Smart Notes]].
+## To keep it going
+1. **On a bad day, write one line.** That's enough.
+2. **Don't rearrange folders instead of working.**
+3. **Delete a lot.** Few good notes beat many unread ones.
+4. **Keep the weekly review.** If you keep only one habit, keep that one.

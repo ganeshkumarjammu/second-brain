@@ -58,7 +58,21 @@ review-cadence: monthly
 - If income dropped 40% tomorrow, how long could I last?
 - Am I optimizing pennies while ignoring the big three (housing, transport, income)?
 
-## 📝 Notes in this area
-```dataview
-LIST FROM #area/money SORT file.mtime DESC LIMIT 20
+## 📝 Notes and projects in this area
+```base
+filters:
+  and:
+    - 'file.hasLink(this.file) || file.hasTag("area/money")'
+    - 'file.name != this.file.name'
+    - '!file.inFolder("08_Meta")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 20
 ```

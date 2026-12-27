@@ -1,1 +1,1 @@
-Images, PDFs, and files. Set Obsidian: Settings > Files and Links > Default location for new attachments > this folder.
+Pictures, PDFs and other files. Anything you paste into a note is saved here.

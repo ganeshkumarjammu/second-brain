@@ -51,7 +51,21 @@ review-cadence: monthly
 - What do I own that I haven't used in a year?
 - Is there anything broken I've normalized living with?
 
-## 📝 Notes in this area
-```dataview
-LIST FROM #area/home SORT file.mtime DESC LIMIT 20
+## 📝 Notes and projects in this area
+```base
+filters:
+  and:
+    - 'file.hasLink(this.file) || file.hasTag("area/home")'
+    - 'file.name != this.file.name'
+    - '!file.inFolder("08_Meta")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 20
 ```

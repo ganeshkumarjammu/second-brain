@@ -59,7 +59,21 @@ Every time something annoys you twice, log it. Fix the ones that repeat.
 - What am I tracking that I never look at? Stop tracking it.
 - Is my system too heavy to survive a bad week? If yes, simplify it now.
 
-## 📝 Notes in this area
-```dataview
-LIST FROM #area/systems SORT file.mtime DESC LIMIT 20
+## 📝 Notes and projects in this area
+```base
+filters:
+  and:
+    - 'file.hasLink(this.file) || file.hasTag("area/systems")'
+    - 'file.name != this.file.name'
+    - '!file.inFolder("08_Meta")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 20
 ```

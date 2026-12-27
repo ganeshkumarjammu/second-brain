@@ -1,114 +1,77 @@
 ---
 type: dashboard
 tags: [meta/dashboard]
-cssclasses: [dashboard]
 ---
 
 # 🏠 Home
 
-> [!tip] Pin this note (right-click the tab → Pin) and make it your startup note.
-> Settings → Appearance won't do it — use the **Homepage** community plugin, or just pin.
+> [!tip] Keep this page open: right-click its tab → **Pin**.
 
-## 🚦 Quick capture
-```button
-```
-- ➕ [[Inbox|Open Inbox]]
-- 📅 Today's note → `Ctrl+P` "Daily notes: Open today"
+## Today
+| I want to… | Do this |
+| --- | --- |
+| See what to do now | The board icon on the left → **Today** |
+| Write down what I did | `Ctrl+Alt+L` |
+| Time something | `Ctrl+Alt+F` |
+| Open today's note | The calendar icon on the left, or `Ctrl+P` → *Open today's daily note* |
+| Save a thought for later | [[Inbox]] |
 
----
-
-## 🔥 Inbox — process to zero weekly
-```dataview
-LIST
-FROM "00_Inbox"
-SORT file.ctime ASC
-```
-
-## 🚀 Active projects
-```dataview
-TABLE WITHOUT ID
-  file.link AS "Project",
-  area AS "Area",
-  deadline AS "Due",
-  priority AS "Priority"
-FROM "03_Projects"
-WHERE status = "active"
-SORT deadline ASC
-```
-
-## ⏭️ Next actions across all projects
-```dataview
-TASK
-FROM "03_Projects"
-WHERE !completed
-GROUP BY file.link
+## Projects
+```base
+filters:
+  and:
+    - 'file.inFolder("03_Projects")'
+    - 'type == "project"'
+views:
+  - type: table
+    name: Projects
+    order:
+      - file.name
+      - area
+      - deadline
+      - status
+    sort:
+      - property: deadline
+        direction: ASC
 ```
 
-## 📋 Loose tasks — daily notes, areas, inbox
-<!-- tasks that don't belong to a project. if this list grows past ~15, you're capturing more than you're doing -->
-```dataview
-TASK
-FROM "01_Journal" OR "02_Areas" OR "00_Inbox"
-WHERE !completed
-SORT file.cday DESC
+## Ideas
+```query
+tag:#idea -path:08_Meta -file:Inbox
 ```
 
-## 💡 All ideas — every `#idea` ever captured
-<!-- write ideas as: - #idea the thing. review these monthly: promote, or delete -->
-```dataview
-LIST
-FROM #idea
-SORT file.cday DESC
-LIMIT 50
+## Areas of life
+```base
+filters:
+  and:
+    - 'file.inFolder("02_Areas")'
+    - 'type == "area"'
+views:
+  - type: table
+    name: Areas
+    order:
+      - file.name
+      - review-cadence
+    sort:
+      - property: file.name
+        direction: ASC
 ```
 
-## 🧭 Areas
-```dataview
-TABLE WITHOUT ID file.link AS "Area", review-cadence AS "Review"
-FROM "02_Areas"
-WHERE type = "area"
-SORT file.name ASC
-```
-
-## 🧠 Recently distilled (Permanent notes)
-```dataview
-LIST
-FROM "05_Notes/Permanent"
-SORT file.mtime DESC
-LIMIT 10
-```
-
-## ❓ Open questions
-```dataview
-LIST
-FROM "05_Notes/Questions"
-WHERE status = "open"
-SORT file.mtime DESC
-```
-
-## 📚 Currently reading
-```dataview
-TABLE WITHOUT ID file.link AS "Book", author AS "Author", started AS "Started"
-FROM "04_Resources/Books"
-WHERE status = "reading"
-```
-
-## ⚠️ Fleeting notes older than 7 days — promote or delete
-```dataview
-LIST
-FROM "05_Notes/Fleeting"
-WHERE file.cday <= date(today) - dur(7 days)
-SORT file.cday ASC
-```
-
-## 🕸 Orphans — notes with no links in or out
-```dataview
-LIST
-FROM "05_Notes"
-WHERE length(file.inlinks) = 0 AND length(file.outlinks) = 0
-LIMIT 15
+## Reading now
+```base
+filters:
+  and:
+    - 'file.inFolder("04_Resources/Books")'
+    - 'status == "reading"'
+views:
+  - type: table
+    name: Books
+    order:
+      - file.name
+      - author
+      - started
 ```
 
 ---
 
-**Jump to:** [[START-HERE]] · [[FAQ|❓ FAQ]] · [[Review Hub|🔁 Reviews]] · [[Knowledge|🧠 Knowledge]] · [[Reading|📚 Reading]] · [[Master MOC|🗺 Master MOC]]
+**Go to:** [[START-HERE]] · [[FAQ]] · [[Review Hub]] · [[Knowledge]] · [[Reading]] · [[Master MOC]]

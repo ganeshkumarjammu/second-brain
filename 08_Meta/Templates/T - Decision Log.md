@@ -1,15 +1,15 @@
 ---
 type: decision
-date: <% tp.date.now("YYYY-MM-DD") %>
+date: "{{date:YYYY-MM-DD}}"
 status: decided
 area:
 reversible: yes
 tags: [type/decision]
 ---
 
-# ⚖️ <% tp.file.title %>
+# ⚖️ {{title}}
 
-**Date:** <% tp.date.now("YYYY-MM-DD") %>
+**Date:** {{date:YYYY-MM-DD}}
 **Reversible?** yes / no  ← *reversible decisions should be made fast; irreversible ones slow*
 
 ## The decision

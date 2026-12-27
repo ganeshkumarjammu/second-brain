@@ -1,11 +1,11 @@
 ---
 type: area
-created: <% tp.date.now("YYYY-MM-DD") %>
+created: "{{date:YYYY-MM-DD}}"
 tags: [type/area]
 review-cadence: monthly
 ---
 
-# <% tp.file.title %>
+# {{title}}
 
 ## 🎯 Standard I hold myself to
 <!-- Areas don't have deadlines, they have STANDARDS. What does "maintained well" look like here? -->
@@ -27,19 +27,22 @@ review-cadence: monthly
 |---|---|---|
 |  |  |  |
 
-## 🚀 Active projects
-```dataview
-LIST
-FROM #type/project
-WHERE contains(area, this.file.name) AND status = "active"
-```
-
-## 📝 Notes in this area
-```dataview
-LIST
-WHERE contains(area, this.file.name) AND type != "project"
-SORT file.mtime DESC
-LIMIT 20
+## 📝 Notes and projects in this area
+```base
+filters:
+  and:
+    - 'file.hasLink(this.file)'
+    - '!file.inFolder("08_Meta")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 20
 ```
 
 ## 📚 Key resources

@@ -29,10 +29,11 @@ review-cadence: monthly
 |  |  |  |
 
 ## 🔁 Habits
-- [ ] 30 min reading daily
-- [ ] 1 Permanent note per day
-- [ ] Weekly: reread 3 old notes
-- [ ] Monthly: teach one thing to someone
+*To tick these off and see your days in a row, add them as routines: **Yukti → Today → Add routine**.*
+- 30 min reading daily
+- 1 Permanent note per day
+- Weekly: reread 3 old notes
+- Monthly: teach one thing to someone
 
 ## 📈 Metrics
 | Metric | This month | Target |
@@ -47,13 +48,40 @@ review-cadence: monthly
 - [[Thinking Toolkit]]
 
 ## ❓ What I'm actively curious about
-```dataview
-LIST FROM "05_Notes/Questions" WHERE status = "open" SORT file.mtime DESC
+```base
+filters:
+  and:
+    - 'file.inFolder("05_Notes/Questions")'
+    - '!file.name.startsWith("_About")'
+    - 'status == "open"'
+views:
+  - type: table
+    name: Questions
+    order:
+      - file.name
+      - area
+    sort:
+      - property: file.mtime
+        direction: DESC
 ```
 
-## 📝 Notes in this area
-```dataview
-LIST FROM #area/mind SORT file.mtime DESC LIMIT 20
+## 📝 Notes and projects in this area
+```base
+filters:
+  and:
+    - 'file.hasLink(this.file) || file.hasTag("area/mind")'
+    - 'file.name != this.file.name'
+    - '!file.inFolder("08_Meta")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 20
 ```
 
 ## 🪞 Review prompts

@@ -1,13 +1,13 @@
 ---
 type: person
-created: <% tp.date.now("YYYY-MM-DD") %>
+created: "{{date:YYYY-MM-DD}}"
 relationship:
 company:
 last-contact:
 tags: [type/person]
 ---
 
-# 👤 <% tp.file.title %>
+# 👤 {{title}}
 
 | | |
 |---|---|
@@ -30,7 +30,7 @@ tags: [type/person]
 - 
 
 ## Interaction log
-### <% tp.date.now("YYYY-MM-DD") %>
+### {{date:YYYY-MM-DD}}
 - 
 
 ## Follow-ups

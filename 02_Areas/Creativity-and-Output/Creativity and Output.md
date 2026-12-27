@@ -33,8 +33,21 @@ review-cadence: monthly
 **Published:**
 
 ## 🧠 Where my raw material comes from
-```dataview
-LIST FROM "05_Notes/Permanent" SORT file.mtime DESC LIMIT 10
+```base
+filters:
+  and:
+    - 'file.inFolder("05_Notes/Permanent")'
+    - '!file.name.startsWith("_About")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - area
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 10
 ```
 > Every published piece should be assembled from Permanent notes you already wrote. If writing feels like starting from a blank page, you're skipping the distill step.
 
@@ -50,7 +63,21 @@ LIST FROM "05_Notes/Permanent" SORT file.mtime DESC LIMIT 10
 - What idea have I been "researching" instead of starting?
 - Am I consuming 10x what I create? Fix the ratio.
 
-## 📝 Notes in this area
-```dataview
-LIST FROM #area/creativity SORT file.mtime DESC LIMIT 20
+## 📝 Notes and projects in this area
+```base
+filters:
+  and:
+    - 'file.hasLink(this.file) || file.hasTag("area/creativity")'
+    - 'file.name != this.file.name'
+    - '!file.inFolder("08_Meta")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 20
 ```

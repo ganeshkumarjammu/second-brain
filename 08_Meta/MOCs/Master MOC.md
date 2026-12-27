@@ -36,8 +36,16 @@ Rule of thumb: **when a topic has 5+ notes, give it a MOC.**
 - [[ ]] 
 
 ## All MOCs
-```dataview
-LIST
-FROM #meta/moc
-SORT file.name ASC
+```base
+filters:
+  and:
+    - 'file.hasTag("meta/moc")'
+views:
+  - type: table
+    name: Maps
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
 ```

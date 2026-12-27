@@ -1,17 +1,17 @@
 ---
 type: weekly
-week: <% tp.date.now("gggg-[W]ww") %>
+week: "{{date:gggg-[W]ww}}"
+tasks: false
 tags: [journal/weekly]
 ---
 
-# Week <% tp.date.now("ww, gggg") %>
-
-← [[<% tp.date.now("gggg-[W]ww", -7) %>]] | [[<% tp.date.now("YYYY-MM") %>|Month]] | [[<% tp.date.now("gggg-[W]ww", 7) %>]] →
+# Week {{date:ww, gggg}}
 
 ## ✅ Clear the decks
 - [ ] `00_Inbox` emptied to zero
 - [ ] Fleeting notes promoted or deleted
-- [ ] All Active projects have a defined next action
+- [ ] **Yukti → Review**: every old task done, dated or deleted
+- [ ] **Yukti → Projects**: every project has a next task
 - [ ] Calendar for next week reviewed
 - [ ] Desktop / downloads / phone photos cleared
 
@@ -27,11 +27,21 @@ tags: [journal/weekly]
 -
 
 ## 🔗 Notes created this week
-```dataview
-LIST
-FROM "05_Notes"
-WHERE file.cday >= date(today) - dur(7 days)
-SORT file.cday DESC
+```base
+filters:
+  and:
+    - 'file.inFolder("05_Notes")'
+    - '!file.name.startsWith("_About")'
+    - 'file.ctime > now() - "7 days"'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.ctime
+        direction: DESC
 ```
 
 ## 📊 Area check-in

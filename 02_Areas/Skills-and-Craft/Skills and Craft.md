@@ -31,10 +31,20 @@ review-cadence: monthly
 - 
 
 ## 📚 Skill logs
-```dataview
-TABLE WITHOUT ID file.link AS "Skill", level AS "Level"
-FROM #type/skill
-SORT file.mtime DESC
+```base
+filters:
+  and:
+    - 'file.hasTag("type/skill")'
+    - '!file.inFolder("08_Meta")'
+views:
+  - type: table
+    name: Skills
+    order:
+      - file.name
+      - level
+    sort:
+      - property: file.mtime
+        direction: DESC
 ```
 
 ## 🧪 Deliberate practice rules
@@ -49,7 +59,21 @@ SORT file.mtime DESC
 - What's a skill that would make everything else easier? (usually writing, or communication)
 - Am I collecting tutorials instead of building?
 
-## 📝 Notes in this area
-```dataview
-LIST FROM #area/skills SORT file.mtime DESC LIMIT 20
+## 📝 Notes and projects in this area
+```base
+filters:
+  and:
+    - 'file.hasLink(this.file) || file.hasTag("area/skills")'
+    - 'file.name != this.file.name'
+    - '!file.inFolder("08_Meta")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 20
 ```

@@ -1,1 +1,1 @@
-Weekly reviews, named YYYY-Www (e.g. 2026-W32). Template: `T - Weekly Review`. This is the keystone habit -- 30 minutes on Sunday. Empty the inbox, promote notes, set next week's top 3.
+Weekly reviews, named `YYYY-Www` (for example `2027-W02`). Make a new note here, then `Ctrl+P` → *Templates: Insert template* → `T - Weekly Review`. 30 minutes on Sunday: if you keep only one habit, keep this one.

@@ -1,45 +1,28 @@
 ---
 type: daily
-date: <% tp.date.now("YYYY-MM-DD") %>
-week: <% tp.date.now("gggg-[W]ww") %>
+date: "{{date:YYYY-MM-DD}}"
 mood:
 energy:
 tags: [journal/daily]
 ---
 
-# <% tp.date.now("dddd, DD MMMM YYYY") %>
+# {{date:dddd, DD MMMM YYYY}}
 
-← [[<% tp.date.now("YYYY-MM-DD", -1) %>]] | [[<% tp.date.now("gggg-[W]ww") %>|Week]] | [[<% tp.date.now("YYYY-MM-DD", 1) %>]] →
+*Today's tasks are in **Yukti → Today**.*
 
-## 🎯 Top 3 outcomes today
-- [ ]
-- [ ]
-- [ ]
+## Log
+- 
 
-## 📋 Other tasks
-- [ ]
+## Ideas
+<!-- Start an idea with #idea and it shows up on the Home page. -->
+- 
 
-## 📓 Log
-<!-- timestamped as the day happens -->
--
+## What I learned
+- 
 
-## 💡 Ideas & sparks
-<!-- tag every idea #idea so it shows up on the Home dashboard. promote the good ones to 05_Notes/Fleeting -->
-- #idea 
+## Tonight
+*First press **Plan tomorrow** in Yukti.*
 
-## 📚 Learned today
-<!-- one concrete thing. if blank, the day taught you nothing — fix that tomorrow -->
--
-
-## 🧱 Blockers / friction
--
-
-## 🙏 Grateful for
--
-
-## 🌙 Reflection
-**Win of the day:**
-**What drained me:**
-**One thing to do differently tomorrow:**
-
-**Score /10:**
+- **What went well:** 
+- **What drained me:** 
+- **What I'll do differently tomorrow:** 

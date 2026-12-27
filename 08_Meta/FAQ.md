@@ -3,144 +3,56 @@ type: meta
 tags: [meta]
 ---
 
-# ❓ FAQ — the questions that come up while using this vault
+# ❓ FAQ
 
-Short answers. If an answer here contradicts a habit you've built, trust the habit — the system exists to serve you, not the other way round.
+## Task, project, area or idea?
 
----
+| | Does it end? | Steps |
+| --- | --- | --- |
+| **Task** | Yes | One: *Email the landlord* |
+| **Project** | Yes | Many: *Pass the exam in May* |
+| **Area** | Never | Ongoing: *Health* |
+| **Idea** | You haven't decided yet | *Maybe learn the guitar* |
 
-## Where do ideas, todos, and random thoughts go?
+## Where are the Active and Someday folders?
 
-**Todos** → today's Daily Note, under `## 📋 Other tasks`. If the todo belongs to a bigger effort, it goes in that project's note in `03_Projects` instead.
+You don't need them. Every folder in `03_Projects` is a project, and its note says how it stands:
 
-**Ideas** → today's Daily Note, under `## 💡 Ideas & sparks`, written as `- #idea the thing`. The tag is what makes it findable later. If an idea survives the week and still feels good, promote it to its own file in `05_Notes/Fleeting`.
+| In the project note | What Yukti does |
+| --- | --- |
+| `status: active` | Shows it |
+| `status: someday` or `waiting` | Keeps it off the main list |
+| `status: done` | Keeps it off the main list. Move the folder to `07_Archive` when you like |
 
-**Random thoughts / anything else** → [[Inbox|Inbox]]. That's the catch-all.
+## Where do my tasks go?
 
-The rule: **if you can't file it in 5 seconds, it goes in the Inbox.** You don't decide what a thought *is* at the moment you have it — you just dump it. Sorting happens once a week, not continuously. An inbox you hesitate over is an inbox you stop using.
+- **In a project:** under `## Tasks` in the project's note.
+- **Without a project:** in `03_Projects/Tasks`, one note for each task, or as a line in [[Tasks Inbox]].
+- **In any other note:** they stay there, and Yukti shows them too.
 
-Most of what you capture gets deleted at review time. That's the system working, not failing.
+## A task has disappeared
 
----
+A task older than 14 days with no date waits in Yukti → **Review**. Give it a date, do it, or delete it. The number of days is in Settings → Yukti.
 
-## What's the difference between an idea, a task, a project, and an area?
+## A checklist shows up as tasks
 
-The difference is **commitment** and **whether it ends**.
+Add `tasks: false` to that note's properties. The weekly and monthly templates already have it.
 
-| | Ends? | How many steps? | Committed? |
-|---|---|---|---|
-| **Idea** | — | — | No |
-| **Task** | Yes | One | Yes |
-| **Project** | Yes | Many | Yes |
-| **Area** | Never | Ongoing | Yes |
+## Which timer do I use?
 
-**Idea** — a thought you haven't committed to. No action attached. *"Maybe I should learn Rust."* You might never do it. Ideas cost nothing to keep and nothing to drop.
+- The **crosshair** (Yukti) for a task or a routine.
+- The **play icon** (Day Logger) for everything else: travel, a call, a meal.
 
-**Task** — one action, one sitting. *"Email the landlord."* It has no parts. You either did it or you didn't.
+Only one runs at a time.
 
-**Project** — a finish line plus multiple tasks to reach it. *"Ship my portfolio site by September."* You can't do it in one sitting, and you can tell clearly when it's done.
+## Can I rename the folders?
 
-**Area** — never finishes. *"Health."* *"Career."* There's no done; you just maintain it forever. Lives in `02_Areas`.
+Yes. Then put the new names in Settings → Yukti, and in Settings → Daily notes for the journal.
 
-Ideas graduate. Idea → you decide to actually do it → it becomes a **task** (one step) or a **project** (many steps).
+## How do I make a weekly or monthly note?
 
----
-
-## When should I use the Projects folder?
-
-Use `03_Projects` when **both** are true:
-
-1. You can name the moment it's finished
-2. Getting there takes more than one task
-
-If it's one action → it's a task. Put it in your daily note.
-If it never ends → it's an Area, not a project.
-If you haven't actually decided to do it → leave it as an idea, or park it in `03_Projects/Someday`.
-
-**Quick test:**
-
-| Thing | What it is | Why |
-|---|---|---|
-| Ship portfolio site (Sep 2026) | Project | Ends, many steps |
-| Fix the footer link | Task | One action |
-| Get better at design | Area | Never ends |
-| Redesign my homepage | Project | Ends, many steps |
-| Maybe learn Rust someday | Idea | Not committed |
+Make a new note in `01_Journal/Weekly`, name it `2027-W02`, then `Ctrl+P` → **Insert template** → `T - Weekly Review`.
 
 ---
 
-## How do I see all my tasks and ideas from every day at once?
-
-Tasks and ideas behave differently here, because they're written differently.
-
-Both are already wired up on [[Home|🏠 Home]]. Open it and scroll.
-
-### Tasks
-Tasks are checkboxes (`- [ ]`), and Dataview finds checkboxes anywhere in the vault. Home has two task sections:
-
-- **Next actions across all projects** — tasks inside `03_Projects`
-- **Loose tasks** — everything else: daily notes, areas, inbox
-
-Between them, every unfinished checkbox in the vault appears somewhere. Nothing gets lost in an old daily note.
-
-### Ideas
-Ideas are plain bullets, not checkboxes — Dataview can't grab "bullets under a heading." So ideas are found by **tag**, not by location:
-
-```markdown
-- #idea build a CLI that reads my daily notes
-```
-
-The `#idea` tag is what puts it in the **All ideas** list on Home. An untagged idea is invisible to that list — it still lives in your daily note, but you'll never see it again unless you go looking.
-
-The daily note template now starts that line for you with `- #idea ` already typed.
-
-**Why tag instead of making ideas checkboxes?** A checkbox implies you've committed to doing it. An idea is explicitly *not* committed — see the table above. Tagging keeps ideas and todos in separate lists, which is the whole point.
-
----
-
-## How do I use the Spaced Repetition plugin?
-
-Two modes, both already configured in this vault's plugin settings:
-
-**Flashcards** — add `#flashcards` to a note, then write cards:
-- One-way: `Question::Answer`
-- Reversible (asks both directions): `Question:::Answer`
-- Multi-line: question, then a line with just `?`, then the answer (use `??` for reversible)
-- Cloze: highlight the part to hide, e.g. `==this gets hidden==`
-
-Run **"Review flashcards"** from the command palette to review due cards. `08_Meta/Templates/T - Permanent Note.md` already has a `## Flashcards` section — delete it if a given note doesn't need drilling.
-
-**Whole-note review** — add `#review` to a note's tags instead of writing cards. Use the note review pane (opens on startup) or the **"Review: Easy / Good / Hard"** commands to schedule when the whole note resurfaces. Good for Permanent notes where you want to be quizzed on the idea itself, not isolated facts.
-
----
-
-## My daily note shows literal `<% tp.date.now(...) %>` instead of a date — why?
-
-This means Templater either isn't installed, isn't configured, or isn't being triggered for that note. Check in order:
-
-1. **Is Templater installed and enabled?** Settings → Community plugins → confirm **Templater** is in the list and toggled on.
-2. **Are its settings actually saved?** Settings → Templater → set **Template folder location** to `08_Meta/Templates`, and turn on **Trigger Templater on new file creation**. If you skip opening this settings pane, Templater silently stays on defaults (no template folder set, trigger off) even though the plugin is enabled.
-3. **How was the note created?** The core **Daily Notes** plugin (and Obsidian's built-in Templates feature) inserts template text as-is — it does not run Templater on it. Templater only processes a new file automatically if **Periodic Notes** is installed and configured to use Templater templates, or if you're creating the note via a Templater command (e.g. "Templater: Create new note from template").
-4. **Already-created note with literal `<% %>` text?** It won't fix itself. Either recreate it from the template, or run **"Templater: Replace templates in the active file"** from the command palette to process it in place.
-
-Same root cause applies to frontmatter properties showing literal `<% %>` — Templater processes the whole file, properties included.
-
----
-
-## Why does each of my devices have a different theme / different plugins installed?
-
-By design. `.gitignore` excludes the entire `.obsidian/` folder, so theme, which plugins are installed and enabled, hotkeys, and general app preferences are all **per-device** — pulling on one device never overwrites another device's setup. Only your actual notes sync.
-
-The one exception: **Spaced Repetition's `data.json`** (your flashcard due dates) stays tracked, so review scheduling follows you between devices even though the plugin list itself doesn't.
-
-**Want another plugin's settings to sync too** (e.g. QuickAdd macros, Templater config)? Open `.gitignore` and follow the "Exception" block near the top of the `.obsidian/` section — add the same three-line un-ignore chain for that plugin's folder, then run:
-```
-git add -f .obsidian/plugins/<plugin-folder-name>/data.json
-git commit -m "Sync <plugin> data across devices"
-```
-
-**Want to go back to syncing theme/plugin list across devices** instead of keeping them per-device? `.gitignore` keeps the old individual ignore lines (`appearance.json`, `community-plugins.json`, `core-plugins.json`, `app.json`, `hotkeys.json`, `themes/`, etc.) as commented-out reference lines right below the explanation — delete the blanket `.obsidian/` line and uncomment whichever ones you still want ignored, and the rest will track normally.
-
----
-
-**Related:** [[START-HERE]] · [[Inbox|📥 Inbox]] · [[Home|🏠 Home]] · [[First 30 Days|🗓 First 30 Days]]
+**See also:** [[START-HERE]] · [[Home]] · [[First 30 Days]]

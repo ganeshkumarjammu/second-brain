@@ -1,14 +1,14 @@
 ---
 type: meeting
-date: <% tp.date.now("YYYY-MM-DD") %>
+date: "{{date:YYYY-MM-DD}}"
 attendees: []
 project:
 tags: [type/meeting]
 ---
 
-# 🗓 <% tp.file.title %>
+# 🗓 {{title}}
 
-**Date:** <% tp.date.now("YYYY-MM-DD HH:mm") %>
+**Date:** {{date:YYYY-MM-DD HH:mm}}
 **Attendees:** 
 **Purpose:** 
 

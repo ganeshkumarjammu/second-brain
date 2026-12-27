@@ -31,15 +31,22 @@ review-cadence: monthly
 ## 🎯 Goals this quarter
 - [ ] 
 
-## 🚀 Projects
-```dataview
-TABLE WITHOUT ID file.link AS "Project", deadline AS "Due", status AS "Status"
-FROM "03_Projects" WHERE contains(string(area), "Career")
-```
-
 ## 👥 Key people
-```dataview
-LIST FROM "06_People" SORT file.mtime DESC LIMIT 10
+```base
+filters:
+  and:
+    - 'file.inFolder("06_People")'
+    - '!file.name.startsWith("_About")'
+views:
+  - type: table
+    name: People
+    order:
+      - file.name
+      - relationship
+      - last-contact
+    sort:
+      - property: last-contact
+        direction: ASC
 ```
 
 ## 🧭 Career questions to revisit quarterly
@@ -54,7 +61,21 @@ LIST FROM "06_People" SORT file.mtime DESC LIMIT 10
 |---|---|---|---|
 |  |  |  |  |
 
-## 📝 Notes in this area
-```dataview
-LIST FROM #area/career SORT file.mtime DESC LIMIT 20
+## 📝 Notes and projects in this area
+```base
+filters:
+  and:
+    - 'file.hasLink(this.file) || file.hasTag("area/career")'
+    - 'file.name != this.file.name'
+    - '!file.inFolder("08_Meta")'
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 20
 ```

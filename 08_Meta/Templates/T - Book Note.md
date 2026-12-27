@@ -1,17 +1,17 @@
 ---
 type: book
-created: <% tp.date.now("YYYY-MM-DD") %>
+created: "{{date:YYYY-MM-DD}}"
 author:
 year:
 status: reading
-started: <% tp.date.now("YYYY-MM-DD") %>
+started: "{{date:YYYY-MM-DD}}"
 finished:
 rating:
 area:
 tags: [type/literature, source/book]
 ---
 
-# 📕 <% tp.file.title %>
+# 📕 {{title}}
 
 | | |
 |---|---|
@@ -59,4 +59,4 @@ tags: [type/literature, source/book]
 - Ideas:: [[ ]]
 
 ## 🔁 Revisit
-- Reread when:: 
+- Reread when::
