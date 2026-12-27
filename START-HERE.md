@@ -23,7 +23,7 @@ This vault helps you with three things: **your studies, your daily life, and wha
 | Something to do comes up | `Ctrl+Alt+L` → **Task**, type it, `Ctrl+Enter`. It shows up in the daily note: click *My task list* to open it |
 | In or after class | A class note in the subject's folder. A photo of the board is fine |
 | While you study | `Ctrl+Alt+F` starts a timer. The crosshair icon times a task from your list |
-| Evening, 2 min | Fill in the numbers at the top of the daily note and *End of the day*. A few words each. Skip what doesn't fit today |
+| Evening, 2 min | Fill in the numbers at the top of the daily note and *End of the day*. A few words each. Skip what doesn't fit today. Want more? [[Extra Questions]] |
 | Sunday, 30 min | Empty `00_Inbox` and write a weekly review |
 
 The numbers are your wake-up time and last bed time, your energy out of 5, minutes of study, minutes and pages read in books outside college, minutes of research and minutes of fitness. Fill in only the ones you care about: [[Home]], [[Reading]] and [[Health and Fitness]] add them up and work out your hours of sleep.
