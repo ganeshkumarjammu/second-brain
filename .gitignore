@@ -1,9 +1,0 @@
-# Only on this device: open tabs, caches, deleted notes
-.obsidian/workspace*.json
-.obsidian/cache
-.trash/
-
-# Files the computer makes
-.DS_Store
-Thumbs.db
-desktop.ini
