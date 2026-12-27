@@ -6,6 +6,8 @@
 2. **During the day:** write what you did. (Three lines → **Log something**.) Something to do? Type it under **Tasks today**.
 3. **Night:** answer the first question under **End of the day**. Stop when you like.
 
+**On a computer:** [[GETTING-STARTED#What do I use when?|these keys]] do the same.
+
 That is enough. The rest is for later.
 
 ## Try it now
@@ -20,7 +22,7 @@ New here? Do these in order.
 | 4 | Tap the box | The task has a line through it |
 | 5 | Tap the empty space under the first question in **End of the day**. Type a few words | Your answer. That's a full day |
 | 6 | Three lines → **Start the timer**. Write what you are doing. Tap **Start** | A yellow bar with a clock. To stop, tap the square, then **Stop and save** |
-| 7 | Search for **Home** and open it | Every task you haven't finished |
+| 7 | Tap the **magnifying glass** at the bottom, type *Home*, and tap it. (Computer: hold **Ctrl**, press **O**) | Every task you haven't finished |
 
 New to typing notes? Read [[How to Write]]. It takes 3 minutes.
 

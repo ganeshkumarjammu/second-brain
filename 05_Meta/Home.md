@@ -1,8 +1,3 @@
----
-type: dashboard
-tags: [meta/dashboard]
----
-
 # 🏠 Home
 
 ## ✅ Open tasks

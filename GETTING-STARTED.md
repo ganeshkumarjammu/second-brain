@@ -78,7 +78,7 @@ Obsidian asks: *Do you trust the author of this vault?* Tap **Trust author and e
 
 What you did now shows under **Log**, with the time. Tap the box in front of a task when it's done.
 
-**A task for later?** Tap **My task list**, then the small arrow in its corner, and type it there. To see every task you haven't finished, search for **Home** and open it.
+**A task for later?** Tap **My task list**, then the small arrow in its corner, and type it there. To see every task you haven't finished, tap the **magnifying glass** at the bottom, type *Home*, and tap it. (Computer: hold **Ctrl**, press **O**.)
 
 ![Left: the arrow in My task list. Right: every open task on Home|600](05_Meta/Attachments/start-5-result.png)
 
