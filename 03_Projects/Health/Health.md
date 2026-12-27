@@ -8,7 +8,7 @@ tags: [type/project]
 
 # Health
 
-> An example. For things that repeat, such as a daily walk, use a routine: Yukti → Today → Add routine.
+> An example. For things that repeat, such as a daily walk, the Yukti plugin has routines.
 
 **Done when:** I have reached the one health goal I wrote here.
 

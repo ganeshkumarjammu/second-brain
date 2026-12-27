@@ -23,7 +23,7 @@ review-cadence: weekly
 
 
 ## 🔁 Habits
-*To tick these off and see your days in a row, add them as routines: **Yukti → Today → Add routine**.*
+*With the Yukti plugin, add these as routines: you tick them off and see your days in a row.*
 
 | Habit | Cue | Frequency | Streak |
 |---|---|---|---|

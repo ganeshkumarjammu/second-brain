@@ -10,11 +10,13 @@ tags: [meta/dashboard]
 ## Today
 | I want to… | Do this |
 | --- | --- |
-| See what to do now | The board icon on the left → **Today** |
+| Choose what to do | *Top 3 today* in the daily note, from the tasks below |
 | Write down what I did | `Ctrl+Alt+L` |
 | Time something | `Ctrl+Alt+F` |
 | Open today's note | The calendar icon on the left, or `Ctrl+P` → *Open today's daily note* |
 | Save a thought for later | [[Inbox]] |
+
+*With the Yukti plugin: the board icon on the left opens Today, your projects and your routines.*
 
 ## Projects
 ```base
@@ -33,6 +35,11 @@ views:
     sort:
       - property: deadline
         direction: ASC
+```
+
+## Open tasks
+```query
+task-todo:/\S/ -path:08_Meta -path:07_Archive -file:README
 ```
 
 ## Ideas

@@ -9,16 +9,16 @@ tags: [meta]
 Don't use everything on day one. Add one habit a week.
 
 ## Week 1: write and tick
-- [ ] Turn on the two plugins and open Yukti
+- [ ] Turn on the plugins and open [[START-HERE]]
 - [ ] Keep 2 or 3 projects and delete the other examples
 - [ ] Log something with `Ctrl+Alt+L` every day, even one line
-- [ ] Finish one task a day from **Today**
+- [ ] Finish one task a day from your *Top 3*
 
 **Done well = 5 daily notes.**
 
 ## Week 2: plan
-- [ ] Press **Plan tomorrow** every evening
-- [ ] Add one routine of 5 minutes
+- [ ] Fill in *Tonight* every evening
+- [ ] Do one 5-minute habit every day, and log it
 - [ ] Do the first weekly review: 30 minutes on Sunday
 
 **Done well = an empty inbox once.**

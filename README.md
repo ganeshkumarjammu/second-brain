@@ -13,7 +13,7 @@ It comes with two plugins, already in place and set up:
 
 It works on a computer and a phone, without internet or an account. Your notes are plain text files that stay with you.
 
-> Only want to write down your day? Use the smaller [`daily-log`](https://github.com/ganeshkumarjammu/second-brain/tree/daily-log) version.
+> Want it simpler? [`daily-log`](https://github.com/ganeshkumarjammu/second-brain/tree/daily-log) is this same vault without Yukti. You can add Yukti to it later.
 
 ## Start in 4 steps
 

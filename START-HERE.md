@@ -9,28 +9,27 @@ This vault does two jobs: it helps you **finish what matters**, and it helps you
 
 ## Your first 10 minutes
 
-1. Click the **board icon** on the left, then **Projects**. You see six examples.
-2. Delete the project folders you don't need. In one you keep, write what "done" means and your first real task.
-3. Open **Today** in Yukti and choose one task.
-4. Press `Ctrl+Alt+L`, write what you just did, and press `Ctrl+Enter`. Your first daily note is ready.
+1. Open `03_Projects`. There are six examples: delete the folders you don't need.
+2. In one you keep, write what "done" means and your first real task.
+3. Press `Ctrl+Alt+L`, write what you just did, and press `Ctrl+Enter`. Your first daily note is ready.
+4. Open [[Home]] and pin it. It shows your projects and open tasks.
 
-## Every day (10 min)
+## Every day and every week
 
-1. **Morning:** Yukti → **Today**. Choose up to 3 tasks.
-2. **During the day:** press the crosshair icon to focus on a task. Use `Ctrl+Alt+L` for everything else.
-3. **Evening:** Yukti → **Plan tomorrow**, then fill in *Tonight* in the daily note.
+| When | Do this | With the Yukti plugin |
+| --- | --- | --- |
+| Morning | Write your *Top 3 today* in the daily note | **Today** suggests tasks and shows what fits |
+| During the day | `Ctrl+Alt+L` for what you did, `Ctrl+Alt+F` to time it | The crosshair icon times a task from your list |
+| Evening | Fill in *Tonight* in the daily note | **Plan tomorrow** |
+| Sunday, 30 min | Empty `00_Inbox` and write a weekly review | **Review** lists your old tasks |
 
-## Every week (30 min)
-
-1. Empty `00_Inbox`.
-2. Yukti → **Review**: do, date or delete every old task.
-3. Make a note in `01_Journal/Weekly` and insert the template `T - Weekly Review`.
+No Yukti? Everything here works without it. The README says how to add it later.
 
 ## Where does it go?
 
 | It is… | Put it in |
 | --- | --- |
-| One thing to do | Yukti → **Add task** |
+| One thing to do | `- [ ] my task` in its project, or in [[Tasks Inbox]] |
 | Something with an end and more than one step | `03_Projects` |
 | A part of life that never ends, like health | `02_Areas` |
 | What someone else said: a book, a video | `04_Resources` |
@@ -39,6 +38,14 @@ This vault does two jobs: it helps you **finish what matters**, and it helps you
 | Not sure | `00_Inbox` |
 
 **Project or area?** *Run a half marathon by December* ends, so it's a project. *Fitness* never ends, so it's an area.
+
+## Make a new project
+
+1. In `03_Projects`, make a folder with the project's name.
+2. Inside it, make a note with the same name.
+3. `Ctrl+P` → **Insert template** → `T - Project`.
+
+Yukti does all three with **New project**. The other templates work the same way: make a note, then insert the template.
 
 ## How notes make you smarter
 
@@ -55,10 +62,6 @@ More about this: [[How to Take Smart Notes]].
 - Permanent notes say something: *Compounding beats intensity*, not *Compounding*
 - Books: `Book - Deep Work - Cal Newport`
 - Mark an idea with `#idea`, anywhere, and it shows up on [[Home]]
-
-## Use a template
-
-Make a new note, then `Ctrl+P` → **Insert template** → choose one. Projects are easier with Yukti → **New project**.
 
 ---
 

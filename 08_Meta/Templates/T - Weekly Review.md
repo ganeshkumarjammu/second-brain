@@ -10,8 +10,8 @@ tags: [journal/weekly]
 ## ✅ Clear the decks
 - [ ] `00_Inbox` emptied to zero
 - [ ] Fleeting notes promoted or deleted
-- [ ] **Yukti → Review**: every old task done, dated or deleted
-- [ ] **Yukti → Projects**: every project has a next task
+- [ ] Every old task done, dated or deleted
+- [ ] Every project has a next task
 - [ ] Calendar for next week reviewed
 - [ ] Desktop / downloads / phone photos cleared
 

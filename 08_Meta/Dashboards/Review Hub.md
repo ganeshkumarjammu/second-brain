@@ -7,8 +7,8 @@ tags: [meta/dashboard]
 
 | How often | Time | Do |
 | --- | --- | --- |
-| Every evening | 5 min | **Yukti → Plan tomorrow** |
-| Every week | 30 min | **Yukti → Review**, then a weekly note from `T - Weekly Review` |
+| Every evening | 5 min | Fill in *Tonight* in the daily note |
+| Every week | 30 min | A weekly note from `T - Weekly Review` |
 | Every month | 60 min | A monthly note from `T - Monthly Review` |
 | Every 3 months | 2 hours | The checklist below |
 | Every year | Half a day | A yearly note from `T - Yearly Review` |
@@ -31,9 +31,7 @@ views:
     limit: 12
 ```
 
-## My routines this year
-```yukti-year
-```
+> **With the Yukti plugin:** *Plan tomorrow* helps every evening, *Review* lists your old tasks, and `Ctrl+P` → *Routines this year* shows every routine.
 
 ## 🧾 Quarterly review checklist
 - [ ] Read the last 3 monthly reviews back to back — what pattern repeats?

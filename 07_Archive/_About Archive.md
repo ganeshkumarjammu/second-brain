@@ -1,1 +1,1 @@
-Finished or dropped projects. Move the whole project folder here: Yukti then stops showing its tasks, and search still finds it.
+Finished or dropped projects. Move the whole project folder here: its tasks leave your lists, and search still finds it.

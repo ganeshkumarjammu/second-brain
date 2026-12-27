@@ -29,7 +29,7 @@ review-cadence: monthly
 |  |  |  |
 
 ## 🔁 Habits
-*To tick these off and see your days in a row, add them as routines: **Yukti → Today → Add routine**.*
+*With the Yukti plugin, add these as routines: you tick them off and see your days in a row.*
 - 30 min reading daily
 - 1 Permanent note per day
 - Weekly: reread 3 old notes

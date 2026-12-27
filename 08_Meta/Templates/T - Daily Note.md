@@ -1,14 +1,15 @@
 ---
 type: daily
 date: "{{date:YYYY-MM-DD}}"
-mood:
-energy:
 tags: [journal/daily]
 ---
 
 # {{date:dddd, DD MMMM YYYY}}
 
-*Today's tasks are in **Yukti → Today**.*
+## Top 3 today
+- [ ] 
+- [ ] 
+- [ ] 
 
 ## Log
 - 
@@ -21,8 +22,6 @@ tags: [journal/daily]
 - 
 
 ## Tonight
-*First press **Plan tomorrow** in Yukti.*
-
 - **What went well:** 
 - **What drained me:** 
 - **What I'll do differently tomorrow:** 
