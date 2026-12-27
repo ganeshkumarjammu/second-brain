@@ -34,7 +34,10 @@ tags: [journal/daily]
 **🔧 What didn't go well or didn't work today?**
 
 
-**😊 Who or what made my day better?**
+**🔁 What will I try next time?**
+
+
+**😊 Who and what made my day better?**
 
 
 **💪 Which challenge or discomfort am I grateful for today?**
