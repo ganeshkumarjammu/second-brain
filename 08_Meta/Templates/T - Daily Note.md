@@ -14,9 +14,14 @@ tags: [journal/daily]
 ## Log
 - 
 
+## Ideas
+<!-- Start an idea with #idea and it shows up on the Home page. -->
+- 
+
 ## What I learned
 - 
 
 ## Tonight
 - **What went well:** 
+- **What drained me:** 
 - **What I'll do differently tomorrow:** 

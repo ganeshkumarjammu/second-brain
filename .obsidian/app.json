@@ -1,4 +1,7 @@
 {
+  "attachmentFolderPath": "08_Meta/Attachments",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "00_Inbox",
   "alwaysUpdateLinks": true,
   "newLinkFormat": "shortest"
 }
