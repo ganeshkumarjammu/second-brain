@@ -28,16 +28,10 @@ tags: [journal/daily]
 - 
 
 ## 🌙 End of the day
-**🌟 What went well or worked today?**
+**🌟 What went well or worked today, and who and what made my day better?**
 
 
-**🔧 What didn't go well or didn't work today?**
-
-
-**🔁 What will I try next time?**
-
-
-**😊 Who and what made my day better?**
+**🔧 What didn't go well or didn't work today, and what will I try next time?**
 
 
 **💪 Which challenge or discomfort am I grateful for today?**
