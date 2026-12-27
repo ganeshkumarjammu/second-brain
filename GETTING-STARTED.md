@@ -1,114 +1,115 @@
-# 📲 Getting started
+# Getting started
 
-From GitHub to your first note, in about 10 minutes. **Do the steps in order.** You need no account.
+About 10 minutes. **Do the steps in order.** The red rings in the pictures show where to tap.
 
-*The pictures show Obsidian's phone view. Yours may look a little different. Tap the places with a red ring.*
+*The pictures are from a phone. Yours may look a little different.*
 
-## 1️⃣ Get Obsidian
+## Step 1. Install Obsidian
 
-Install **Obsidian** (free): [Android](https://play.google.com/store/apps/details?id=md.obsidian) · [iPhone](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) · [Computer](https://obsidian.md/download)
+Obsidian is the free app that shows your notebook.
 
-## 2️⃣ Download this vault from GitHub
+- **Android phone:** open the **Play Store**, search **Obsidian**, tap **Install**.
+- **iPhone:** open the **App Store**, search **Obsidian**, tap **Get**.
+- **Computer:** go to [obsidian.md/download](https://obsidian.md/download) and install it.
 
-Tap this link: **[Download the vault (ZIP)](https://github.com/ganeshkumarjammu/second-brain/archive/refs/heads/daily-log-tasks-students.zip)**
+## Step 2. Download the notebook
 
-You get one file, `second-brain-daily-log-tasks-students.zip`, in your **Downloads**. The two plugins, **Yukti** and **Day Logger**, are already in it.
+Tap this link: **[Download the notebook](https://github.com/ganeshkumarjammu/second-brain/archive/refs/heads/daily-log-tasks-students.zip)**
 
-## 3️⃣ Extract it
+One file comes into your **Downloads**. Its name ends with `.zip`. It is a folder packed small, like a sealed envelope.
 
-A ZIP is a packed folder. Obsidian can't open it until you unpack it.
+## Step 3. Unpack it
 
-| On | Do this |
+| On | What to do |
 | --- | --- |
-| **Android** | Open the **Files** app → Downloads → tap the ZIP → **Extract**. Then move the new folder to **Documents** |
-| **iPhone** | Open Obsidian once and close it. In the **Files** app, tap the ZIP to unpack it. Move the new folder to *On My iPhone* → **Obsidian** |
-| **Windows** | Right-click the ZIP → **Extract All** |
-| **Mac** | Double-click the ZIP |
+| **Android** | Open the app **Files**. Tap **Downloads**. Tap the `.zip` file, then **Extract**. A folder appears. Move this whole folder into **Documents** |
+| **iPhone** | Open Obsidian once, then close it. Open the app **Files**. Tap the `.zip` file once to unpack it. Move the new folder to **On My iPhone** → **Obsidian** |
+| **Windows** | Right-click the `.zip` file → **Extract All** |
+| **Mac** | Double-click the `.zip` file |
 
-**Always move the whole folder**, not the notes one by one. The plugins are in a hidden folder inside it.
+Move the whole folder. Don't move the pages one by one.
 
-## 4️⃣ Open it in Obsidian
+## Step 4. Open it in Obsidian
 
-| On | Do this |
+| On | What to do |
 | --- | --- |
-| **Android** | Open Obsidian. If it asks where to keep your notes, choose **Device storage** and allow access to files. Then open an existing folder, and pick yours |
-| **iPhone** | Open Obsidian and pick the folder in the list of vaults |
-| **Computer** | **Open folder as vault** → pick the folder |
+| **Android** | Open Obsidian. If it asks where to keep your notes, choose **Device storage** and allow it. Then choose to open an existing folder, and pick your folder |
+| **iPhone** | Open Obsidian and tap your folder in the list |
+| **Computer** | Click **Open folder as vault** and pick your folder |
 
-**Which folder?** The one with `00_Inbox` in it. If you see only one folder in there, open that one instead.
+Pick the folder that has `00_Inbox` inside it. If you only see one more folder inside, pick that one.
 
-## 5️⃣ Turn the plugins on
+## Step 5. Allow the plugins
 
-Obsidian asks if you trust the author. Tap **Trust author and enable plugins**.
+A plugin is a small helper inside the app. This notebook comes with two:
 
-![Tap Trust author and enable plugins. Then both plugins are on|600](08_Meta/Attachments/start-1-trust.png)
+- **Day Logger** writes down what you **did**.
+- **Yukti** shows what you **still have to do**.
 
-**Picture 2** is how it looks when it worked: ⚙️ Settings → **Community plugins**, with both switches on.
+Obsidian asks: *Do you trust the author of this vault?* Tap **Trust author and enable plugins**.
 
-### It didn't ask, or you chose Restricted mode?
+![Tap Trust author and enable plugins. Then both plugins are on|600](05_Meta/Attachments/start-1-trust.png)
 
-Restricted mode means that plugins are switched off. To leave it:
+### It didn't ask, or you chose the other button?
 
-1. Tap the button at the **top left**, then the **gear** ⚙️ at the bottom.
-2. Tap **Community plugins** and scroll down.
-3. Tap **Exit Restricted mode**. Some versions call it **Turn on community plugins**.
-4. Check that **Day Logger** and **Yukti** are switched on.
+1. Tap the small square button at the top left.
+2. Tap the **gear** (the round wheel) at the bottom.
+3. Tap **Community plugins** and scroll down.
+4. Tap **Exit Restricted mode**.
+5. Check that **Day Logger** and **Yukti** are switched on.
 
-![Tap the gear, then Exit Restricted mode|600](08_Meta/Attachments/start-2-restricted.png)
+![Tap the gear, then Exit Restricted mode|600](05_Meta/Attachments/start-2-restricted.png)
 
 > [!WARNING]
-> Don't look for them under *Browse*. These two plugins are not in Obsidian's plugin store. They come with this download.
+> Don't look for them under *Browse*. They are not in the app's store. They came with your download.
 
-## 6️⃣ Find the buttons
+## Step 6. Find the buttons
 
-**On a phone,** tap **☰** at the bottom right. Everything is in that list.
+**On a phone,** tap the button with **three lines** at the bottom right. A list opens. It has everything you need.
 
-![Tap the three lines at the bottom right to see the list|600](08_Meta/Attachments/start-3-buttons.png)
+![Tap the three lines at the bottom right|600](05_Meta/Attachments/start-3-buttons.png)
 
-**On a computer,** the same buttons are icons on the left edge: calendar, notebook, play and board.
+**On a computer,** the same buttons are small pictures on the thin bar at the far left.
 
-## 7️⃣ Write your first day
+## Step 7. Your first day
 
-1. **Make today's note:** ☰ → **Open today's daily note**.
-2. **Write what you did:** ☰ → **Log something** → type it → **Save**.
-3. **Add something to do:** ☰ → **Log something** → **Task** → type it → **Add task**.
+1. Open the list (three lines) → **Open today's daily note**.
+2. Open the list → **Log something**. Type what you did. Tap **Save**.
+3. Open the list → **Log something** → **Task**. Type something you have to do. Tap **Add task**.
 
-![Left: write what you did. Right: add a task|600](08_Meta/Attachments/start-4-log.png)
+![Left: write what you did. Right: add a task|600](05_Meta/Attachments/start-4-log.png)
 
-What you did is now under 🕒 **Log**. Your task is in **My task list**: tap it to open it. **Yukti** shows your tasks and projects.
+What you did now shows under **Log**, with the time. Your task is in **My task list**: tap it to open it. Tap the box in front of a task when it's done.
 
-![Left: the daily note. Right: Yukti|600](08_Meta/Attachments/start-5-result.png)
+**What is left to do?** Open the list → **Open Yukti**. It shows every task you haven't finished.
 
-**That's it. You're ready.**
+![Left: My task list and Log in the daily page. Right: Yukti|600](05_Meta/Attachments/start-5-result.png)
 
-## 🧭 When do I use what?
+**You're ready.** Next: open the page **START-HERE**.
 
-| When | Phone | Computer |
+## What do I use when?
+
+| I want to… | On a phone: open the list (three lines) → | On a computer |
 | --- | --- | --- |
-| **A new day starts** | ☰ → **Open today's daily note** | Calendar icon |
-| **I did something** | ☰ → **Log something** | `Ctrl+Alt+L` |
-| **I have to do something** | ☰ → **Log something** → **Task** | `Ctrl+Alt+L` → **Task** |
-| **I have a thought to keep** | ☰ → **Log something** → **Note** | `Ctrl+Alt+L` → **Note** |
-| **I start to study** | ☰ → **Start the timer** | `Ctrl+Alt+F` |
-| **I stop** | The square in the yellow bar → **Stop and save** | `Ctrl+Alt+F` → **Stop and save** |
-| **I don't know what to do next** | ☰ → **Open Yukti** | Board icon |
-| **I'm in class** | New note, then ☰ → **Insert template** → `T - Class Note` | New note, then `Ctrl+P` → **Insert template** |
-| **The day ends** | *End of the day* in the daily note | The same |
+| Start my day | **Open today's daily note** | Press **Ctrl** and **P**, type *daily*, press **Enter** |
+| Write what I did | **Log something** | Hold **Ctrl** and **Alt**, press **L** |
+| Write a thought to keep | **Log something** → **Note** | The same, then pick **Note** |
+| Time my study or work | **Start the timer** | Hold **Ctrl** and **Alt**, press **F** |
+| Stop the timer | Tap the **square** in the yellow bar → **Stop and save** | The same keys, then **Stop and save** |
+| Write a task | **Log something** → **Task** | Hold **Ctrl** and **Alt**, press **L**, then pick **Task** |
+| See what is left to do | **Open Yukti** | The board picture on the thin bar at the far left |
+| End my day | Answer a question under **End of the day** | The same |
 
-![The yellow bar while the timer runs. Tap the square to stop|420](08_Meta/Attachments/start-6-timer.png)
+![The yellow bar while the timer runs. Tap the square to stop|420](05_Meta/Attachments/start-6-timer.png)
 
-**Day Logger or Yukti?** Day Logger is for what you **did**. Yukti is for what you **will do**.
+**Which one?** **Day Logger** is for what you already did. **Yukti** is for what you will do.
 
-## 🛠️ If something is wrong
+## If something is wrong
 
 | Problem | Fix |
 | --- | --- |
-| Obsidian shows an empty vault | You made a new vault, or opened the ZIP or the outer folder. Go back to step 4 |
-| **Log something** or **Open Yukti** is missing | The plugins are off. Go back to step 5 |
-| The plugins aren't in the list at all | The hidden folder got lost. Extract the ZIP again and move the whole folder |
-| I can't type in a note | Tap the pencil icon at the top right |
-| My phone and computer show different notes | They are two separate copies. Start with one of them |
-
----
-
-Next: [START-HERE](START-HERE.md) · [How to Write](08_Meta/How%20to%20Write.md) · [FAQ](08_Meta/FAQ.md)
+| The notebook is empty | You opened the wrong folder. Go back to step 4 |
+| There is no **Log something** or **Open Yukti** | The plugins are off. Go back to step 5 |
+| The plugins are not in the list | The folder was not moved whole. Unpack the file again and move the whole folder |
+| An old task is gone from Yukti | Tap the **magnifying glass** at the bottom, type *Home*, and tap it. That page shows every unfinished task |
+| I can't type | Tap the pencil at the top right |
