@@ -40,11 +40,13 @@ It takes about 2 minutes if you write a few words. You can leave any part empty.
 
 ## 🚀 Start in 4 steps
 
+**📲 First time, or on a phone? [Getting Started](GETTING-STARTED.md) shows every step with pictures.**
+
 You need Obsidian 1.9 or newer (free).
 
 1. **[Download this vault (ZIP)](https://github.com/ganeshkumarjammu/second-brain/archive/refs/heads/daily-log-tasks-students.zip)** and unzip it where you keep your files.
 2. In Obsidian: **Open folder as vault** → choose the unzipped folder. You should see `00_Inbox` to `08_Meta` on the left. If you see only one folder, choose the folder *inside* it instead.
-3. When Obsidian asks if you trust the author, choose **Trust author and enable plugins**. If it doesn't ask: Settings → Community plugins → **Turn on community plugins**.
+3. When Obsidian asks if you trust the author, choose **Trust author and enable plugins**. If it doesn't ask: Settings → Community plugins → **Exit Restricted mode**. The plugins are already in this download, so don't look for them under *Browse*.
 4. Open the note **START-HERE** at the bottom of the list on the left. Its first lines are all you need for the first week. Never used Obsidian or Markdown? [How to Write](08_Meta/How%20to%20Write.md) shows you in 3 minutes.
 
 ## 🎨 Make it yours
@@ -73,7 +75,7 @@ You don't have to use everything. *START-HERE* and *First 30 Days* add it a litt
 | Finish the day | *End of the day* in the daily note, then Yukti → **Plan tomorrow** |
 | Write a little more | copy a set from *Extra Questions* in `01_Journal` |
 
-On a Mac, `Ctrl` is `Cmd` and `Alt` is `Option`. On a phone, tap the **notebook icon** instead of `Ctrl+Alt+L`, and the **play icon** instead of `Ctrl+Alt+F`.
+On a Mac, `Ctrl` is `Cmd` and `Alt` is `Option`. On a phone, tap **☰** at the bottom right: **Log something** is `Ctrl+Alt+L`, and **Start the timer** is `Ctrl+Alt+F`.
 
 You can add details to any task:
 
@@ -94,7 +96,8 @@ You can add details to any task:
 06_People/       Friends, teachers, and Emergency Contacts
 07_Archive/      Finished projects and old subjects
 08_Meta/         Templates, overview pages, help
-START-HERE.md    How it all works, on one page
+GETTING-STARTED.md   Download, open and turn on the plugins, with pictures
+START-HERE.md        How it all works, on one page
 ```
 
 ## 🙃 Three ways to fail with it
@@ -110,7 +113,7 @@ START-HERE.md    How it all works, on one page
 | Problem | Fix |
 | --- | --- |
 | The vault looks empty, with one folder in it | You opened the outer folder. Open the one inside it, where `00_Inbox` is |
-| No board icon or notebook icon on the left | Settings → Community plugins → turn on **Yukti** and **Day Logger** |
+| No board icon or notebook icon on the left (on a phone: in ☰) | Settings → Community plugins → **Exit Restricted mode**, then turn on **Yukti** and **Day Logger** |
 | A new note shows `{{title}}` or `{{date}}` | Add templates with `Ctrl+P` → *Insert template*, not by copying the file |
 | An overview table is missing | Update Obsidian to 1.9 or newer, and keep the *Bases* core plugin on |
 | A task isn't on Today or the Board | It's over 14 days old with no date. Look in Yukti → **Review** |
@@ -123,7 +126,7 @@ More answers are in [`08_Meta/FAQ.md`](08_Meta/FAQ.md).
 ## 💡 Good to know
 
 - **Private:** the plugins never go online. If you put your own vault on GitHub, make that repository private, because it holds your diary, your money notes and phone numbers. Never write passwords, PINs or card numbers in it.
-- **On a phone:** copy or sync the whole folder, with the hidden `.obsidian` folder, and turn on community plugins there once.
+- **On a phone:** copy or sync the whole folder, with the hidden `.obsidian` folder, and leave Restricted mode there once. [Getting Started](GETTING-STARTED.md) shows how.
 - **To update a plugin:** copy the new `main.js`, `manifest.json` and `styles.css` over the old ones in `.obsidian/plugins/`. Keep `data.json`, which holds your settings.
 
 ## 📜 License

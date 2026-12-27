@@ -15,7 +15,9 @@ tags: [meta/dashboard]
 | Write down what I did | `Ctrl+Alt+L` |
 | Time my study | `Ctrl+Alt+F` |
 | Open today's note | The calendar icon on the left, or `Ctrl+P` → *Open today's daily note* |
+| Find these buttons on a phone | ☰ at the bottom right |
 | Write a little more today | [[Extra Questions]] |
+| Know what to use when | [[GETTING-STARTED]] |
 | Learn how to type and make lists | [[How to Write]] |
 | Save a thought for later | [[Inbox]] |
 

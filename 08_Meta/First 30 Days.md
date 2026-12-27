@@ -9,6 +9,7 @@ tags: [meta]
 Don't use everything on day one. Add a little each week.
 
 ## ✏️ Week 1: write
+- [ ] Turn on the two plugins: [[GETTING-STARTED]]
 - [ ] Read [[How to Write]] and practise on that page
 - [ ] Log something with `Ctrl+Alt+L` every day, even one line
 - [ ] Answer the first question under *End of the day*. The others can wait

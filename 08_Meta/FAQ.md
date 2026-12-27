@@ -5,6 +5,10 @@ tags: [meta]
 
 # ❓ FAQ
 
+## 🔌 How do I turn on the plugins?
+
+Settings → **Community plugins** → **Exit Restricted mode**, then switch on **Day Logger** and **Yukti**. They came with the download, so don't look for them under *Browse*. [[GETTING-STARTED]] has pictures.
+
 ## ✍️ How do I type? What are the signs like `**` and `##`?
 
 Click on an empty line and type. The signs change how the words look: `**` makes them bold, `##` makes a heading. [[How to Write]] shows them all, with a place to practise.
@@ -72,7 +76,7 @@ Yes. Take a photo and paste it into the class note. Still type the *In one sente
 
 ## 📱 Can I use this on my phone in class?
 
-Yes, once the vault is on your phone. The notebook icon writes down a line. The toolbar above the keyboard has headings, lists, checkboxes and the paper clip for photos.
+Yes, once the vault is on your phone: [[GETTING-STARTED]] shows how. ☰ at the bottom right → **Log something** writes down a line. The toolbar above the keyboard has headings, lists, checkboxes and the paper clip for photos.
 
 ## 📁 Where are the Active and Someday folders?
 
@@ -121,8 +125,8 @@ Add `tasks: false` to that note's properties. The review templates already have 
 
 ## ⏲️ Which timer do I use?
 
-The **crosshair** for a task or a routine. The **play icon** (Day Logger) for everything else, such as travel or a call. Only one runs at a time.
+The **crosshair** for a task or a routine. The **play icon** (Day Logger; on a phone ☰ → **Start the timer**) for everything else, such as travel or a call. Only one runs at a time.
 
 ---
 
-**See also:** [[START-HERE]] · [[Home]] · [[First 30 Days]]
+**See also:** [[GETTING-STARTED]] · [[START-HERE]] · [[Home]] · [[First 30 Days]]

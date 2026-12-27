@@ -13,11 +13,13 @@ This vault helps you with three things: **your studies, your daily life, and wha
 2. **Any time:** press `Ctrl+Alt+L`. Write what you did, or pick **Task** for something you have to do.
 3. **Night:** answer the first question under *End of the day*. Stop when you like.
 
+**On a phone,** tap **☰** at the bottom right: **Open today's daily note**, **Log something**, **Start the timer** and **Open Yukti** are there.
+
 That's enough. Everything below is extra, for when you want it.
 
 ## 🚀 Your first 10 minutes
 
-**New to Obsidian?** Read [[How to Write]] first. It takes 3 minutes, and you can practise there.
+**Plugins not on yet?** [[GETTING-STARTED]] shows how, with pictures. **New to Obsidian?** Read [[How to Write]] first. It takes 3 minutes, and you can practise there.
 
 Do these in order. Each step tells you what you should see.
 
@@ -31,7 +33,7 @@ Do these in order. Each step tells you what you should see.
 | **6. Time your study** | Press `Ctrl+Alt+F`, write what you study, press `Enter` | A clock at the top. To stop: `Ctrl+Alt+F` again, then **Stop and save**. The time goes under **Log** |
 | **7. See everything to do** | Click the **board icon** on the left | Yukti, with your tasks and projects |
 
-**Can't type?** Click the pencil icon at the top right. **Nothing happens at step 2?** Settings → Community plugins → turn on **Day Logger** and **Yukti**.
+**Can't type?** Click the pencil icon at the top right. **Nothing happens at step 2?** Settings → Community plugins → **Exit Restricted mode**, then turn on **Day Logger** and **Yukti**.
 
 ## 📚 Then make it yours, this week
 
@@ -51,7 +53,7 @@ Do these in order. Each step tells you what you should see.
 | Evening, 2 min | Fill in the numbers at the top of the daily note and *End of the day*. A few words each. Skip what doesn't fit today. Want more? [[Extra Questions]] |
 | Sunday, 30 min | Empty `00_Inbox` and write a weekly review |
 
-On a phone, tap the **notebook icon** instead of `Ctrl+Alt+L`, and the **play icon** instead of `Ctrl+Alt+F`.
+On a phone, ☰ → **Log something** is `Ctrl+Alt+L`, and ☰ → **Start the timer** is `Ctrl+Alt+F`. More in [[GETTING-STARTED#🧭 When do I use what?|When do I use what?]]
 
 ## 🙃 How to fail with this vault
 
@@ -122,4 +124,4 @@ New projects are easier in Yukti → Projects → **New project**.
 
 ---
 
-Next: [[How to Write]] · [[Home]] · [[Study Hub]] · [[Extra Questions]] · [[First 30 Days]] · [[FAQ]]
+Next: [[GETTING-STARTED]] · [[How to Write]] · [[Home]] · [[Study Hub]] · [[Extra Questions]] · [[First 30 Days]] · [[FAQ]]
