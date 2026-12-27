@@ -1,7 +1,4 @@
 {
   "cssTheme": "Soft Paper",
-  "theme": "system",
-  "enabledCssSnippets": [
-    "simple-home"
-  ]
+  "theme": "system"
 }

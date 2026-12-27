@@ -45,7 +45,7 @@ A plugin is a small helper inside the app. This notebook comes with one, called 
 
 Obsidian asks: *Do you trust the author of this vault?* Tap **Trust author and enable plugins**.
 
-![Tap Trust author and enable plugins. Then Day Logger is on|600](05_Meta/Attachments/start-1-trust.png)
+![Tap Trust author and enable plugins. Then Day Logger is on|600](08_Meta/Attachments/start-1-trust.png)
 
 ### It didn't ask, or you chose the other button?
 
@@ -55,7 +55,7 @@ Obsidian asks: *Do you trust the author of this vault?* Tap **Trust author and e
 4. Tap **Exit Restricted mode**.
 5. Check that **Day Logger** is switched on.
 
-![Tap the gear, then Exit Restricted mode|600](05_Meta/Attachments/start-2-restricted.png)
+![Tap the gear, then Exit Restricted mode|600](08_Meta/Attachments/start-2-restricted.png)
 
 > [!WARNING]
 > Don't look for Day Logger under *Browse*. It is not in the app's store. It came with your download.
@@ -64,7 +64,7 @@ Obsidian asks: *Do you trust the author of this vault?* Tap **Trust author and e
 
 **On a phone,** tap the button with **three lines** at the bottom right. A list opens. It has everything you need.
 
-![Tap the three lines at the bottom right|600](05_Meta/Attachments/start-3-buttons.png)
+![Tap the three lines at the bottom right|600](08_Meta/Attachments/start-3-buttons.png)
 
 **On a computer,** the same buttons are small pictures on the thin bar at the far left.
 
@@ -74,15 +74,15 @@ Obsidian asks: *Do you trust the author of this vault?* Tap **Trust author and e
 2. Open the list → **Log something**. Type what you did. Tap **Save**.
 3. Under **Tasks today**, tap beside the empty box and type something you want to do.
 
-![Left: write what you did. Right: type a task|600](05_Meta/Attachments/start-4-log.png)
+![Left: write what you did. Right: type a task|600](08_Meta/Attachments/start-4-log.png)
 
 What you did now shows under **Log**, with the time. Tap the box in front of a task when it's done.
 
 **A task for later?** Tap **My task list**, then the small arrow in its corner, and type it there. To see every task you haven't finished, tap the **magnifying glass** at the bottom, type *Home*, and tap it. (Computer: hold **Ctrl**, press **O**.)
 
-![Left: the arrow in My task list. Right: every open task on Home|600](05_Meta/Attachments/start-5-result.png)
+![Left: the arrow in My task list. Right: every open task on Home|600](08_Meta/Attachments/start-5-result.png)
 
-**You're ready.** Next: open the page **START-HERE**.
+**You're ready.** Next: open the page [START-HERE](START-HERE.md).
 
 ## What do I use when?
 
@@ -95,9 +95,10 @@ What you did now shows under **Log**, with the time. Tap the box in front of a t
 | Stop the timer | Tap the **square** in the yellow bar → **Stop and save** | The same keys, then **Stop and save** |
 | Write a task for today | Under **Tasks today** in the daily note | The same |
 | Write a task for later | In **My task list**, tap the small arrow | The same |
+| Write class notes | **+** at the bottom, then three lines → **Insert template** → *T - Class Note* | Hold **Ctrl**, press **N**. Then **Ctrl** and **P**, type *Insert template* |
 | End my day | Answer a question under **End of the day** | The same |
 
-![The yellow bar while the timer runs. Tap the square to stop|420](05_Meta/Attachments/start-6-timer.png)
+![The yellow bar while the timer runs. Tap the square to stop|420](08_Meta/Attachments/start-6-timer.png)
 
 **Log or task?** **Log** is what you already did. **Tasks today** is what you will do.
 

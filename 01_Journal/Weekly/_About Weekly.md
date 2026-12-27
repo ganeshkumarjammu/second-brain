@@ -1,1 +1,1 @@
-One page for each week, named like `2027-W02`. Make a new page here, then insert the template **T - Weekly Review**. (Phone: three lines at the bottom right → **Insert template**.) 15 minutes on Sunday.
+Weekly reviews, named `YYYY-Www` (for example `2027-W02`). Make a new note here, then `Ctrl+P` → *Templates: Insert template* → `T - Weekly Review`. 30 minutes on Sunday: if you keep only one habit, keep this one.

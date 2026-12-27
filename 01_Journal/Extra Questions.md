@@ -1,6 +1,6 @@
-All optional. **Tap one to open it, copy it, and paste it in your daily page.** One a day is plenty. The copy button is in the corner of the box.
+All optional. **Open one, copy it, paste it in your daily note.** One a day is plenty. The copy button is in the corner of the box.
 
-👉 means something to do. If it's a task, write it under **Tasks today** in the daily page.
+👉 means something to do. If it's a task, write it under *Tasks today* in the daily note.
 
 ## 😊 Me
 

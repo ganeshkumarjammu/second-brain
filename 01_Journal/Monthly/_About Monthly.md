@@ -1,1 +1,1 @@
-One page for each month, named like `2027-01`. Make a new page here, then insert the template **T - Monthly Review**.
+Monthly reviews, named `YYYY-MM`. Make a new note here and insert the template `T - Monthly Review`. Do the money page of the month (`T - Money Month`) on the same day.
