@@ -6,35 +6,32 @@ review-cadence: monthly
 
 # 🛠 Skills & Craft
 
-> Knowledge you can't *do* anything with is trivia. This area is where knowing becomes doing.
+> Marks open the first door. What you can do opens the others.
 
 ## 🎯 The standard
-- 1–2 skills in deliberate practice at any time (not five)
-- Every skill has a project attached — practice without output is a hobby
-- I can name my current level and the evidence for it
+- I practise one skill outside my course at a time
+- I make something with it, not only watch videos
+- I can show my work to someone
 
-## 📊 Current state
-**Score /10:**
-**Last reviewed:**
+## 📊 Where I am now
+**Score /10:** 
+**Getting better or worse:** 
+**Last looked at:** 
 
-## 🎯 Skill portfolio
-| Skill | Level | In practice? | Project using it |
-|---|---|---|---|
-|  |  |  |  |
+## 🎯 My skills
+| Skill | Level | What I made with it |
+| --- | --- | --- |
+|  |  |  |
 
-## 🧭 Skill stack strategy
-> Rare combinations beat single excellence. You don't need to be top 1% at one thing — top 25% at three complementary things is rarer and more valuable.
-
-**My intended combination:**
-- 
-- 
-- 
+**Useful for every student:** clear writing, speaking in front of people, spreadsheets, typing, one more language, basic coding, cooking.
 
 ## 📚 Skill logs
+*Make one with the template `T - Skill Learning Log`.*
+
 ```base
 filters:
   and:
-    - 'file.hasTag("type/skill")'
+    - 'type == "skill"'
     - '!file.inFolder("08_Meta")'
 views:
   - type: table
@@ -47,17 +44,15 @@ views:
         direction: DESC
 ```
 
-## 🧪 Deliberate practice rules
-1. Practice at the edge of ability — comfortable practice is just repetition
-2. Get feedback fast; without feedback you rehearse your mistakes
-3. Isolate the weakest sub-skill and drill it
-4. Track failures, not just hours
-5. Ship regularly — a deadline teaches faster than a tutorial
+## 🧪 How to practise
+1. Do what is a little too hard for you.
+2. Ask someone to look at it soon.
+3. Work on the weakest part first.
+4. Finish small things often.
 
-## 🪞 Review prompts
-- Which skill have I plateaued on, and what specifically am I avoiding practicing?
-- What's a skill that would make everything else easier? (usually writing, or communication)
-- Am I collecting tutorials instead of building?
+## 🪞 Ask myself
+- Which one skill would make everything else easier?
+- Am I making things, or only saving tutorials?
 
 ## 📝 Notes and projects in this area
 ```base

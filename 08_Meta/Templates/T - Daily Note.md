@@ -1,6 +1,13 @@
 ---
 type: daily
 date: "{{date:YYYY-MM-DD}}"
+wake_up:
+last_bed_time:
+study_min:
+reading_min:
+pages_read:
+research_min:
+fitness_min:
 tags: [journal/daily]
 ---
 
@@ -14,14 +21,11 @@ tags: [journal/daily]
 ## Log
 - 
 
-## Ideas
-<!-- Start an idea with #idea and it shows up on the Home page. -->
-- 
+## Today in 5 lines
+- **Went well:** 
+- **Did not go well, and what I'll try:** 
+- **Learned or read:** 
+- **Did for family or others:** 
+- **Thankful for:** 
 
-## What I learned
-- 
-
-## Tonight
-- **What went well:** 
-- **What drained me:** 
-- **What I'll do differently tomorrow:** 
+## Notes

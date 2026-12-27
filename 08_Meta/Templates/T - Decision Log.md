@@ -3,38 +3,30 @@ type: decision
 date: "{{date:YYYY-MM-DD}}"
 status: decided
 area:
-reversible: yes
 tags: [type/decision]
 ---
 
-# ⚖️ {{title}}
+# {{title}}
 
-**Date:** {{date:YYYY-MM-DD}}
-**Reversible?** yes / no  ← *reversible decisions should be made fast; irreversible ones slow*
+> For choices such as a course, a college, an internship or a big purchase.
 
-## The decision
+**What I must decide, and by when:** 
+**Can I change it later?** yes / no. If yes, decide fast. If no, take your time.
 
-
-## Context — what forced this decision
-
-
-## Options considered
-| Option | Upside | Downside | Cost of being wrong |
-|---|---|---|---|
+## Choices
+| Choice | Good | Bad | Cost |
+| --- | --- | --- | --- |
 | A |  |  |  |
 | B |  |  |  |
 | Do nothing |  |  |  |
 
-## What I chose and why
+**Who I asked:** 
+
+## What I chose, and why
 
 
-## What I expect to happen
-<!-- Write the prediction BEFORE the outcome. This is how you calibrate. -->
-**Prediction:**
-**Confidence:** %
-**Check back on:** 
+**What I think will happen:** 
 
-## Outcome (fill in later)
-**What actually happened:**
-**Was my reasoning good, independent of the result?**
-**Lesson:**
+## Later
+**What really happened:** 
+**Lesson:** 

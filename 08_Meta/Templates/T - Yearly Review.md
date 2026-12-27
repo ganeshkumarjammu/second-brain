@@ -5,50 +5,40 @@ tasks: false
 tags: [journal/yearly]
 ---
 
-# {{date:YYYY}}
+# My year {{date:YYYY}}
 
-## 🧭 Theme of the year
-
-
-## 📖 The year in one page
+## The year on one page
 
 
-## 🏆 The 10 things I'm proudest of
-1.
+## What I'm proud of
+1. 
 
-## 💥 The 5 biggest mistakes — and the lesson from each
-1.
+## My biggest mistakes, and the lesson from each
+1. 
 
-## 📈 Where I measurably improved
-| Domain | Start of year | End of year |
-|---|---|---|
-| Health |  |  |
+## Where I got better
+| | Start of the year | End of the year |
+| --- | --- | --- |
+| Studies |  |  |
 | Skills |  |  |
-| Career |  |  |
+| Health |  |  |
 | Money |  |  |
-| Relationships |  |  |
+| Friends and family |  |  |
 
-## 🧠 Ideas that changed how I think
--
+## People who helped me
+- 
 
-## 📚 Books that mattered
--
+## Hard questions
+- What did I keep putting off, and why?
+- What did I say yes to only because others did?
+- Am I studying this because I want to? What would I choose today?
+- What can I do now that I couldn't do a year ago?
+- Do I live the way I tell others to live?
+- Who is doing better because I was there?
+- What keeps running well even when I'm not looking after it?
 
-## 👥 People who shaped this year
--
-
-## 🪞 Hard questions
-- What did I keep avoiding all year, and why?
-- What did I say yes to that I should have refused?
-- Who was I at the start of this year vs now?
-- What would last-year-me be surprised by?
-- What am I still pretending not to know?
-
-## 🎯 Next year
-**Theme:**
-**3 outcomes that would make it a great year:**
-1.
-2.
-3.
-**What I will deliberately stop:**
-**The identity I'm building toward:**
+## Next year
+- **Theme:** 
+- **Three results that would make it a great year:** 
+- **What I will stop:** 
+- **The person I'm becoming:** 

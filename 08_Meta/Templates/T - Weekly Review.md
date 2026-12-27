@@ -1,71 +1,109 @@
 ---
 type: weekly
 week: "{{date:gggg-[W]ww}}"
+date: "{{date:YYYY-MM-DD}}"
 tasks: false
 tags: [journal/weekly]
 ---
 
 # Week {{date:ww, gggg}}
 
-## ✅ Clear the decks
-- [ ] `00_Inbox` emptied to zero
-- [ ] Fleeting notes promoted or deleted
-- [ ] Every old task done, dated or deleted
+## Clear the decks
+- [ ] `00_Inbox` is empty
+- [ ] Every old task is done, dated or deleted
 - [ ] Every project has a next task
-- [ ] Calendar for next week reviewed
-- [ ] Desktop / downloads / phone photos cleared
+- [ ] Looked at next week's classes, tests and last days
+- [ ] Phone photos of the board or notes saved in the right subject
+- [ ] Bag, clothes and room ready for Monday
 
-## 🏆 Wins this week
--
-
-## ❌ Misses — and the actual cause
-| What slipped | Real reason (not "no time") |
-|---|---|
-|  |  |
-
-## 📚 What I learned
--
-
-## 🔗 Notes created this week
+## My week in numbers
 ```base
+formulas:
+  woke: 'if(wake_up, date(wake_up).format("HH:mm"))'
+  slept: 'if(last_bed_time && wake_up, (((number(date(wake_up)) - number(date(last_bed_time))) / 3600000 % 24 + 24) % 24).round(1))'
+properties:
+  formula.woke:
+    displayName: woke up
+  formula.slept:
+    displayName: hours slept
+summaries:
+  Average of filled days: 'values.filter(!value.isEmpty()).mean().round(1)'
 filters:
   and:
-    - 'file.inFolder("05_Notes")'
-    - '!file.name.startsWith("_About")'
-    - 'file.ctime > now() - "7 days"'
+    - 'file.inFolder("01_Journal/Daily")'
+    - 'type == "daily"'
+    - 'date(note.date) > date(this.date) - "7 days"'
+    - 'date(note.date) <= date(this.date)'
 views:
   - type: table
-    name: Notes
+    name: Week
     order:
       - file.name
-      - file.folder
+      - formula.woke
+      - formula.slept
+      - study_min
+      - reading_min
+      - pages_read
+      - research_min
+      - fitness_min
     sort:
-      - property: file.ctime
-        direction: DESC
+      - property: file.name
+        direction: ASC
+    summaries:
+      study_min: Sum
+      reading_min: Sum
+      pages_read: Sum
+      research_min: Sum
+      fitness_min: Sum
+      formula.slept: Average of filled days
 ```
 
-## 📊 Area check-in
-Rate 1–5. Anything at 2 or below gets an action next week.
+## Subjects
+| Subject | Missed a class? | Behind? | Next step |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## What went well this week
+- 
+
+## What slipped, and the real reason
+| What | Real reason (not "no time") |
+| --- | --- |
+|  |  |
+
+## What I learned
+- 
+
+## Moving forward
+*Two honest answers are enough.*
+
+- **What is stuck, and the first small step:** 
+- **What I did without being asked:** 
+- **What someone told me to improve, and what I'll try:** 
+- **Who I helped, met or called, and time with family:** 
+- **An idea from a book or my own research that I used:** 
+- **One step for my future work:** 
+
+## Area check-in
+Rate 1 to 5. Anything at 2 or below gets one action next week.
 
 | Area | Score | Note |
-|---|---|---|
-| Health & Fitness |  |  |
+| --- | --- | --- |
 | Mind & Learning |  |  |
-| Career & Work |  |  |
+| Health & Fitness |  |  |
 | Money & Finance |  |  |
 | Relationships |  |  |
+| Career & Work |  |  |
 | Skills & Craft |  |  |
+| Home & Environment |  |  |
 | Systems & Productivity |  |  |
 | Creativity & Output |  |  |
 | Philosophy & Self |  |  |
-| Home & Environment |  |  |
 
-## 🎯 Next week
-**The one thing that would make next week a success:**
+## Next week
+**The one thing that would make next week a success:** 
 
 **Top 3:**
-- [ ]
-- [ ]
-- [ ]
-
-**One experiment to run:**
+- [ ] 
+- [ ] 
+- [ ] 

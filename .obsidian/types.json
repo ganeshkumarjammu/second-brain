@@ -1,0 +1,21 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "date": "date",
+    "created": "date",
+    "deadline": "date",
+    "exam_date": "date",
+    "starts": "date",
+    "ends": "date",
+    "revised": "checkbox",
+    "study_min": "number",
+    "pages_read": "number",
+    "research_min": "number",
+    "fitness_min": "number",
+    "reading_min": "number",
+    "last_bed_time": "datetime",
+    "wake_up": "datetime"
+  }
+}

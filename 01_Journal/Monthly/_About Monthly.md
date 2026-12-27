@@ -1,1 +1,1 @@
-Monthly reviews, named `YYYY-MM`. Make a new note here, then insert the template `T - Monthly Review`. Look at every Area, archive finished projects, reread the month's permanent notes.
+Monthly reviews, named `YYYY-MM`. Make a new note here and insert the template `T - Monthly Review`. Do the money page of the month (`T - Money Month`) on the same day.

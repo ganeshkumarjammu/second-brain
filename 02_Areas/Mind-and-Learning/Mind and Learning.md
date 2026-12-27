@@ -1,53 +1,52 @@
 ---
 type: area
 tags: [type/area, area/mind]
-review-cadence: monthly
+review-cadence: weekly
 ---
 
 # 🧠 Mind & Learning
 
-> The compounding asset. One hour a day of real learning, held for ten years, makes you unrecognizable.
+> Reading a page again feels like learning. Answering a question without looking is learning.
 
 ## 🎯 The standard
-- Read deliberately every day (quantity is not the point — notes are)
-- Produce Permanent notes weekly, not just consume
-- Learn in public: teach, write, or ship something from what I learn
-- Deliberately expose myself to fields outside my own
+- I go to class, and look at my notes again the same day
+- I test myself instead of only reading
+- I ask when something isn't clear, within a week
 
-## 📊 Current state
-**Score /10:**
-**Trending:**
-**Last reviewed:**
+## 📊 Where I am now
+**Score /10:** 
+**Getting better or worse:** 
+**Last looked at:** 
 
-## 🎯 12-month vision
-**By this time next year I want to genuinely understand:**
-- 
+## 📖 My subjects
+```base
+filters:
+  and:
+    - 'type == "subject"'
+    - '!file.inFolder("08_Meta")'
+views:
+  - type: table
+    name: Subjects
+    order:
+      - file.name
+      - teacher
+      - exam_date
+    sort:
+      - property: exam_date
+        direction: ASC
+```
 
-## 📖 Current learning stack
-| What | Why | Status |
-|---|---|---|
-|  |  |  |
+## 🔁 How I study
+1. **Same day:** 10 minutes on today's class notes.
+2. **After 3 days:** answer my own questions without looking.
+3. **Every week:** solve problems or past papers in each subject.
+4. **Every mistake:** one line in the subject's *Mistakes* list. Solve it again after 3 days.
 
-## 🔁 Habits
 *With the Yukti plugin, add these as routines: you tick them off and see your days in a row.*
-- 30 min reading daily
-- 1 Permanent note per day
-- Weekly: reread 3 old notes
-- Monthly: teach one thing to someone
 
-## 📈 Metrics
-| Metric | This month | Target |
-|---|---|---|
-| Books finished |  | 2 |
-| Permanent notes |  | 8+ |
-| Topics taught to others |  | 1 |
+## ❓ What I want to find out
+*My personal research. Give a big question its own note with the template `T - Question`.*
 
-## 🧠 Knowledge
-- [[Knowledge|Knowledge dashboard]]
-- [[How to Take Smart Notes]]
-- [[Thinking Toolkit]]
-
-## ❓ What I'm actively curious about
 ```base
 filters:
   and:
@@ -64,6 +63,13 @@ views:
       - property: file.mtime
         direction: DESC
 ```
+
+**Help with notes:** [[How to Take Smart Notes]] · [[Thinking Toolkit]] · [[Knowledge]]
+
+## 🪞 Ask myself
+- Which subject am I avoiding, and what is the first small step?
+- Could I explain this week's hardest topic to a friend?
+- Am I studying, or only sitting with a book open?
 
 ## 📝 Notes and projects in this area
 ```base
@@ -83,9 +89,3 @@ views:
         direction: DESC
     limit: 20
 ```
-
-## 🪞 Review prompts
-- Am I learning, or just consuming content that feels like learning?
-- What did I believe a year ago that I now think is wrong?
-- What's the highest-leverage thing I could learn next, and why am I not learning it?
-- Where am I an expert? Where do I *think* I'm an expert but am not?

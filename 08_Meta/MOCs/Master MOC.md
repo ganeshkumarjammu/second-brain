@@ -20,8 +20,19 @@ Rule of thumb: **when a topic has 5+ notes, give it a MOC.**
 - [[Philosophy and Self|🕯 Philosophy & Self]]
 - [[Home and Environment|🏡 Home & Environment]]
 
+## Life basics
+- [[Money Basics|💰 Money]]
+- [[Health Basics|🩺 Health]]
+- [[Food and Cooking Basics|🍳 Food and cooking]]
+- [[Room and Laundry Basics|🧺 Room and laundry]]
+- [[Important Papers|📄 Important papers]]
+- [[Staying Safe|🛡 Staying safe]]
+- [[Writing to Teachers and Offices|✉️ Writing to teachers and offices]]
+- [[Emergency Contacts|🚨 Emergency contacts]]
+
 ## Dashboards
 - [[Home|🏠 Home]]
+- [[Study Hub|🎓 Study Hub]]
 - [[Review Hub|🔁 Review Hub]]
 - [[Knowledge|🧠 Knowledge]]
 - [[Reading|📚 Reading]]

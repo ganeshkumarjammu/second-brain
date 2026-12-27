@@ -6,37 +6,38 @@ tags: [meta]
 
 # 🗓 First 30 days
 
-Don't use everything on day one. Add one habit a week.
+Don't use everything on day one. Add a little each week.
 
-## Week 1: write and tick
-- [ ] Turn on the plugins and open [[START-HERE]]
-- [ ] Keep 2 or 3 projects and delete the other examples
+## Week 1: write
+- [ ] Fill in [[Emergency Contacts]]
+- [ ] Make a folder and a note for each subject
+- [ ] Keep 2 to 4 projects and delete the others
 - [ ] Log something with `Ctrl+Alt+L` every day, even one line
-- [ ] Finish one task a day from your *Top 3*
 
 **Done well = 5 daily notes.**
 
-## Week 2: plan
-- [ ] Fill in *Tonight* every evening
-- [ ] Do one 5-minute habit every day, and log it
+## Week 2: study
+- [ ] Write one class note a day, with 3 questions to test yourself
+- [ ] Put every assignment and exam date in
 - [ ] Do the first weekly review: 30 minutes on Sunday
 
-**Done well = an empty inbox once.**
+**Done well = no last day is only in your head.**
 
-## Week 3: learn
-- [ ] Write 3 notes about something you read or watched
-- [ ] Turn the best one into a permanent note, in your own words
-- [ ] Write down 3 questions you want to answer
+## Week 3: money and health
+- [ ] Make this month's money page and write what you spend for 7 days
+- [ ] Fill in pages read and fitness minutes for 7 days
+- [ ] Add one small routine in Yukti: sleep on time, a walk, 10 minutes of revision
 
-**Done well = one note that makes sense without its source.**
+**Done well = you know where your money went.**
 
 ## Week 4: look back
 - [ ] Do the monthly review
-- [ ] Use your notes for one real thing: a post, a decision, an explanation
+- [ ] Solve every old mistake again
+- [ ] Check where your papers are: [[Important Papers]]
 - [ ] Delete the folders and templates you never opened
 
 ## To keep it going
 1. **On a bad day, write one line.** That's enough.
-2. **Don't rearrange folders instead of working.**
-3. **Delete a lot.** Few good notes beat many unread ones.
+2. **In exam weeks, use only Top 3 and the Log.** The rest can wait.
+3. **Don't decorate the vault instead of studying.**
 4. **Keep the weekly review.** If you keep only one habit, keep that one.

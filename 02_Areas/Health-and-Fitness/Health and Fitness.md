@@ -6,48 +6,77 @@ review-cadence: weekly
 
 # 🏃 Health & Fitness
 
-> Every other area is downstream of this one. A tired brain cannot think, and no productivity system compensates for bad sleep.
+> A tired brain can't study. Sleep before an exam is worth more than one more chapter.
 
 ## 🎯 The standard
-- Sleep 7–8 hrs, consistent wake time
-- Move 5+ days/week (strength ≥2, cardio ≥2)
-- Eat mostly whole food; know roughly what I consume
-- No untreated pain or postponed check-ups
+- Sleep 7 to 9 hours, and get up at about the same time
+- Move every day, even a 20-minute walk
+- Eat real meals, breakfast too, and drink water
+- Tell someone when I feel low for more than two weeks
 
-## 📊 Current state
-**Score /10:**
-**Trending:** up / flat / down
-**Last reviewed:**
-
-## 🎯 12-month vision
-
+## 📊 Where I am now
+**Score /10:** 
+**Getting better or worse:** 
+**Last looked at:** 
 
 ## 🔁 Habits
+| Habit | How often | When |
+| --- | --- | --- |
+| Sleep on time | every day |  |
+| Walk, sport or exercise | every day |  |
+| Phone away before bed | every day |  |
+
 *With the Yukti plugin, add these as routines: you tick them off and see your days in a row.*
 
-| Habit | Cue | Frequency | Streak |
-|---|---|---|---|
-| Sleep by 11pm |  | daily |  |
-| Strength training |  | 3x/wk |  |
-| 8k steps |  | daily |  |
-| Water 3L |  | daily |  |
+## 📈 My last two weeks
+```base
+formulas:
+  woke: 'if(wake_up, date(wake_up).format("HH:mm"))'
+  slept: 'if(last_bed_time && wake_up, (((number(date(wake_up)) - number(date(last_bed_time))) / 3600000 % 24 + 24) % 24).round(1))'
+properties:
+  formula.woke:
+    displayName: woke up
+  formula.slept:
+    displayName: hours slept
+summaries:
+  Average of filled days: 'values.filter(!value.isEmpty()).mean().round(1)'
+filters:
+  and:
+    - 'file.inFolder("01_Journal/Daily")'
+    - 'type == "daily"'
+views:
+  - type: table
+    name: Days
+    order:
+      - file.name
+      - formula.woke
+      - formula.slept
+      - fitness_min
+    sort:
+      - property: file.name
+        direction: DESC
+    limit: 14
+    summaries:
+      fitness_min: Sum
+      formula.slept: Average of filled days
+```
 
-## 📈 Metrics
-| Metric | Baseline | Current | Target |
-|---|---|---|---|
-| Weight |  |  |  |
-| Resting HR |  |  |  |
-| Sleep avg |  |  |  |
-| Lift PRs |  |  |  |
-| Energy 1-10 |  |  |  |
+## 🩺 My health notes
+| | |
+| --- | --- |
+| **Blood group** |  |
+| **Allergies** |  |
+| **Medicines** |  |
+| **Doctor or clinic** |  |
+| **Health card or insurance** |  |
+| **Last check-up, teeth, eyes** |  |
 
-## 🍽 Nutrition notes
-- 
+**Basics:** [[Health Basics]] · [[Food and Cooking Basics]] · [[Emergency Contacts]]
 
-## 🩺 Medical log
-| Date | What | Outcome |
-|---|---|---|
-|  |  |  |
+## 🪞 Ask myself
+- What limits my energy most: sleep, food, movement or worry?
+- What pain or problem am I ignoring?
+- Who can I talk to when it gets too much?
 
 ## 📝 Notes and projects in this area
 ```base
@@ -67,11 +96,3 @@ views:
         direction: DESC
     limit: 20
 ```
-
-## 🪞 Review prompts
-- What is my energy actually limited by right now — sleep, food, movement, or stress?
-- What injury or symptom am I ignoring?
-- Is my training producing measurable progress, or just activity?
-
-## 📚 Resources
-- [[ ]]

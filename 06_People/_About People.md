@@ -1,1 +1,1 @@
-One note per person who matters, template `T - Person`. Log interactions and follow-ups. Keeping this current is the difference between a network and a contact list.
+One note for each person who matters: friends, classmates, seniors, teachers, family. Template `T - Person`. Write what you talked about, so you remember it next time.

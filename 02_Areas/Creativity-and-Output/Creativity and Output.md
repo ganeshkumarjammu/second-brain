@@ -6,62 +6,35 @@ review-cadence: monthly
 
 # 🎨 Creativity & Output
 
-> A second brain that only takes input is a hoard. This area is the exhaust pipe — where thinking becomes something other people can see.
+> Make something of your own: a drawing, a video, a song, a small app, a story.
 
 ## 🎯 The standard
-- I publish/ship something at least monthly
-- I write regularly, whether or not anyone reads it
-- Ideas get executed, not just collected
+- I finish one small thing a month
+- I share it with at least one person
 
-## 📊 Current state
-**Score /10:**
-**Last reviewed:**
+## 📊 Where I am now
+**Score /10:** 
+**Getting better or worse:** 
+**Last looked at:** 
 
-## 💡 Idea bank
-| Idea | Type | Energy 1-5 | Status |
-|---|---|---|---|
+## 💡 Ideas
+| Idea | Kind | How much I want it, 1 to 5 |
+| --- | --- | --- |
+|  |  |  |
+
+## 📤 What I made
+| Date | What | Who saw it | What they said |
+| --- | --- | --- | --- |
 |  |  |  |  |
 
-## 📤 Shipped
-| Date | What | Where | Response |
-|---|---|---|---|
-|  |  |  |  |
+## 🎯 Good to remember
+- Many small tries teach more than one perfect one.
+- Make first, then scroll.
+- Being bored is useful. That's when ideas come.
 
-## ✍️ Writing pipeline
-**Drafting:**
-**Editing:**
-**Published:**
-
-## 🧠 Where my raw material comes from
-```base
-filters:
-  and:
-    - 'file.inFolder("05_Notes/Permanent")'
-    - '!file.name.startsWith("_About")'
-views:
-  - type: table
-    name: Notes
-    order:
-      - file.name
-      - area
-    sort:
-      - property: file.mtime
-        direction: DESC
-    limit: 10
-```
-> Every published piece should be assembled from Permanent notes you already wrote. If writing feels like starting from a blank page, you're skipping the distill step.
-
-## 🎯 Creative principles
-- Volume beats perfection early; quality emerges from quantity
-- Ship at 80% — the last 20% is usually for your ego, not the reader
-- Create before you consume — mornings for output, evenings for input
-- Steal like an artist: combine two influences nobody has combined
-- Boredom is a precondition for ideas. Stop filling every gap with a screen.
-
-## 🪞 Review prompts
-- What have I made this month that didn't exist before?
-- What idea have I been "researching" instead of starting?
-- Am I consuming 10x what I create? Fix the ratio.
+## 🪞 Ask myself
+- What did I make this month that didn't exist before?
+- Which idea have I been "planning" instead of starting?
 
 ## 📝 Notes and projects in this area
 ```base

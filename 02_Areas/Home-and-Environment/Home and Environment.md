@@ -6,50 +6,45 @@ review-cadence: monthly
 
 # 🏡 Home & Environment
 
-> You don't rise to the level of your discipline; you fall to the level of your environment. Design the room and it will do the work for you.
+> Your room decides half your habits. Make the good ones easy.
 
 ## 🎯 The standard
-- Workspace is set up so the right action is the easy action
-- Physical and digital clutter under control
-- Home admin (bills, repairs, documents) never becomes an emergency
+- My desk is clear when I start to study
+- My papers are where I can find them in 2 minutes
+- I do my share at home, in the hostel or in the flat
 
-## 📊 Current state
-**Score /10:**
-**Last reviewed:**
+## 📊 Where I am now
+**Score /10:** 
+**Getting better or worse:** 
+**Last looked at:** 
 
-## 🖥 Workspace design
-| Behaviour I want | Environmental change that makes it easier |
-|---|---|
-| Deep work | phone in another room |
-| Reading | book on the pillow |
-| Less scrolling | app removed from home screen |
+## 🪑 My study place
+| What I want | What makes it easier |
+| --- | --- |
+| Study without the phone | the phone stays in another room or in the bag |
+| Start fast | tomorrow's book is open on the desk tonight |
 |  |  |
 
-## 🧹 Maintenance
-| Task | Frequency | Last done |
-|---|---|---|
-| Deep clean |  |  |
-| Digital declutter (files, photos, downloads) |  |  |
-| Backup check |  |  |
-| Subscription audit |  |  |
+## 🧹 Room jobs
+| Job | How often | Last done |
+| --- | --- | --- |
+| Clothes | every week |  |
+| Clean the room | every week |  |
+| Copy of notes, photos and files | every month |  |
 
-## 📄 Important documents & where they live
-| Document | Location |
-|---|---|
-|  |  |
+## 📄 Where my papers are
+| Paper | Original | Copy |
+| --- | --- | --- |
+| ID card |  |  |
+| Mark sheets and certificates |  |  |
+| Fee receipts |  |  |
 
-## 🛒 Things to buy / fix
-- [ ] 
+**Basics:** [[Room and Laundry Basics]] · [[Important Papers]] · [[Staying Safe]]
 
-## 🧰 Setup notes
-**Computer:**
-**Phone:**
-**Desk:**
-
-## 🪞 Review prompts
-- What in my environment makes a bad habit easy?
-- What do I own that I haven't used in a year?
-- Is there anything broken I've normalized living with?
+## 🪞 Ask myself
+- What in my room makes it easy to waste time?
+- Is something broken that I've got used to?
+- What does someone else always do at home that I could take over?
 
 ## 📝 Notes and projects in this area
 ```base

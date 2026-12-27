@@ -6,43 +6,44 @@ review-cadence: monthly
 
 # ❤️ Relationships
 
-> The single strongest predictor of a good life. Also the easiest area to let quietly decay while you're "busy".
+> Friends, family and teachers carry you through the hard weeks. Stay in touch before you need them.
 
 ## 🎯 The standard
-- The people who matter hear from me without needing to chase
-- I'm present when I'm with people — phone away
-- I give more than I take, and I ask when I need help
-- I actively make new connections, not just maintain old ones
+- I call home, and not only when I need something
+- I have two or three friends I can be honest with
+- I help others, and I ask for help
 
-## 📊 Current state
-**Score /10:**
-**Trending:**
-**Last reviewed:**
+## 📊 Where I am now
+**Score /10:** 
+**Getting better or worse:** 
+**Last looked at:** 
 
-## 👥 Inner circle — reach out monthly
-| Person | Last contact | Next touch |
-|---|---|---|
+## 👥 People close to me
+| Person | Last talked | Next time |
+| --- | --- | --- |
 |  |  |  |
 
-## 🤝 Keep warm — reach out quarterly
-| Person | Last contact |
-|---|---|
-|  |  |
+## 🎓 Teachers and seniors who can guide me
+| Person | Subject or topic | What to ask |
+| --- | --- | --- |
+|  |  |  |
 
-## 🌱 Want to know better
-- 
+## 🏠 My family
+| Person | What matters to them now | What I can do for them |
+| --- | --- | --- |
+|  |  |  |
 
-## 🎁 Gift & occasion tracker
+## 🎁 Birthdays
 | Person | Date | Idea |
-|---|---|---|
+| --- | --- | --- |
 |  |  |  |
 
-## 👤 All people notes
+## 👤 Everyone
 ```base
 filters:
   and:
     - 'file.inFolder("06_People")'
-    - '!file.name.startsWith("_About")'
+    - 'type == "person"'
 views:
   - type: table
     name: People
@@ -55,12 +56,14 @@ views:
         direction: ASC
 ```
 
-## 🪞 Review prompts
-- Who have I not spoken to in 3+ months that I'd be sad to lose?
-- Who has been giving more than receiving in our relationship lately?
-- Who drains me, and why do I keep saying yes?
-- When did I last reach out to someone with no agenda?
-- Am I a person others would want in *their* inner circle?
+**Useful:** [[Emergency Contacts]] · [[Writing to Teachers and Offices]]
+
+## 🪞 Ask myself
+- Who have I not talked to for a month and miss?
+- Who makes me better, and who only drains me?
+- Who could I introduce to someone who can help them?
+- When did I last listen without giving advice?
+- Am I saying yes because I want to, or because everyone does?
 
 ## 📝 Notes and projects in this area
 ```base

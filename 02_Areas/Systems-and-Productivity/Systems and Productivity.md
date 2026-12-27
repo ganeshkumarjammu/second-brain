@@ -6,58 +6,45 @@ review-cadence: monthly
 
 # ⚙️ Systems & Productivity
 
-> Goals set direction; systems produce results. If you're relying on motivation, you don't have a system.
+> A simple plan you follow beats a perfect plan you drop.
 
 ## 🎯 The standard
-- Nothing important lives only in my head
-- Weekly review actually happens
-- Deep work blocks are protected and real
-- Recurring work is automated, templated, or delegated
+- Every test and last day is written down, not only in my head
+- The weekly review happens
+- I start early enough to sleep before an exam
 
-## 📊 Current state
-**Score /10:**
-**Last reviewed:**
+## 📊 Where I am now
+**Score /10:** 
+**Getting better or worse:** 
+**Last looked at:** 
 
-## 🗓 My ideal week
+## 🗓 My normal week
 | | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
-|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | Morning |  |  |  |  |  |  |  |
-| Midday |  |  |  |  |  |  |  |
+| Afternoon |  |  |  |  |  |  |  |
 | Evening |  |  |  |  |  |  |  |
 
-## 🔁 Routines
-**Morning:**
-1. 
+## 🔁 Every evening, 5 minutes
+1. Fill in *Today in 5 lines* in the daily note.
+2. Choose tomorrow's top 3.
+3. Pack the bag and put the phone away.
 
-**Shutdown (this one matters most):**
-1. Capture loose ends to Inbox
-2. Update today's Daily Note reflection
-3. Set tomorrow's top 3
-4. Close everything
+## ⏱ When it's hard to start
+- Do only 5 minutes. You can stop after that, but usually you won't.
+- Study 25 to 45 minutes, then take a real break away from the screen.
+- Big task? Write only the next small step.
+- If it takes less than 2 minutes, do it now.
 
-## 🤖 Automations & tools
-| Job | Tool | Status |
-|---|---|---|
+## 🧱 What annoys me again and again
+| What | How often | Fix |
+| --- | --- | --- |
 |  |  |  |
 
-## 🧱 Friction log
-Every time something annoys you twice, log it. Fix the ones that repeat.
-| Friction | How often | Fix |
-|---|---|---|
-|  |  |  |
-
-## ⏱ Focus principles
-- One priority at a time. "Priorities" plural is how nothing ships.
-- Timebox, don't task-list. Work expands to fill available time.
-- The first 90 minutes of the day are worth the next six. Don't sell them to email.
-- If it takes <2 minutes, do it now. Otherwise capture it.
-- Say no by default. Every yes is a mortgage on future time.
-
-## 🪞 Review prompts
-- What did I do this week that a template, script, or someone else could have done?
-- Where did my time actually go vs where I intended it to go?
-- What am I tracking that I never look at? Stop tracking it.
-- Is my system too heavy to survive a bad week? If yes, simplify it now.
+## 🪞 Ask myself
+- Where did my time really go this week?
+- What do I do the night before that I could do a week before?
+- Is my plan too big for a bad week? Then make it smaller.
 
 ## 📝 Notes and projects in this area
 ```base

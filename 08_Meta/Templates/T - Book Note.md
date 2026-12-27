@@ -2,7 +2,7 @@
 type: book
 created: "{{date:YYYY-MM-DD}}"
 author:
-year:
+kind:
 status: reading
 started: "{{date:YYYY-MM-DD}}"
 finished:
@@ -13,50 +13,30 @@ tags: [type/literature, source/book]
 
 # 📕 {{title}}
 
-| | |
-|---|---|
-| **Author** |  |
-| **Published** |  |
-| **Read** |  |
-| **Rating** | ⭐️ /5 |
+<!-- For books outside your college subjects. kind: self-help / people / work / money / home and family / life story / novel / other -->
 
 **Why I picked it up:** 
 
-**One-line verdict:** 
+**The book in 3 lines:** 
 
----
+## Ideas worth keeping
+| Page | Idea, in my own words | Where I can use it |
+| --- | --- | --- |
+|  |  |  |
 
-## 🧭 The book in 3 sentences
-1.
-2.
-3.
+## A person in this book
+<!-- Real or made up. What did they do when it was hard? What would I have done? -->
+- 
 
-## 🔑 Big ideas
-### 1. 
-### 2. 
-### 3. 
-
-## 📝 Chapter notes
-### Ch. 1 — 
-
-
-## 💬 Quotes worth keeping
+## Lines I like
 > 
-> — p. 
 
-## 🤔 Where the author is wrong or oversimplifying
+## Where I don't agree
+- 
 
-
-## ⚡ What I will actually DO differently
-- [ ] 
+## What I will try
 - [ ] 
 
-## 🌱 Promote to Permanent notes
-- [ ] [[ ]]
-
-## 🔗 Related
-- Books:: [[ ]]
-- Ideas:: [[ ]]
-
-## 🔁 Revisit
-- Reread when::
+## After two weeks
+- **Did I try it, and what happened:** 
+- **Who I told about this book:** 

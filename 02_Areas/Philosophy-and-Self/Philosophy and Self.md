@@ -6,58 +6,42 @@ review-cadence: quarterly
 
 # 🕯 Philosophy & Self
 
-> Every other area optimizes *how* you live. This one asks *why*, and whether you'd endorse the answer.
+> Marks tell you how an exam went. They don't tell you who you are.
 
 ## 🎯 The standard
-- I know what I value and can name it
-- My calendar reflects my stated values (this is the real test)
-- I sit with hard questions instead of outrunning them
+- I know what matters to me, and I can name it
+- I don't compare my inside with other people's photos
+- I make time to be quiet
 
-## 📊 Current state
-**Score /10:**
-**Last reviewed:**
+## 📊 Where I am now
+**Score /10:** 
+**Getting better or worse:** 
+**Last looked at:** 
 
-## 🧭 My values — ranked, because unranked values are decoration
+## 🧭 What matters to me, in order
 1. 
 2. 
 3. 
-4. 
-5. 
-
-**Evidence from last month that I actually live by #1:**
 
 ## 🎭 Who I'm becoming
-**The identity I'm building:** "I'm the kind of person who..."
+**I'm the kind of person who:** 
 
-**Behaviors that prove it:**
-- 
+**What I did this month that shows it:** 
 
-**Behaviors that contradict it:**
-- 
+## 🧘 What calms me
+| What | How often |
+| --- | --- |
+|  |  |
 
-## 🪞 Standing questions
-- What am I optimizing for, really?
-- What would I do if I weren't afraid?
-- Whose approval am I chasing, and do I respect them?
-- What would I regret not doing?
-- If today repeated for a year, who would I become?
-- What am I pretending not to know?
-- What's the story I tell about myself that isn't true anymore?
+## 📜 What life taught me
+*One line each time you learn something the hard way.*
 
-## 🧘 Practices
-| Practice | Frequency | Why |
-|---|---|---|
-| Journaling |  |  |
-| Meditation / stillness |  |  |
-| Solitude, no input |  |  |
-
-## 📜 Principles I've earned the hard way
-<!-- Add one every time life teaches you something expensive. -->
 1. 
 
-## 💀 Memento mori
-Weeks lived: ____ / ~4,000
-> Not morbid. Clarifying. Most things you're anxious about won't matter in a month.
+## 🪞 Ask myself
+- What am I doing only because others expect it?
+- What would I try if I weren't afraid of failing?
+- What will I be glad I did, five years from now?
 
 ## 📝 Notes and projects in this area
 ```base

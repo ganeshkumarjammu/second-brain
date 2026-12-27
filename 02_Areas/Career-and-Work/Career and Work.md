@@ -6,60 +6,48 @@ review-cadence: monthly
 
 # 💼 Career & Work
 
+> You don't need to know your whole career now. Try things, and keep proof of what you did.
+
 ## 🎯 The standard
-- Doing work that is visibly valuable, not just busy
-- Growing in skill and reputation each quarter
-- Not the smartest person in the room
-- Compensation reflects value delivered
+- I try one new thing each semester: a club, a project, an internship
+- My CV is one page and always ready
+- I write down what I did while I still remember it
 
-## 📊 Current state
-**Role:**
-**Score /10:**
-**Trending:**
-**Last reviewed:**
+## 📊 Where I am now
+**Score /10:** 
+**Getting better or worse:** 
+**Last looked at:** 
 
-## 🎯 12-month vision
-**Title / scope:**
-**Skills I'll have:**
-**Proof I'll be able to point to:**
-
-## 🏆 Wins log — keep this current, you'll need it
-| Date | What I did | Impact (numbers if possible) |
-|---|---|---|
+## 🧭 What I might want to do
+| Kind of work | Why it interests me | A small way to try it |
+| --- | --- | --- |
 |  |  |  |
 
-## 🎯 Goals this quarter
-- [ ] 
+## 🏆 What I've done
+*This becomes your CV. Write numbers when you can: marks, people, money, days.*
 
-## 👥 Key people
-```base
-filters:
-  and:
-    - 'file.inFolder("06_People")'
-    - '!file.name.startsWith("_About")'
-views:
-  - type: table
-    name: People
-    order:
-      - file.name
-      - relationship
-      - last-contact
-    sort:
-      - property: last-contact
-        direction: ASC
-```
-
-## 🧭 Career questions to revisit quarterly
-- Am I building leverage, or just trading hours?
-- Would I hire current-me for the job I want in 2 years? What's missing?
-- Who is one level ahead of me, and what do they do that I don't?
-- If I lost this job tomorrow, what would I actually have — skills, network, proof?
-- Is my work compounding, or resetting every year?
-
-## 💬 Feedback received
-| Date | From | What they said | What I did about it |
-|---|---|---|---|
+| Date | What I did | Result | Proof |
+| --- | --- | --- | --- |
 |  |  |  |  |
+
+## 📨 Where I applied
+| Place | Role | Date | Last day | Answer |
+| --- | --- | --- | --- | --- |
+|  |  |  |  |  |
+
+## 👥 People I can ask
+Seniors, teachers, relatives, people who already do this work. Keep them in `06_People`.
+
+| Person | What they do | How I know them | Last talked |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+**How to start:** ask one real question, say thank you, and tell them later what you did with the answer.
+
+## 🪞 Ask myself
+- What do I enjoy so much that I forget the time?
+- What would someone pay me to do today? In two years?
+- Who does the work I want, and have I asked them how they got there?
 
 ## 📝 Notes and projects in this area
 ```base

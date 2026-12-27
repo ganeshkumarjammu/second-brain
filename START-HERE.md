@@ -5,64 +5,66 @@ tasks: false
 
 # 🧠 Start here
 
-This vault does two jobs: it helps you **finish what matters**, and it helps you **keep what you learn**.
+This vault helps you with three things: **your studies, your daily life, and what you want to become.**
 
-## Your first 10 minutes
+## Your first 15 minutes
 
-1. Open `03_Projects`. There are six examples: delete the folders you don't need.
-2. In one you keep, write what "done" means and your first real task.
-3. Press `Ctrl+Alt+L`, write what you just did, and press `Ctrl+Enter`. Your first daily note is ready.
-4. Open [[Home]] and pin it. It shows your projects and open tasks.
+1. Open `06_People` → [[Emergency Contacts]] and fill in the first five.
+2. Open `04_Resources/Subjects`. Copy the way *Example Subject* is made: one folder for each of your subjects. Write the exam dates.
+3. Open `03_Projects`. Keep 2 to 4 projects and delete the others.
+4. Press `Ctrl+Alt+L`, write what you just did, and press `Ctrl+Enter`. Your first daily note is ready.
+5. Open [[Home]] and pin it.
 
 ## Every day and every week
 
-| When | Do this | With the Yukti plugin |
-| --- | --- | --- |
-| Morning | Write your *Top 3 today* in the daily note | **Today** suggests tasks and shows what fits |
-| During the day | `Ctrl+Alt+L` for what you did, `Ctrl+Alt+F` to time it | The crosshair icon times a task from your list |
-| Evening | Fill in *Tonight* in the daily note | **Plan tomorrow** |
-| Sunday, 30 min | Empty `00_Inbox` and write a weekly review | **Review** lists your old tasks |
+| When | Do this |
+| --- | --- |
+| Morning | Choose your *Top 3 today* in the daily note, or in Yukti → **Today** |
+| In or after class | A class note in the subject's folder. A photo of the board is fine |
+| While you study | `Ctrl+Alt+F` starts a timer. The crosshair icon times a task from your list |
+| Evening, 2 min | Fill in the numbers at the top of the daily note and *Today in 5 lines*. A few words each. Skip what doesn't fit today |
+| Sunday, 30 min | Empty `00_Inbox` and write a weekly review |
 
-No Yukti? Everything here works without it. The README says how to add it later.
+The numbers are your wake-up time and last bed time, minutes of study, minutes and pages read in books outside college, minutes of research and minutes of fitness. Fill in only the ones you care about: [[Home]], [[Reading]] and [[Health and Fitness]] add them up and work out your hours of sleep.
 
 ## Where does it go?
 
 | It is… | Put it in |
 | --- | --- |
-| One thing to do | `- [ ] my task` in its project, or in [[Tasks Inbox]] |
+| Notes from a class | `04_Resources/Subjects`, in the subject's folder |
+| One thing to do | `- [ ] my task` in its project, or Yukti → **Add task** |
+| An assignment | *Assignments and Lab Work*, with `[due:: 2027-01-20]` |
 | Something with an end and more than one step | `03_Projects` |
-| A part of life that never ends, like health | `02_Areas` |
-| What someone else said: a book, a video | `04_Resources` |
+| A part of life: money, health, friends | `02_Areas` |
+| How to do everyday things | `04_Resources/Life-Basics` |
+| A book outside college: self-help, a life story, a novel | `04_Resources/Books` |
+| A video or article | `04_Resources` |
 | Your own idea or question | `05_Notes` |
 | About a person | `06_People` |
 | Not sure | `00_Inbox` |
 
-**Project or area?** *Run a half marathon by December* ends, so it's a project. *Fitness* never ends, so it's an area.
+**Subject, project or area?** *Physics* is a subject. *Pass the physics exam in May* ends, so it's a project. *Health* never ends, so it's an area.
 
-## Make a new project
+## Use a template
 
-1. In `03_Projects`, make a folder with the project's name.
-2. Inside it, make a note with the same name.
-3. `Ctrl+P` → **Insert template** → `T - Project`.
+Make a new note, then `Ctrl+P` → **Insert template** → choose one.
 
-Yukti does all three with **New project**. The other templates work the same way: make a note, then insert the template.
+| For | Template |
+| --- | --- |
+| A subject, a class | `T - Subject`, `T - Class Note` |
+| A semester, a week, a month, a year | `T - Semester Plan`, `T - Weekly Review`, `T - Monthly Review`, `T - Yearly Review` |
+| This month's money | `T - Money Month` |
+| A big choice | `T - Decision Log` |
+| A skill, a book, a person | `T - Skill Learning Log`, `T - Book Note`, `T - Person` |
 
-## How notes make you smarter
-
-1. **Fleeting:** a quick, messy thought. Keep it or delete it within a week.
-2. **Literature:** what a book, article or video says, in your own words.
-3. **Permanent:** one idea, written as a full sentence, linked to two other notes.
-4. **Questions:** what you want to find out.
-
-More about this: [[How to Take Smart Notes]].
+New projects are easier in Yukti → Projects → **New project**.
 
 ## Names
 
 - Days `2027-01-15` · weeks `2027-W02` · months `2027-01`
-- Permanent notes say something: *Compounding beats intensity*, not *Compounding*
-- Books: `Book - Deep Work - Cal Newport`
+- Class notes: the topic, for example *Newton's second law*
 - Mark an idea with `#idea`, anywhere, and it shows up on [[Home]]
 
 ---
 
-Next: [[Home]] · [[First 30 Days]] · [[FAQ]]
+Next: [[Home]] · [[Study Hub]] · [[First 30 Days]] · [[FAQ]]

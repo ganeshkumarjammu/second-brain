@@ -8,12 +8,12 @@ tags: [type/project]
 
 # Health
 
-> An example. For things that repeat, such as a daily walk, the Yukti plugin has routines.
+> For a goal with an end. For things that repeat, such as sleep or a walk, add a routine in Yukti.
 
 **Done when:** I have reached the one health goal I wrote here.
 
 ## Tasks
-- [ ] Choose one health goal for the next 3 months [est:: 10m]
-- [ ] Book the check-up I have been putting off [est:: 10m]
+- [ ] Choose one health goal for this semester [est:: 10m]
+- [ ] Save the emergency numbers in Emergency Contacts [est:: 10m]
 
 ## Notes

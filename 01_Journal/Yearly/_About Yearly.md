@@ -1,1 +1,1 @@
-Yearly reviews, named `YYYY`. Make a new note here, then insert the template `T - Yearly Review`. Half a day, once a year.
+One review for each year, named `YYYY`. Make a new note here and insert the template `T - Yearly Review`. The holidays are a good time.

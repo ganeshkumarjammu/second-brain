@@ -23,6 +23,7 @@ For each item ask: **what is this, and what do I do with it?**
 | A task | [[Tasks Inbox]], or its project in `03_Projects` |
 | A commitment with an end date | `03_Projects` |
 | An ongoing responsibility | `02_Areas` |
+| Notes from a class | the subject's folder in `04_Resources/Subjects` |
 | Notes about a source | `05_Notes/Literature` |
 | A half-formed idea | `05_Notes/Fleeting` |
 | A finished thought | `05_Notes/Permanent` |

@@ -8,7 +8,7 @@ tags: [type/project]
 
 # Exam Preparation
 
-> An example. Change the name to your exam and put the exam date in `deadline` above.
+> Change the name to your exam and put its date in `deadline` above. One project for each big exam.
 
 **Done when:** I have sat the exam, after at least 3 full timed papers.
 

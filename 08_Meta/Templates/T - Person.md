@@ -2,25 +2,26 @@
 type: person
 created: "{{date:YYYY-MM-DD}}"
 relationship:
-company:
 last-contact:
 tags: [type/person]
 ---
 
-# 👤 {{title}}
+# {{title}}
 
 | | |
-|---|---|
+| --- | --- |
+| **Who** | classmate / senior / teacher / family / friend |
 | **How we met** |  |
-| **Relationship** |  |
-| **Role / company** |  |
-| **Location** |  |
+| **Subject or work** |  |
 | **Birthday** |  |
 
-## What they're into
+## What they like
 - 
 
-## What they're working on right now
+## What they are good at
+- 
+
+## What is hard for them right now
 - 
 
 ## What I can help them with
@@ -29,12 +30,8 @@ tags: [type/person]
 ## What I can learn from them
 - 
 
-## Interaction log
-### {{date:YYYY-MM-DD}}
-- 
+## When we talked
+- {{date:YYYY-MM-DD}}: 
 
-## Follow-ups
+## To do
 - [ ] 
-
-## Related
-- [[ ]]

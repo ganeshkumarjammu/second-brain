@@ -7,63 +7,46 @@ tags: [journal/monthly]
 
 # {{date:MMMM YYYY}}
 
-## 📖 The month in one paragraph
+## The month in 3 lines
 
 
-## 🏆 Top 3 accomplishments
-1.
-2.
-3.
+## Best 3 things
+1. 
+2. 
+3. 
 
-## 📉 Top 3 disappointments — and what they taught me
-1.
-2.
-3.
+## What didn't work, and what it taught me
+1. 
+2. 
 
-## 🚀 Projects
-**Completed:**
-**Started:**
-**Killed (and why):**
-**Stalled (be honest about why):**
+## Studies
+- **Subject going well:** 
+- **Subject I'm avoiding, and why:** 
+- **Attendance:** 
+- **Test marks:** 
+- **Books outside studies, and what I used from them:** 
+- **What I found out in my own research:** 
 
-## 🧠 Intellectual growth
-**Books/courses finished:**
-**Best idea I encountered:**
-**Belief I changed my mind about:**
-**Skill measurably better than last month:**
+## Projects
+- **Finished:** 
+- **Not moving, and why:** 
 
-## 🔗 Permanent notes written
-```base
-filters:
-  and:
-    - 'file.inFolder("05_Notes/Permanent")'
-    - '!file.name.startsWith("_About")'
-    - 'file.ctime > now() - "30 days"'
-views:
-  - type: table
-    name: Notes
-    order:
-      - file.name
-      - area
-    sort:
-      - property: file.ctime
-        direction: DESC
-```
+## Money
+- **In / out / saved:** 
+- **Fees or dues coming up:** 
+- **Best and worst thing I bought:** 
 
-## 🩺 Area audit
-Which area did I neglect most?
-What is the cost of continuing to neglect it?
+## Me
+- **What changed this month, and how I dealt with it:** 
+- **Words that hurt me, and what I did with them:** 
+- **A choice I made, and how it turned out:** 
+- **Something I worked for that didn't come. What is still in my hands:** 
+- **If I live every month like this one, where am I in 3 years:** 
+- **Sleep, food, fitness:** 
+- **People I should call, at home and outside:** 
+- **Which area did I forget?** 
 
-## 💰 Money
-**In / Out / Saved:**
-**Biggest waste:**
-**Best purchase:**
-
-## 🎯 Next month
-**Theme for the month:**
-**3 outcomes:**
-1.
-2.
-3.
-**One habit to install:**
-**One thing to stop doing:**
+## Next month
+- **Three results I want:** 
+- **One habit to start:** 
+- **One thing to stop:** 

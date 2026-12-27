@@ -8,7 +8,7 @@ tags: [type/project]
 
 # Hobby
 
-> An example. Change the name to what you enjoy: guitar, cooking, painting, a garden.
+> Change the name to what you enjoy: guitar, cricket, drawing, coding for fun.
 
 **Done when:** I have finished one thing I can show to a friend.
 
