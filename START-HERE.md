@@ -1,6 +1,13 @@
-# Start here
+---
+tags: [meta]
+tasks: false
+---
 
-## Only remember this
+# 🧠 Start here
+
+This vault helps you with three things: **your studies, your daily life, and what you want to become.**
+
+## ⚡ Only remember this
 
 1. **Morning:** open today's page. (Phone: three lines at the bottom right → **Open today's daily note**.)
 2. **During the day:** write what you did. (Three lines → **Log something**.) Something to do? In the same window, tap **Task**.
@@ -8,52 +15,100 @@
 
 **On a computer:** [[GETTING-STARTED#What do I use when?|these keys]] do the same.
 
-That is enough. The rest is for later.
+That is enough. Everything below is extra, for when you want it.
 
-## Try it now
+## 🚀 Try it now
 
-New here? Do these in order.
+**First time?** [[GETTING-STARTED]] shows how to open this notebook, with pictures. **New to typing notes?** [[How to Write]] takes 3 minutes.
 
 | Step | Do this | You should see |
 | --- | --- | --- |
 | 1 | Open today's page | A page with today's date |
 | 2 | Three lines → **Log something**. Write *I opened my notebook*. Tap **Save** | A line with the time under **Log** |
 | 3 | Three lines → **Log something** → **Task**. Type something you have to do. Tap **Add task** | Your task, when you tap **My task list** in today's page |
-| 4 | Tap the box in front of it | The task has a line through it |
+| 4 | Tap the box in front of it | A line through the task |
 | 5 | Tap the empty space under the first question in **End of the day**. Type a few words | Your answer. That's a full day |
 | 6 | Three lines → **Start the timer**. Write what you are doing. Tap **Start** | A yellow bar with a clock. To stop, tap the square, then **Stop and save** |
-| 7 | Three lines → **Open Yukti** | Every task you haven't finished |
+| 7 | Three lines → **Open Yukti** | Your tasks and projects |
 
-New to typing notes? Read [[How to Write]]. It takes 3 minutes.
+## 📅 Every day and every week
 
-## Where does it go?
-
-| It is… | Write it in |
+| When | Do this |
 | --- | --- |
-| Something to do | **Log something** → **Task**. It goes into **My task list** |
-| The 1 to 3 things that matter today | **Tasks today** in the daily page |
-| A big job with many steps | A project. In Yukti, tap the small **folder** at the top, then the folder with a **plus** beside it |
-| Something to keep | `03_Notes` |
-| Not sure | `00_Inbox` |
+| Morning, 1 min | In the daily note: one thing you are thankful for, and a look at *Tasks today* |
+| Something to do comes up | **Log something** → **Task**. It shows up in the daily note: tap *My task list* to open it |
+| In or after class | A class note in the subject's folder. A photo of the board is fine |
+| While you study | **Start the timer** |
+| Evening, 2 min | Fill in the numbers at the top of the daily note and *End of the day*. A few words each. Skip what doesn't fit today. Want more? [[Extra Questions]] |
+| Sunday, 30 min | Empty `00_Inbox` and write a weekly review |
 
-## Once a week, once a month
+## 🙃 How to fail with this vault
 
-Make a new page in `01_Journal/Weekly` or `01_Journal/Monthly`. Then insert the template **T - Weekly Review** or **T - Monthly Review**. (A template is a page with the questions already written.) Phone: three lines → **Insert template**.
-
-## How to fail with this notebook
+*Want it to be useless? Do the left side. Otherwise, do the right side.*
 
 | To fail | Instead |
 | --- | --- |
-| Miss a day, feel bad, and quit | Leave that day empty. Start again today |
+| Use everything on day one | Only the three steps at the top, for one week |
+| Miss a day, feel bad, and stop | Leave that day empty. Start again today |
 | Answer every question every night | Answer one. One word is fine |
-| Write tasks and never look at them | Open **My task list** every morning |
-| Keep the only copy on one phone | Copy the whole folder somewhere else every month |
+| Write tasks and never look at them | Open *My task list* every morning |
+| Write class notes and never read them again | Revise from the list on [[Home]], then tick `revised` |
+| Work on ten projects at once | Keep 2 to 4 |
+| Spend the evening on colours and themes | Write one line first |
+| Keep the only copy on one device | Copy the whole vault folder to a second place every month |
+| Write passwords, PINs or card numbers in it | Never. Not even for a day |
 
-## Good to know
+## 🗒️ What is in the daily note?
 
-- **Change the questions:** open `T - Daily Note` in `05_Meta/Templates` and change it. New days use your version.
-- **Don't rename** the heading **Log** or the page `Tasks Inbox`.
-- **The boxes at the top:** write only a number. Energy: 1 is very tired, 5 is full of energy.
-- **Want to write more?** Copy a set from [[Extra Questions]].
+| Part | What goes there |
+| --- | --- |
+| The top | Wake-up, last bed time, energy, and minutes of study, reading, research and fitness |
+| 🌅 Start of the day | What you are thankful for |
+| ✅ Tasks today | Type a task, or click **My task list** to open the tasks you added |
+| 🕒 Log | What you did, with the time. Day Logger writes here |
+| 🌙 End of the day | Short questions, easiest first. A few words each |
+| 📝 Notes | Anything else |
 
-[[GETTING-STARTED]] · [[How to Write]] · [[Home]] · [[Extra Questions]]
+Fill in only the numbers you care about: [[Home]], [[Reading]] and [[Health and Fitness]] add them up and work out your hours of sleep.
+
+## 🧭 Where does it go?
+
+| It is… | Put it in |
+| --- | --- |
+| Notes from a class | `04_Resources/Subjects`, in the subject's folder |
+| One thing to do | `- [ ] my task` in its project, or **Log something** → **Task** |
+| An assignment | *Assignments and Lab Work*, with `[due:: 2027-01-20]` |
+| Something with an end and more than one step | `03_Projects` |
+| A part of life: money, health, friends | `02_Areas` |
+| How to do everyday things | `04_Resources/Life-Basics` |
+| A book outside college: self-help, a life story, a novel | `04_Resources/Books` |
+| A video or article | `04_Resources` |
+| Your own idea or question | `05_Notes` |
+| About a person | `06_People` |
+| Not sure | `00_Inbox` |
+
+**Subject, project or area?** *Physics* is a subject. *Pass the physics exam in May* ends, so it's a project. *Health* never ends, so it's an area.
+
+## 📋 Use a template
+
+A template is a page with the questions already written. Make a new note, then insert one. (Phone: three lines → **Insert template**. Computer: hold **Ctrl**, press **P**, type *Insert template*.)
+
+| For | Template |
+| --- | --- |
+| A subject, a class | `T - Subject`, `T - Class Note` |
+| A semester, a week, a month, a year | `T - Semester Plan`, `T - Weekly Review`, `T - Monthly Review`, `T - Yearly Review` |
+| This month's money | `T - Money Month` |
+| A big choice | `T - Decision Log` |
+| A skill, a book, a person | `T - Skill Learning Log`, `T - Book Note`, `T - Person` |
+
+New projects are easier in Yukti → Projects → **New project**.
+
+## 🏷️ Names
+
+- Days `2027-01-15` · weeks `2027-W02` · months `2027-01`
+- Class notes: the topic, for example *Newton's second law*
+- Mark an idea with `#idea`, anywhere, and it shows up on [[Home]]
+
+---
+
+Next: [[GETTING-STARTED]] · [[How to Write]] · [[Home]] · [[Study Hub]] · [[Extra Questions]] · [[First 30 Days]] · [[FAQ]]

@@ -1,0 +1,1 @@
+One folder for each subject. Inside: a note with the same name (template `T - Subject`), your class notes (template `T - Class Note`), and photos or PDFs. Copy the way *Example Subject* is made, then delete it.

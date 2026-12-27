@@ -48,7 +48,7 @@ A plugin is a small helper inside the app. This notebook comes with two:
 
 Obsidian asks: *Do you trust the author of this vault?* Tap **Trust author and enable plugins**.
 
-![Tap Trust author and enable plugins. Then both plugins are on|600](05_Meta/Attachments/start-1-trust.png)
+![Tap Trust author and enable plugins. Then both plugins are on|600](08_Meta/Attachments/start-1-trust.png)
 
 ### It didn't ask, or you chose the other button?
 
@@ -58,7 +58,7 @@ Obsidian asks: *Do you trust the author of this vault?* Tap **Trust author and e
 4. Tap **Exit Restricted mode**.
 5. Check that **Day Logger** and **Yukti** are switched on.
 
-![Tap the gear, then Exit Restricted mode|600](05_Meta/Attachments/start-2-restricted.png)
+![Tap the gear, then Exit Restricted mode|600](08_Meta/Attachments/start-2-restricted.png)
 
 > [!WARNING]
 > Don't look for them under *Browse*. They are not in the app's store. They came with your download.
@@ -67,7 +67,7 @@ Obsidian asks: *Do you trust the author of this vault?* Tap **Trust author and e
 
 **On a phone,** tap the button with **three lines** at the bottom right. A list opens. It has everything you need.
 
-![Tap the three lines at the bottom right|600](05_Meta/Attachments/start-3-buttons.png)
+![Tap the three lines at the bottom right|600](08_Meta/Attachments/start-3-buttons.png)
 
 **On a computer,** the same buttons are small pictures on the thin bar at the far left.
 
@@ -77,15 +77,15 @@ Obsidian asks: *Do you trust the author of this vault?* Tap **Trust author and e
 2. Open the list → **Log something**. Type what you did. Tap **Save**.
 3. Open the list → **Log something** → **Task**. Type something you have to do. Tap **Add task**.
 
-![Left: write what you did. Right: add a task|600](05_Meta/Attachments/start-4-log.png)
+![Left: write what you did. Right: add a task|600](08_Meta/Attachments/start-4-log.png)
 
 What you did now shows under **Log**, with the time. Your task is in **My task list**: tap it to open it. Tap the box in front of a task when it's done.
 
 **What is left to do?** Open the list → **Open Yukti**. It shows every task you haven't finished.
 
-![Left: My task list and Log in the daily page. Right: Yukti|600](05_Meta/Attachments/start-5-result.png)
+![Left: My task list and Log in the daily page. Right: Yukti|600](08_Meta/Attachments/start-5-result.png)
 
-**You're ready.** Next: open the page **START-HERE**.
+**You're ready.** Next: open the page [START-HERE](START-HERE.md).
 
 ## What do I use when?
 
@@ -98,9 +98,10 @@ What you did now shows under **Log**, with the time. Your task is in **My task l
 | Stop the timer | Tap the **square** in the yellow bar → **Stop and save** | The same keys, then **Stop and save** |
 | Write a task | **Log something** → **Task** | Hold **Ctrl** and **Alt**, press **L**, then pick **Task** |
 | See what is left to do | **Open Yukti** | The board picture on the thin bar at the far left |
+| Write class notes | **+** at the bottom, then three lines → **Insert template** → *T - Class Note* | Hold **Ctrl**, press **N**. Then **Ctrl** and **P**, type *Insert template* |
 | End my day | Answer a question under **End of the day** | The same |
 
-![The yellow bar while the timer runs. Tap the square to stop|420](05_Meta/Attachments/start-6-timer.png)
+![The yellow bar while the timer runs. Tap the square to stop|420](08_Meta/Attachments/start-6-timer.png)
 
 **Which one?** **Day Logger** is for what you already did. **Yukti** is for what you will do.
 

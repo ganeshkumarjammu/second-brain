@@ -2,10 +2,10 @@
   "includeFolders": [],
   "excludeFolders": [
     ".trash",
-    "04_Archive",
-    "05_Meta"
+    "07_Archive",
+    "08_Meta"
   ],
-  "projectsFolder": "02_Projects",
+  "projectsFolder": "03_Projects",
   "taskNoteTag": "task",
   "noteVocab": "default",
   "ignoreHeadings": [],
@@ -47,9 +47,9 @@
   "calendar": "list",
   "calendarSide": false,
   "celebrate": true,
-  "newTaskAs": "line",
+  "newTaskAs": "note",
   "taskTemplate": "",
-  "tasksFolder": "02_Projects/Tasks",
+  "tasksFolder": "03_Projects/Tasks",
   "goalsFolder": "",
   "staleDays": 14,
   "dailyMinutes": 120,
