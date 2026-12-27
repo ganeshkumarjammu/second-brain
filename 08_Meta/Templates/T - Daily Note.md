@@ -13,19 +13,22 @@ tags: [journal/daily]
 
 # {{date:dddd, DD MMMM YYYY}}
 
-## Top 3 today
+## Start of the day
+- **Thankful for:** 
+
+## Tasks today
 - [ ] 
-- [ ] 
-- [ ] 
+
+> [!todo]- My task list
+> ![[Tasks Inbox#Inbox tasks]]
 
 ## Log
 - 
 
-## Today in 5 lines
+## End of the day
 - **Went well:** 
 - **Did not go well, and what I'll try:** 
 - **Learned or read:** 
 - **Did for family or others:** 
-- **Thankful for:** 
 
 ## Notes

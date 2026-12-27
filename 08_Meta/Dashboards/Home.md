@@ -10,7 +10,8 @@ tags: [meta/dashboard]
 ## Today
 | I want to… | Do this |
 | --- | --- |
-| Choose what to do | *Top 3 today* in the daily note, from the tasks below |
+| See what to do | *Tasks today* in the daily note |
+| Add a task | `Ctrl+Alt+L` → **Task** |
 | Write down what I did | `Ctrl+Alt+L` |
 | Time my study | `Ctrl+Alt+F` |
 | Open today's note | The calendar icon on the left, or `Ctrl+P` → *Open today's daily note* |

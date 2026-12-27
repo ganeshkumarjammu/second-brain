@@ -38,6 +38,6 @@ Don't use everything on day one. Add a little each week.
 
 ## To keep it going
 1. **On a bad day, write one line.** That's enough.
-2. **In exam weeks, use only Top 3 and the Log.** The rest can wait.
+2. **In exam weeks, use only *Tasks today* and the *Log*.** The rest can wait.
 3. **Don't decorate the vault instead of studying.**
 4. **Keep the weekly review.** If you keep only one habit, keep that one.

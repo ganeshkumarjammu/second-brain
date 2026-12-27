@@ -7,7 +7,7 @@ tags: [meta/dashboard]
 
 | How often | Time | Do |
 | --- | --- | --- |
-| Every evening | 2 min | Fill in the numbers and *Today in 5 lines* in the daily note |
+| Every evening | 2 min | Fill in the numbers and *End of the day* in the daily note |
 | Every week | 30 min | A weekly note from `T - Weekly Review` |
 | Every month | 45 min | A monthly note from `T - Monthly Review`, and the money page `T - Money Month` |
 | Every semester | 1 hour | A plan from `T - Semester Plan`, and the checklist below |

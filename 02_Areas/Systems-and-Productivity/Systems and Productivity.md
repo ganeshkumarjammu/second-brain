@@ -26,8 +26,8 @@ review-cadence: monthly
 | Evening |  |  |  |  |  |  |  |
 
 ## 🔁 Every evening, 5 minutes
-1. Fill in *Today in 5 lines* in the daily note.
-2. Choose tomorrow's top 3.
+1. Fill in *End of the day* in the daily note.
+2. Tick what is done, and add tomorrow's tasks.
 3. Pack the bag and put the phone away.
 
 ## ⏱ When it's hard to start
