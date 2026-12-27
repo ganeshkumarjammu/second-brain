@@ -58,12 +58,9 @@ Your day then looks like this:
 
 Yukti shows what to do today, all your projects on a board, your routines, and a timer to focus. Its settings are already in this vault, so there's nothing to set up, and your notes stay as they are.
 
-1. Download [`daily-log-and-tasks` (ZIP)](https://github.com/ganeshkumarjammu/second-brain/archive/refs/heads/daily-log-and-tasks.zip) and unzip it somewhere else.
-2. In your own vault: Settings → Community plugins → the **folder icon** beside *Installed plugins*. This opens your `plugins` folder.
-3. From the unzipped download, copy the folder `.obsidian/plugins/yukti` into it. If you're asked, choose to merge or replace.
-4. Restart Obsidian, then turn on **Yukti** in Settings → Community plugins.
+**[Add Yukti: a guide with pictures and the download](https://github.com/ganeshkumarjammu/second-brain/tree/add-yukti-to-daily-log)** (about 2 minutes)
 
-Your vault is now the same as the `daily-log-and-tasks` version, with all your notes still in it. (On a Mac, press `Cmd+Shift+.` to see the `.obsidian` folder.)
+In short: copy the `yukti` folder into your plugins folder, press *Reload plugins*, and turn it on. Your vault is then the same as the [`daily-log-and-tasks`](https://github.com/ganeshkumarjammu/second-brain/tree/daily-log-and-tasks) version.
 
 ## The folders
 
