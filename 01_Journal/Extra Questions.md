@@ -1,91 +1,229 @@
-All optional. **Pick one group, copy it, paste it in your daily note.** The copy button is in the corner of each box. Delete what you don't want.
+All optional. **Open one, copy it, paste it in your daily note.** One a day is plenty. The copy button is in the corner of the box.
 
-## 😊 Quick and easy
-For any day.
+## 😊 Me
 
-```text
-😄 What made me smile today?
+> [!question]- 🏃 My body
+> ```text
+> 🏃 How did I move today?
+>
+> 🏃 What did I eat that was good for me?
+>
+> 🏃 How will I sleep better tonight?
+> ```
 
-👋 Who did I talk to today?
+> [!question]- 👀 Getting to know me
+> ```text
+> 👀 What gave me energy today?
+>
+> 👀 What made me angry or jealous?
+>
+> 👀 What did I notice about myself?
+> ```
 
-🏃 What did I do for my body today?
+> [!question]- 📖 Something new
+> ```text
+> 📖 What question did I ask today?
+>
+> 📖 What did I learn outside class?
+>
+> 📖 What do I want to learn next?
+> ```
 
-🏁 What did I finish today?
-```
+> [!question]- 🤞 My word
+> ```text
+> 🤞 Did I keep my word today?
+>
+> 🤞 Was I honest when it was hard?
+>
+> 🤞 What do I need to put right?
+> ```
 
-## 🧩 When something is stuck
-A hard sum, a bug, a quarrel, a plan that failed.
+## ✅ My work
 
-```text
-🧩 What is the problem, in one line?
+> [!question]- 🏁 Finish it
+> ```text
+> 🏁 What did I finish today?
+>
+> 🏁 What have I started and not finished?
+>
+> 🏁 What is the last step, and when will I do it?
+> ```
 
-🔍 Why did it really happen?
+> [!question]- 🙌 Nobody asked me
+> ```text
+> 🙌 What did I do without being told?
+>
+> 🙌 What did I see that needed doing?
+>
+> 🙌 What will I take care of tomorrow?
+> ```
 
-💡 What are three ways to fix it?
+> [!question]- ⏰ I didn't feel like it
+> ```text
+> ⏰ What did I do anyway?
+>
+> ⏰ What did I put off?
+>
+> ⏰ When exactly will I do it?
+> ```
 
-👣 What is the smallest first step?
+> [!question]- 🔎 Check once more
+> ```text
+> 🔎 What did I check twice today?
+>
+> 🔎 What small mistake did I find?
+>
+> 🔎 What would a stranger notice in my work?
+> ```
 
-🙋 Who can help me?
-```
+> [!question]- 💡 Make it simple
+> ```text
+> 💡 What confused me today?
+>
+> 💡 Can I say it in one line?
+>
+> 💡 What is the one thing that matters most?
+> ```
 
-## ✅ Getting things done
-For days when work piles up.
+> [!question]- 🔁 Make it easier
+> ```text
+> 🔁 What do I do again and again?
+>
+> 🔁 What makes it slow?
+>
+> 🔁 Can a list or a fixed time do it for me?
+> ```
 
-```text
-🙌 What did I do without being told?
+## 👥 Other people
 
-⏰ What did I do even when I didn't feel like it?
+> [!question]- 👋 New people
+> ```text
+> 👋 Who did I meet or talk to today?
+>
+> 👋 What do they enjoy?
+>
+> 👋 Who should I call after a long time?
+> ```
 
-🔎 What did I check twice before saying "done"?
+> [!question]- 🤝 Someone did better
+> ```text
+> 🤝 Who did I help today?
+>
+> 🤝 Whose good work did I praise?
+>
+> 🤝 What can I share that will help others?
+> ```
 
-📌 What have I started and not finished?
+> [!question]- 🌟 What people are good at
+> ```text
+> 🌟 Who surprised me today?
+>
+> 🌟 What is a friend really good at?
+>
+> 🌟 Have I told them?
+> ```
 
-🔁 What do I do every week that I could make easier?
-```
+> [!question]- 👂 Talking and listening
+> ```text
+> 👂 Did I listen, or only wait to talk?
+>
+> 👂 Did they understand me?
+>
+> 👂 What could I say more simply?
+> ```
 
-## 👥 Me and other people
-For days with friends, family or a team.
+> [!question]- 👥 Working together
+> ```text
+> 👥 What did we do better together?
+>
+> 👥 Whose idea was better than mine?
+>
+> 👥 Who was left out?
+> ```
 
-```text
-🤝 Who did I help do better today?
+> [!question]- 💛 Someone's hard day
+> ```text
+> 💛 Who had a hard day?
+>
+> 💛 How did they feel?
+>
+> 💛 What did I do for them?
+> ```
 
-🌟 What is someone near me really good at?
+> [!question]- 🪞 I do it first
+> ```text
+> 🪞 What did I do that others can copy?
+>
+> 🪞 Do I do what I tell others to do?
+>
+> 🪞 Who learns from how I behave?
+> ```
 
-👂 Did I listen, or only wait to talk?
+## 🌧️ Hard days
 
-💛 Who had a hard day, and what did I do for them?
+> [!question]- 🧩 Something is stuck
+> ```text
+> 🧩 What is the problem, in one line?
+>
+> 🧩 Why did it really happen?
+>
+> 🧩 What are three ways to fix it?
+>
+> 🧩 What is the smallest first step?
+> ```
 
-📞 Who did I meet, or call after a long time?
+> [!question]- 🌊 Plans changed
+> ```text
+> 🌊 What changed today?
+>
+> 🌊 How did I handle it?
+>
+> 🌊 What good can come from it?
+> ```
 
-🙌 What did we do better together than alone?
-```
+> [!question]- 💬 Someone corrected me
+> ```text
+> 💬 What did they tell me?
+>
+> 💬 Which part is true?
+>
+> 💬 What will I do differently?
+> ```
 
-## 🌧️ On a hard day
-Go slowly. One question is enough.
+> [!question]- 🩹 Words that hurt
+> ```text
+> 🩹 What was said?
+>
+> 🩹 Will it matter in a year?
+>
+> 🩹 How will I use it to get better?
+> ```
 
-```text
-💬 What did someone tell me to improve?
+> [!question]- 🍃 Big feelings
+> ```text
+> 🍃 What did I feel most today?
+>
+> 🍃 What started it?
+>
+> 🍃 What is not in my hands? What is?
+> ```
 
-🩹 Which words hurt me, and what will I do with them?
+## 🧭 Looking ahead
 
-🌊 What changed today, and how did I handle it?
+> [!question]- 🔀 I had to choose
+> ```text
+> 🔀 What did I choose today?
+>
+> 🔀 Why did I choose it?
+>
+> 🔀 What did I forget to check first?
+> ```
 
-🍃 What is not in my hands? What is?
-```
-
-## 🧭 Thinking ahead
-For a quiet evening or a Sunday.
-
-```text
-🔀 What did I choose today, and why?
-
-🌱 What did I do today that will help me in 3 years?
-
-🤞 Did I keep my word today?
-
-🪞 Do I do what I tell others to do?
-
-👀 What did I notice about myself today?
-
-📖 What do I want to learn next?
-```
+> [!question]- 🌱 Three years from now
+> ```text
+> 🌱 What did I do today that will still matter?
+>
+> 🌱 What small thing should I start now?
+>
+> 🌱 What feels good today but costs me later?
+> ```
