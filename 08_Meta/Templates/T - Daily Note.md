@@ -22,7 +22,7 @@ tags: [journal/daily]
 - [ ] 
 
 > [!todo]- My task list
-> ![[Tasks Inbox#📥 Inbox tasks]]
+> ![[Tasks Inbox]]
 
 ## 🕒 Log
 - 

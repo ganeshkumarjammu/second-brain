@@ -61,7 +61,7 @@ You don't need them. Every folder in `03_Projects` is a project, and `status` in
 ## ✅ Where do my tasks go?
 
 - **In a project:** under `## Tasks` in the project's note.
-- **Without a project:** in [[Tasks Inbox]].
+- **Without a project:** in [[Tasks Inbox]]. They also show in the daily note, under *My task list*. Once a week, move each one to its project or delete it.
 - **In any other note:** they can stay there. [[Home]] lists every open task.
 
 ## ⏱️ What does `[est:: 15m]` mean?
