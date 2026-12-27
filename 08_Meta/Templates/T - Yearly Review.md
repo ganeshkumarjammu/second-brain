@@ -13,7 +13,7 @@ tags: [journal/yearly]
 ## 🏆 What I'm proud of
 1. 
 
-## 🔧 My biggest mistakes, and the lesson from each
+## 🔧 Mistakes, and what they taught me
 1. 
 
 ## 📈 Where I got better
@@ -29,16 +29,16 @@ tags: [journal/yearly]
 - 
 
 ## ❓ Hard questions
-- What did I keep putting off, and why?
-- What did I say yes to only because others did?
-- Am I studying this because I want to? What would I choose today?
-- What can I do now that I couldn't do a year ago?
-- Do I live the way I tell others to live?
-- Who is doing better because I was there?
-- What keeps running well even when I'm not looking after it?
+- What did I keep putting off?
+- Where did I just follow others?
+- Would I choose this course again?
+- What can I do now that I could not before?
+- Do I do what I tell others to do?
+- Who did I help do better?
+- What now runs well without me?
 
 ## ➡️ Next year
 - **Theme:** 
-- **Three results that would make it a great year:** 
+- **Three results I want:** 
 - **What I will stop:** 
 - **The person I'm becoming:** 

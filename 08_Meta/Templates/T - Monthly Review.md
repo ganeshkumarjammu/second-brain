@@ -15,21 +15,21 @@ tags: [journal/monthly]
 2. 
 3. 
 
-## 🔧 What didn't work, and what it taught me
+## 🔧 What didn't work? What did I learn?
 1. 
 2. 
 
 ## 📚 Studies
 - **Subject going well:** 
-- **Subject I'm avoiding, and why:** 
+- **Subject I'm avoiding:** 
 - **Attendance:** 
 - **Test marks:** 
-- **Books outside studies, and what I used from them:** 
-- **What I found out in my own research:** 
+- **Books I read:** 
+- **What I found out:** 
 
 ## 📁 Projects
 - **Finished:** 
-- **Not moving, and why:** 
+- **Stuck:** 
 
 ## 💰 Money
 - **In / out / saved:** 
@@ -37,13 +37,13 @@ tags: [journal/monthly]
 - **Best and worst thing I bought:** 
 
 ## 🪞 Me
-- **What changed this month, and how I dealt with it:** 
-- **Words that hurt me, and what I did with them:** 
-- **A choice I made, and how it turned out:** 
-- **Something I worked for that didn't come. What is still in my hands:** 
-- **If I live every month like this one, where am I in 3 years:** 
+- **What changed?** 
+- **Words that hurt, and what I did:** 
+- **A choice I made:** 
+- **Didn't get? What can I still do?** 
+- **Living like this, where am I in 3 years?** 
 - **Sleep, food, fitness:** 
-- **People I should call, at home and outside:** 
+- **People to call:** 
 - **Which area did I forget?** 
 
 ## ➡️ Next month

@@ -15,7 +15,7 @@ tags: [journal/daily]
 # {{date:dddd, DD MMMM YYYY}}
 
 ## 🌅 Start of the day
-**🙏 What am I thankful for this morning?**
+**🙏 What am I thankful for?**
 
 
 ## ✅ Tasks today
@@ -28,22 +28,22 @@ tags: [journal/daily]
 - 
 
 ## 🌙 End of the day
-**🌟 What went well or worked today, and who and what made my day better?**
+**🌟 What went well? Who helped?**
 
 
-**🔧 What didn't go well or didn't work today, and what will I try next time?**
+**🔧 What didn't go well? What next?**
 
 
-**💪 Which challenge or discomfort am I grateful for today?**
+**💪 What was hard but good for me?**
 
 
-**💡 What new things did I learn today?**
+**💡 What did I learn?**
 
 
-**🏠 What did I do for my family or others?**
+**🏠 What did I do for others?**
 
 
-**💎 What one thing from today do I want to remember forever?**
+**💎 What will I always remember?**
 
 
 ## 📝 Notes
