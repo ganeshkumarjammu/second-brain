@@ -12,9 +12,9 @@ tags: [journal/weekly]
 - [ ] `00_Inbox` is empty
 - [ ] Every old task is done, dated or deleted
 - [ ] Every project has a next task
-- [ ] Next week's classes and tests checked
-- [ ] Class photos saved in their subject
-- [ ] Ready for Monday
+- [ ] Looked at next week's classes, tests and last days
+- [ ] Phone photos of the board or notes saved in the right subject
+- [ ] Bag, clothes and room ready for Monday
 
 ## 📈 My week in numbers
 ```base
@@ -70,7 +70,7 @@ views:
 ## 🌟 What went well this week
 - 
 
-## 🔧 What slipped, and why
+## 🔧 What slipped, and the real reason
 | What | Real reason (not "no time") |
 | --- | --- |
 |  |  |
@@ -81,12 +81,12 @@ views:
 ## 🚀 Moving forward
 *Two honest answers are enough.*
 
-- **Stuck on? First small step?** 
-- **Did without being asked:** 
-- **Advice I got:** 
-- **People I helped or met:** 
-- **Idea I used from a book:** 
-- **Step for my future work:** 
+- **What is stuck, and the first small step:** 
+- **What I did without being asked:** 
+- **What someone told me to improve, and what I'll try:** 
+- **Who I helped, met or called, and time with family:** 
+- **An idea from a book or my own research that I used:** 
+- **One step for my future work:** 
 
 ## 🧭 Area check-in
 Rate 1 to 5. Anything at 2 or below gets one action next week.
@@ -105,7 +105,7 @@ Rate 1 to 5. Anything at 2 or below gets one action next week.
 | Philosophy & Self |  |  |
 
 ## ➡️ Next week
-**One big thing:** 
+**The one thing that would make next week a success:** 
 
 **Top 3:**
 - [ ] 
