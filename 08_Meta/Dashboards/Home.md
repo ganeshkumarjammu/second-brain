@@ -39,7 +39,7 @@ views:
 
 ## Open tasks
 ```query
-task-todo:/\S/ -path:08_Meta -path:07_Archive -file:README
+task-todo:/[^\s\[\]*-]/ -path:08_Meta -path:07_Archive -file:README
 ```
 
 ## Ideas
