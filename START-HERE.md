@@ -26,14 +26,27 @@ This vault helps you with three things: **your studies, your daily life, and wha
 | Evening, 2 min | Fill in the numbers at the top of the daily note and *End of the day*. A few words each. Skip what doesn't fit today. Want more? [[Extra Questions]] |
 | Sunday, 30 min | Empty `00_Inbox` and write a weekly review |
 
-The numbers are your wake-up time and last bed time, your energy out of 5, minutes of study, minutes and pages read in books outside college, minutes of research and minutes of fitness. Fill in only the ones you care about: [[Home]], [[Reading]] and [[Health and Fitness]] add them up and work out your hours of sleep.
+On a phone, tap the **notebook icon** instead of `Ctrl+Alt+L`, and the **play icon** instead of `Ctrl+Alt+F`.
+
+## 🗒️ What is in the daily note?
+
+| Part | What goes there |
+| --- | --- |
+| The top | Wake-up, last bed time, energy, and minutes of study, reading, research and fitness |
+| 🌅 Start of the day | What you are thankful for |
+| ✅ Tasks today | Type a task, or click **My task list** to open the tasks you added |
+| 🕒 Log | What you did, with the time. Day Logger writes here |
+| 🌙 End of the day | Short questions, easiest first. A few words each |
+| 📝 Notes | Anything else |
+
+Fill in only the numbers you care about: [[Home]], [[Reading]] and [[Health and Fitness]] add them up and work out your hours of sleep.
 
 ## 🧭 Where does it go?
 
 | It is… | Put it in |
 | --- | --- |
 | Notes from a class | `04_Resources/Subjects`, in the subject's folder |
-| One thing to do | `- [ ] my task` in its project, or Yukti → **Add task** |
+| One thing to do | `- [ ] my task` in its project, or `Ctrl+Alt+L` → **Task** |
 | An assignment | *Assignments and Lab Work*, with `[due:: 2027-01-20]` |
 | Something with an end and more than one step | `03_Projects` |
 | A part of life: money, health, friends | `02_Areas` |
@@ -68,4 +81,4 @@ New projects are easier in Yukti → Projects → **New project**.
 
 ---
 
-Next: [[Home]] · [[Study Hub]] · [[First 30 Days]] · [[FAQ]]
+Next: [[Home]] · [[Study Hub]] · [[Extra Questions]] · [[First 30 Days]] · [[FAQ]]

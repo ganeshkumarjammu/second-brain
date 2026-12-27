@@ -13,12 +13,14 @@ Don't use everything on day one. Add a little each week.
 - [ ] Make a folder and a note for each subject
 - [ ] Keep 2 to 4 projects and delete the others
 - [ ] Log something with `Ctrl+Alt+L` every day, even one line
+- [ ] Answer the first question under *End of the day*. The others can wait
 
 **Done well = 5 daily notes.**
 
 ## 📚 Week 2: study
 - [ ] Write one class note a day, with 3 questions to test yourself
 - [ ] Put every assignment and exam date in
+- [ ] Add small tasks with `Ctrl+Alt+L` → **Task**, and tick them in the daily note
 - [ ] Do the first weekly review: 30 minutes on Sunday
 
 **Done well = no last day is only in your head.**
@@ -32,6 +34,7 @@ Don't use everything on day one. Add a little each week.
 
 ## 🔁 Week 4: look back
 - [ ] Do the monthly review
+- [ ] Try one set from [[Extra Questions]]
 - [ ] Solve every old mistake again
 - [ ] Check where your papers are: [[Important Papers]]
 - [ ] Delete the folders and templates you never opened

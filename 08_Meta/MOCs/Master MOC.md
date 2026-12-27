@@ -39,6 +39,9 @@ Rule of thumb: **when a topic has 5+ notes, give it a MOC.**
 
 ## 📖 Method notes
 - [[START-HERE]]
+- [[First 30 Days|🗓 First 30 days]]
+- [[FAQ|❓ FAQ]]
+- [[Extra Questions|💬 Extra questions]]
 - [[How to Take Smart Notes|✍️ How to take smart notes]]
 - [[Thinking Toolkit|🧰 Thinking toolkit]]
 

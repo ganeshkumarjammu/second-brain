@@ -42,6 +42,18 @@ No. An empty one is just left out. Write only the number, without words, or it c
 
 The daily note is meant to take 2 minutes: a few words under each question, and leave a question empty if it doesn't fit today. Write more only when you want to, under *Notes*. [[Extra Questions]] has more questions to copy, all optional. A class gets a `T - Class Note`, a book a `T - Book Note`, and something you want to find out a `T - Question`.
 
+## 🌙 Do I have to answer every question?
+
+No. They go from easy to hard, so start at the top and stop when you like. One word is fine.
+
+## 🎨 Can I change the questions?
+
+Yes. Open `08_Meta/Templates/T - Daily Note` and change, move or delete them. New days use the new version. Keep the heading **Log**, because Day Logger writes under it.
+
+## 💬 How do I use Extra Questions?
+
+Open [[Extra Questions]], click a set, press the copy button in the corner of the box, and paste it under *End of the day*. 👉 marks something to do.
+
 ## 💰 Where do I write down money?
 
 Not every day. Make one page a month with the template `T - Money Month`, in `02_Areas/Money-and-Finance`, and add a line every few days.
@@ -63,6 +75,8 @@ You don't need them. Every folder in `03_Projects` is a project, and `status` in
 - **In a project:** under `## Tasks` in the project's note.
 - **Without a project:** in [[Tasks Inbox]]. They also show in the daily note, under *My task list*. Once a week, move each one to its project or delete it.
 - **In any other note:** they can stay there. [[Home]] lists every open task.
+
+*My task list* is one live list, so old daily notes show the same tasks as today's. Tick a task there and it's ticked everywhere. Tasks made with Yukti → **Add task** become notes of their own in `03_Projects`, so you find them in Yukti, not in this list.
 
 ## ⏱️ What does `[est:: 15m]` mean?
 

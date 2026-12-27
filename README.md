@@ -23,6 +23,20 @@ It works on a computer and a phone, without internet or an account. Your notes a
 - **Reading and research:** minutes and pages read in books outside college, minutes of your own research, and what you found
 - **Health:** fitness minutes, wake-up time and hours of sleep, worked out for you
 - **Life basics:** short pages about money, health, cooking, your room, important papers, staying safe, and writing to teachers
+- **Journal:** short questions every evening, and 24 small sets of [extra questions](01_Journal/Extra%20Questions.md) to copy when you want to write more
+
+## 🗒️ The daily note
+
+It takes about 2 minutes if you write a few words. You can leave any part empty.
+
+| Part | What goes there |
+| --- | --- |
+| The top | Wake-up, last bed time, energy, and minutes of study, reading, research and fitness |
+| 🌅 Start of the day | What you are thankful for |
+| ✅ Tasks today | Type a task, or click **My task list** to open the tasks you added |
+| 🕒 Log | What you did, with the time. Day Logger writes here |
+| 🌙 End of the day | Short questions, easiest first. A few words each |
+| 📝 Notes | Anything else |
 
 ## 🚀 Start in 4 steps
 
@@ -48,16 +62,18 @@ You don't have to use everything. *START-HERE* and *First 30 Days* add it a litt
 | I want to… | Do this |
 | --- | --- |
 | See what to do now | Yukti → **Today** |
-| Add a task | Yukti → **Add task**, or write `- [ ] my task` in any note |
+| Add a quick task | `Ctrl+Alt+L` → **Task**. It shows up in the daily note, under *My task list* |
+| Add a task with a date or a project | Yukti → **Add task**, or write `- [ ] my task` in the project's note |
 | Work on one task | The crosshair icon on the left → **Start focus** |
 | Do something again and again | Yukti → Today → **Add routine** |
 | Write down what I did | `Ctrl+Alt+L`, type, `Ctrl+Enter` |
 | Time my study, or anything else | `Ctrl+Alt+F`, then `Enter` |
 | See exams, notes to revise and tasks | the *Home* note in `08_Meta/Dashboards` |
 | Track wake-up time, study, reading, research and fitness | the numbers at the top of the daily note |
-| Finish the day | Yukti → **Plan tomorrow** |
+| Finish the day | *End of the day* in the daily note, then Yukti → **Plan tomorrow** |
+| Write a little more | copy a set from *Extra Questions* in `01_Journal` |
 
-On a Mac, `Ctrl` is `Cmd` and `Alt` is `Option`.
+On a Mac, `Ctrl` is `Cmd` and `Alt` is `Option`. On a phone, tap the **notebook icon** instead of `Ctrl+Alt+L`, and the **play icon** instead of `Ctrl+Alt+F`.
 
 You can add details to any task:
 
@@ -70,7 +86,7 @@ You can add details to any task:
 
 ```
 00_Inbox/        Anything you can't place yet. Empty it once a week
-01_Journal/      Daily, weekly, monthly, semester and yearly notes
+01_Journal/      Daily, weekly, monthly, semester and yearly notes, Extra Questions
 02_Areas/        Parts of life: studies, health, money, friends, career…
 03_Projects/     Things to finish. One folder = one project in Yukti
 04_Resources/    Subjects (class notes), Life-Basics, books, courses, cheat sheets
@@ -89,6 +105,7 @@ START-HERE.md    How it all works, on one page
 | A new note shows `{{title}}` or `{{date}}` | Add templates with `Ctrl+P` → *Insert template*, not by copying the file |
 | An overview table is missing | Update Obsidian to 1.9 or newer, and keep the *Bases* core plugin on |
 | A task isn't on Today or the Board | It's over 14 days old with no date. Look in Yukti → **Review** |
+| A task isn't in *My task list* | That list shows only the tasks in `00_Inbox/Tasks Inbox`. Add them with `Ctrl+Alt+L` → **Task** |
 | A checklist shows up as tasks | Add `tasks: false` to that note's properties |
 
 More answers are in [`08_Meta/FAQ.md`](08_Meta/FAQ.md).
