@@ -31,6 +31,7 @@ No. An empty one is just left out. Write only the number, without words, or it c
 | --- | --- |
 | `wake_up` | Click it and pick the date and time you got up today |
 | `last_bed_time` | Click it and pick the date and time you went to bed last night |
+| `energy_out_of_5` | Your energy today: 1 = very tired, 3 = normal, 5 = full of energy |
 | `study_min` | Minutes of study |
 | `reading_min` | Minutes with a book outside your college subjects |
 | `pages_read` | Pages of that book. Time with textbooks goes in `study_min` |
@@ -39,7 +40,7 @@ No. An empty one is just left out. Write only the number, without words, or it c
 
 ## Where do longer notes go?
 
-The daily note is meant to take 2 minutes. Write more only when you want to, under *Notes*. A class gets a `T - Class Note`, a book a `T - Book Note`, and something you want to find out a `T - Question`.
+The daily note is meant to take 2 minutes: a few words under each question, and leave a question empty if it doesn't fit today. Write more only when you want to, under *Notes*. A class gets a `T - Class Note`, a book a `T - Book Note`, and something you want to find out a `T - Question`.
 
 ## Where do I write down money?
 

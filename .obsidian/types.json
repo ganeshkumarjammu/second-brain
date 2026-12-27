@@ -16,6 +16,7 @@
     "fitness_min": "number",
     "reading_min": "number",
     "last_bed_time": "datetime",
-    "wake_up": "datetime"
+    "wake_up": "datetime",
+    "energy_out_of_5": "number"
   }
 }

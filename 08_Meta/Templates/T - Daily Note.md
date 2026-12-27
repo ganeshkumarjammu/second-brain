@@ -3,6 +3,7 @@ type: daily
 date: "{{date:YYYY-MM-DD}}"
 wake_up:
 last_bed_time:
+energy_out_of_5:
 study_min:
 reading_min:
 pages_read:
@@ -14,7 +15,8 @@ tags: [journal/daily]
 # {{date:dddd, DD MMMM YYYY}}
 
 ## Start of the day
-- **Thankful for:** 
+**What am I thankful for this morning?**
+
 
 ## Tasks today
 - [ ] 
@@ -26,9 +28,22 @@ tags: [journal/daily]
 - 
 
 ## End of the day
-- **Went well:** 
-- **Did not go well, and what I'll try:** 
-- **Learned or read:** 
-- **Did for family or others:** 
+**What went well today, and who or what made my day better?**
+
+
+**What did not go well, and what will I try next time?**
+
+
+**Which challenge or discomfort am I grateful for today?**
+
+
+**What new things did I learn today?**
+
+
+**What did I do for my family or others?**
+
+
+**What one thing from today do I want to remember forever?**
+
 
 ## Notes

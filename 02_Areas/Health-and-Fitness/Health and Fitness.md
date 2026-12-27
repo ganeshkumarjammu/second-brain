@@ -38,6 +38,8 @@ properties:
     displayName: woke up
   formula.slept:
     displayName: hours slept
+  note.energy_out_of_5:
+    displayName: energy / 5
 summaries:
   Average of filled days: 'values.filter(!value.isEmpty()).mean().round(1)'
 filters:
@@ -51,6 +53,7 @@ views:
       - file.name
       - formula.woke
       - formula.slept
+      - energy_out_of_5
       - fitness_min
     sort:
       - property: file.name
@@ -59,6 +62,7 @@ views:
     summaries:
       fitness_min: Sum
       formula.slept: Average of filled days
+      energy_out_of_5: Average of filled days
 ```
 
 ## 🩺 My health notes
