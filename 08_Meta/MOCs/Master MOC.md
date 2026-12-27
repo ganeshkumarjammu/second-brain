@@ -39,6 +39,7 @@ Rule of thumb: **when a topic has 5+ notes, give it a MOC.**
 
 ## 📖 Method notes
 - [[START-HERE]]
+- [[How to Write|✍️ How to write]]
 - [[First 30 Days|🗓 First 30 days]]
 - [[FAQ|❓ FAQ]]
 - [[Extra Questions|💬 Extra questions]]

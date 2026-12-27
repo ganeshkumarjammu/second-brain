@@ -16,6 +16,7 @@ tags: [meta/dashboard]
 | Time my study | `Ctrl+Alt+F` |
 | Open today's note | The calendar icon on the left, or `Ctrl+P` → *Open today's daily note* |
 | Write a little more today | [[Extra Questions]] |
+| Learn how to type and make lists | [[How to Write]] |
 | Save a thought for later | [[Inbox]] |
 
 *Yukti, the board icon on the left, shows today's tasks, your projects and your routines.*

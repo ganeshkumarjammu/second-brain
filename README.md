@@ -43,9 +43,9 @@ It takes about 2 minutes if you write a few words. You can leave any part empty.
 You need Obsidian 1.9 or newer (free).
 
 1. **[Download this vault (ZIP)](https://github.com/ganeshkumarjammu/second-brain/archive/refs/heads/daily-log-tasks-students.zip)** and unzip it where you keep your files.
-2. In Obsidian: **Open folder as vault** → choose the unzipped folder.
+2. In Obsidian: **Open folder as vault** → choose the unzipped folder. You should see `00_Inbox` to `08_Meta` on the left. If you see only one folder, choose the folder *inside* it instead.
 3. When Obsidian asks if you trust the author, choose **Trust author and enable plugins**. If it doesn't ask: Settings → Community plugins → **Turn on community plugins**.
-4. Click the **board icon** on the left. That's Yukti: open **Projects** and you'll see the examples.
+4. Open the note **START-HERE** at the bottom of the list on the left. Its first lines are all you need for the first week. Never used Obsidian or Markdown? [How to Write](08_Meta/How%20to%20Write.md) shows you in 3 minutes.
 
 ## 🎨 Make it yours
 
@@ -97,15 +97,25 @@ You can add details to any task:
 START-HERE.md    How it all works, on one page
 ```
 
+## 🙃 Three ways to fail with it
+
+1. **Using everything on day one.** Start with the daily note only.
+2. **Stopping after a missed day.** Leave it empty and go on today.
+3. **Writing and never looking back.** Open *My task list* every morning, and do the weekly review on Sunday.
+
+*START-HERE* has the full list.
+
 ## 🛠️ If something is wrong
 
 | Problem | Fix |
 | --- | --- |
-| No board icon on the left | Settings → Community plugins → turn on **Yukti** and **Day Logger** |
+| The vault looks empty, with one folder in it | You opened the outer folder. Open the one inside it, where `00_Inbox` is |
+| No board icon or notebook icon on the left | Settings → Community plugins → turn on **Yukti** and **Day Logger** |
 | A new note shows `{{title}}` or `{{date}}` | Add templates with `Ctrl+P` → *Insert template*, not by copying the file |
 | An overview table is missing | Update Obsidian to 1.9 or newer, and keep the *Bases* core plugin on |
 | A task isn't on Today or the Board | It's over 14 days old with no date. Look in Yukti → **Review** |
 | A task isn't in *My task list* | That list shows only the tasks in `00_Inbox/Tasks Inbox`. Add them with `Ctrl+Alt+L` → **Task** |
+| I can't type in a note | It's open for reading only. Click the pencil icon at the top right |
 | A checklist shows up as tasks | Add `tasks: false` to that note's properties |
 
 More answers are in [`08_Meta/FAQ.md`](08_Meta/FAQ.md).

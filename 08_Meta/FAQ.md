@@ -5,6 +5,10 @@ tags: [meta]
 
 # ❓ FAQ
 
+## ✍️ How do I type? What are the signs like `**` and `##`?
+
+Click on an empty line and type. The signs change how the words look: `**` makes them bold, `##` makes a heading. [[How to Write]] shows them all, with a place to practise.
+
 ## 🧭 Task, project, area or idea?
 
 | | Does it end? | Example |
@@ -45,6 +49,10 @@ The daily note is meant to take 2 minutes: a few words under each question, and 
 ## 🌙 Do I have to answer every question?
 
 No. They go from easy to hard, so start at the top and stop when you like. One word is fine.
+
+## 📆 I missed some days. What now?
+
+Nothing. Leave them empty and write today's note. Don't fill in old days: that's how people give up.
 
 ## 🎨 Can I change the questions?
 
@@ -89,6 +97,19 @@ Make a new note in `01_Journal/Weekly`, name it `2027-W02`, then `Ctrl+P` → **
 ## 🏷️ Can I rename the folders?
 
 Yes. For the journal, put the new name in Settings → Daily notes too. For the others, only the lists on [[Home]] and Yukti's settings use the names.
+
+## 🔒 What should I not rename?
+
+| Keep this | Because |
+| --- | --- |
+| The heading **Log** in the daily note | Day Logger writes under it |
+| The heading **Tasks** in a project | Yukti adds the project's tasks under it |
+| The note `Tasks Inbox` | New tasks go there, and *My task list* shows it |
+| The template `T - Daily Note` | Every new day is made from it |
+
+## 💾 How do I keep a copy?
+
+Close Obsidian and copy the whole vault folder to a USB stick or your cloud storage. Once a month is good, and before you change phone or computer. The copy must include the hidden `.obsidian` folder.
 
 ## 🔍 A task has disappeared from Yukti
 

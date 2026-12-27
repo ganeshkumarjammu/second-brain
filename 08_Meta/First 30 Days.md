@@ -9,11 +9,12 @@ tags: [meta]
 Don't use everything on day one. Add a little each week.
 
 ## ✏️ Week 1: write
-- [ ] Fill in [[Emergency Contacts]]
-- [ ] Make a folder and a note for each subject
-- [ ] Keep 2 to 4 projects and delete the others
+- [ ] Read [[How to Write]] and practise on that page
 - [ ] Log something with `Ctrl+Alt+L` every day, even one line
 - [ ] Answer the first question under *End of the day*. The others can wait
+- [ ] Make a folder and a note for each subject
+- [ ] Keep 2 to 4 projects and delete the others
+- [ ] Fill in [[Emergency Contacts]]
 
 **Done well = 5 daily notes.**
 
@@ -38,9 +39,10 @@ Don't use everything on day one. Add a little each week.
 - [ ] Solve every old mistake again
 - [ ] Check where your papers are: [[Important Papers]]
 - [ ] Delete the folders and templates you never opened
+- [ ] Copy the whole vault folder to a second place
 
 ## 🌱 To keep it going
-1. **On a bad day, write one line.** That's enough.
+1. **On a bad day, write one line.** That's enough. Missed a day? Leave it empty.
 2. **In exam weeks, use only *Tasks today* and the *Log*.** The rest can wait.
 3. **Don't decorate the vault instead of studying.**
 4. **Keep the weekly review.** If you keep only one habit, keep that one.
