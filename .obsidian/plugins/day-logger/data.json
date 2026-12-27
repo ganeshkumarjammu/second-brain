@@ -1,0 +1,35 @@
+{
+  "settings": {
+    "dailyFolder": "",
+    "dailyFormat": "",
+    "dailyHeading": "## Log",
+    "places": {
+      "activity": {
+        "heading": "",
+        "tag": ""
+      },
+      "note": {
+        "heading": "",
+        "tag": ""
+      }
+    },
+    "taskHeading": "## Time log",
+    "syncTaskNotesTimeEntries": false,
+    "taskFolder": "",
+    "lastTaskPath": "",
+    "saveTo": "both",
+    "minsField": false,
+    "bannerComputer": "top",
+    "bannerVersion": 2,
+    "bannerPhone": "top",
+    "remind": 10,
+    "remindVersion": 2,
+    "frame": "honey",
+    "bar": "honey",
+    "oneClock": true,
+    "offerTasks": true,
+    "offerAddTask": true,
+    "countInTask": true
+  },
+  "session": null
+}
