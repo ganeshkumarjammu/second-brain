@@ -3,7 +3,6 @@ type: skill
 created: "{{date:YYYY-MM-DD}}"
 level: beginner
 area: "[[Skills and Craft]]"
-tasks: false
 tags: [type/skill]
 ---
 

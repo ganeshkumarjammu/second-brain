@@ -26,7 +26,7 @@ review-cadence: weekly
 | Walk, sport or exercise | every day |  |
 | Phone away before bed | every day |  |
 
-*With the Yukti plugin, add these as routines: you tick them off and see your days in a row.*
+*Start with one. Write it under **Tasks today** in the daily note, and tick it.*
 
 ## 📈 My last two weeks
 ```base

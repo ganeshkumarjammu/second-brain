@@ -42,8 +42,6 @@ views:
 3. **Every week:** solve problems or past papers in each subject.
 4. **Every mistake:** one line in the subject's *Mistakes* list. Solve it again after 3 days.
 
-*With the Yukti plugin, add these as routines: you tick them off and see your days in a row.*
-
 ## ❓ What I want to find out
 *My personal research. Give a big question its own note with the template `T - Question`.*
 

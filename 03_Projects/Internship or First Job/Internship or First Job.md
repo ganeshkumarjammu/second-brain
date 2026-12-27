@@ -13,7 +13,7 @@ tags: [type/project]
 **Done when:** I have accepted an offer, or finished the internship.
 
 ## Tasks
-- [ ] Write a one-page CV [est:: 1h]
-- [ ] List 5 places or people to ask [est:: 30m]
+- [ ] Write a one-page CV
+- [ ] List 5 places or people to ask
 
 ## 📝 Notes

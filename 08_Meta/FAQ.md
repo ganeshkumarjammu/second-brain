@@ -5,9 +5,9 @@ tags: [meta]
 
 # ❓ FAQ
 
-## 🔌 How do I turn on the plugins?
+## 🔌 How do I turn on the plugin?
 
-Settings → **Community plugins** → **Exit Restricted mode**, then switch on **Day Logger** and **Yukti**. They came with the download, so don't look for them under *Browse*. [[GETTING-STARTED]] has pictures.
+Settings → **Community plugins** → **Exit Restricted mode**, then switch on **Day Logger**. It came with the download, so don't look for it under *Browse*. [[GETTING-STARTED]] has pictures.
 
 ## ✍️ How do I type? What are the signs like `**` and `##`?
 
@@ -84,15 +84,19 @@ You don't need them. Every folder in `03_Projects` is a project, and `status` in
 
 ## ✅ Where do my tasks go?
 
-- **In a project:** under `## Tasks` in the project's note.
-- **Without a project:** in [[Tasks Inbox]]. They also show in the daily note, under *My task list*. Once a week, move each one to its project or delete it.
-- **In any other note:** they can stay there. [[Home]] lists every open task.
+| It is… | Write it in |
+| --- | --- |
+| For today | The daily note, under *Tasks today* |
+| For later | [[Tasks Inbox]]. Every daily note shows it under *My task list* |
+| Part of a project | The project's note, under *Tasks* |
 
-*My task list* is one live list, so old daily notes show the same tasks as today's. Tick a task there and it's ticked everywhere. Tasks made with Yukti → **Add task** become notes of their own in `03_Projects`, so you find them in Yukti, not in this list.
+A task is a line that starts with `- [ ]`. Press `Enter` for the next one. [[Home]] lists every open task, so nothing gets lost.
 
-## ⏱️ What does `[est:: 15m]` mean?
+*My task list* is one live list, so old daily notes show the same tasks as today's. Tick a task there and it's ticked everywhere. Once a week, move each task to its project or delete it.
 
-It says the task takes about 15 minutes. You can leave it out. The Yukti plugin uses it to tell you what still fits today.
+## 📥 How do I add something to My task list?
+
+Click **My task list** to open it, then the small arrow in its corner. The note *Tasks Inbox* opens. Type your task on its own line.
 
 ## 📅 How do I make a weekly or monthly note?
 
@@ -100,32 +104,23 @@ Make a new note in `01_Journal/Weekly`, name it `2027-W02`, then `Ctrl+P` → **
 
 ## 🏷️ Can I rename the folders?
 
-Yes. For the journal, put the new name in Settings → Daily notes too. For the others, only the lists on [[Home]] and Yukti's settings use the names.
+Yes. For the journal, put the new name in Settings → Daily notes too. For the others, only the lists on [[Home]] and the other overview pages use the names.
 
 ## 🔒 What should I not rename?
 
 | Keep this | Because |
 | --- | --- |
 | The heading **Log** in the daily note | Day Logger writes under it |
-| The heading **Tasks** in a project | Yukti adds the project's tasks under it |
-| The note `Tasks Inbox` | New tasks go there, and *My task list* shows it |
+| The note `Tasks Inbox` | *My task list* shows it |
 | The template `T - Daily Note` | Every new day is made from it |
 
 ## 💾 How do I keep a copy?
 
 Close Obsidian and copy the whole vault folder to a USB stick or your cloud storage. Once a month is good, and before you change phone or computer. The copy must include the hidden `.obsidian` folder.
 
-## 🔍 A task has disappeared from Yukti
+## ⏲️ How do I use the timer?
 
-A task older than 14 days with no date waits in Yukti → **Review**. Give it a date, do it, or delete it.
-
-## 📋 A checklist shows up as tasks
-
-Add `tasks: false` to that note's properties. The review templates already have it.
-
-## ⏲️ Which timer do I use?
-
-The **crosshair** for a task or a routine. The **play icon** (Day Logger; on a phone ☰ → **Start the timer**) for everything else, such as travel or a call. Only one runs at a time.
+`Ctrl+Alt+F`, or the **play icon**. On a phone: ☰ → **Start the timer**. It works for study, travel, a call or anything else. To stop, tap the square in the yellow bar, then **Stop and save**.
 
 ---
 

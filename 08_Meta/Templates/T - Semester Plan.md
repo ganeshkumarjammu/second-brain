@@ -2,7 +2,6 @@
 type: semester
 starts:
 ends:
-tasks: false
 tags: [journal/semester]
 ---
 

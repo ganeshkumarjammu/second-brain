@@ -1,6 +1,5 @@
 ---
 type: meta
-tasks: false
 tags: [meta]
 ---
 
@@ -9,7 +8,7 @@ tags: [meta]
 Don't use everything on day one. Add a little each week.
 
 ## ✏️ Week 1: write
-- [ ] Turn on the two plugins: [[GETTING-STARTED]]
+- [ ] Turn on the plugin: [[GETTING-STARTED]]
 - [ ] Read [[How to Write]] and practise on that page
 - [ ] Log something with `Ctrl+Alt+L` every day, even one line
 - [ ] Answer the first question under *End of the day*. The others can wait
@@ -22,7 +21,7 @@ Don't use everything on day one. Add a little each week.
 ## 📚 Week 2: study
 - [ ] Write one class note a day, with 3 questions to test yourself
 - [ ] Put every assignment and exam date in
-- [ ] Add small tasks with `Ctrl+Alt+L` → **Task**, and tick them in the daily note
+- [ ] Write small tasks under *Tasks today* in the daily note, and tick them
 - [ ] Do the first weekly review: 30 minutes on Sunday
 
 **Done well = no last day is only in your head.**
@@ -30,7 +29,7 @@ Don't use everything on day one. Add a little each week.
 ## 💰 Week 3: money and health
 - [ ] Make this month's money page and write what you spend for 7 days
 - [ ] Fill in pages read and fitness minutes for 7 days
-- [ ] Add one small routine in Yukti: sleep on time, a walk, 10 minutes of revision
+- [ ] Choose one small habit: sleep on time, a walk, or 10 minutes of revision. Write it under *Tasks today* and tick it
 
 **Done well = you know where your money went.**
 

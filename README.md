@@ -1,19 +1,14 @@
-# Daily Log and Tasks for Students
+# Daily Log for Students
 
 ![Second Brain](08_Meta/Attachments/Second-brain.png)
 
 A ready-to-use [Obsidian](https://obsidian.md) vault for **school and college**: subjects, class notes, exams and assignments, together with your daily log, money, health and other basics of life.
 
-It comes with two plugins, already in place and set up:
-
-| Plugin | What it does |
-| --- | --- |
-| **Yukti** | Shows what to do today, your projects and your routines, with a timer to focus |
-| **Day Logger** | Writes down what you did and how long it took |
+It comes with one plugin, already in place and set up: **Day Logger**. It writes down what you did and how long it took.
 
 It works on a computer and a phone, without internet or an account. Your notes are plain text files that stay with you.
 
-> Not a student? Use [`daily-log-and-tasks`](https://github.com/ganeshkumarjammu/second-brain/tree/daily-log-and-tasks), or the simpler [`daily-log`](https://github.com/ganeshkumarjammu/second-brain/tree/daily-log).
+> Not a student? Use [`daily-log`](https://github.com/ganeshkumarjammu/second-brain/tree/daily-log).
 
 ## ✨ What you can do with it
 
@@ -33,7 +28,7 @@ It takes about 2 minutes if you write a few words. You can leave any part empty.
 | --- | --- |
 | The top | Wake-up, last bed time, energy, and minutes of study, reading, research and fitness |
 | 🌅 Start of the day | What you are thankful for |
-| ✅ Tasks today | Type a task, or click **My task list** to open the tasks you added |
+| ✅ Tasks today | Type what you want to do today. **My task list** opens the tasks for later |
 | 🕒 Log | What you did, with the time. Day Logger writes here |
 | 🌙 End of the day | Short questions, easiest first. A few words each |
 | 📝 Notes | Anything else |
@@ -44,16 +39,16 @@ It takes about 2 minutes if you write a few words. You can leave any part empty.
 
 You need Obsidian 1.9 or newer (free).
 
-1. **[Download this vault (ZIP)](https://github.com/ganeshkumarjammu/second-brain/archive/refs/heads/daily-log-tasks-students.zip)** and unzip it where you keep your files.
+1. **[Download this vault (ZIP)](https://github.com/ganeshkumarjammu/second-brain/archive/refs/heads/daily-log-students.zip)** and unzip it where you keep your files.
 2. In Obsidian: **Open folder as vault** → choose the unzipped folder. You should see `00_Inbox` to `08_Meta` on the left. If you see only one folder, choose the folder *inside* it instead.
-3. When Obsidian asks if you trust the author, choose **Trust author and enable plugins**. If it doesn't ask: Settings → Community plugins → **Exit Restricted mode**. The plugins are already in this download, so don't look for them under *Browse*.
+3. When Obsidian asks if you trust the author, choose **Trust author and enable plugins**. If it doesn't ask: Settings → Community plugins → **Exit Restricted mode**. The plugin is already in this download, so don't look for it under *Browse*.
 4. Open the note **START-HERE** at the bottom of the list on the left. Its first lines are all you need for the first week. Never used Obsidian or Markdown? [How to Write](08_Meta/How%20to%20Write.md) shows you in 3 minutes.
 
 ## 🎨 Make it yours
 
 1. **Emergency contacts:** fill in the first five in `06_People`.
 2. **Subjects:** in `04_Resources/Subjects`, make one folder for each subject, like *Example Subject*. Add the exam dates.
-3. **Projects:** every folder in `03_Projects` is one project in Yukti. Keep 2 to 4 of the examples and delete the rest:
+3. **Projects:** every folder in `03_Projects` is one project. Keep 2 to 4 of the examples and delete the rest:
 
    **Exam Preparation · Assignments and Lab Work · Semester Project · Internship or First Job · Money Plan · Health · Hobby**
 
@@ -63,24 +58,23 @@ You don't have to use everything. *START-HERE* and *First 30 Days* add it a litt
 
 | I want to… | Do this |
 | --- | --- |
-| See what to do now | Yukti → **Today** |
-| Add a quick task | `Ctrl+Alt+L` → **Task**. It shows up in the daily note, under *My task list* |
-| Add a task with a date or a project | Yukti → **Add task**, or write `- [ ] my task` in the project's note |
-| Work on one task | The crosshair icon on the left → **Start focus** |
-| Do something again and again | Yukti → Today → **Add routine** |
+| See what to do now | *Tasks today* in the daily note, or *Open tasks* on the *Home* note |
+| Add a task for today | Type it in the daily note, under *Tasks today* |
+| Add a task for later | Type it in `00_Inbox/Tasks Inbox`. Every daily note shows it under *My task list* |
+| Add a task to a project | Write `- [ ] my task` in the project's note |
 | Write down what I did | `Ctrl+Alt+L`, type, `Ctrl+Enter` |
 | Time my study, or anything else | `Ctrl+Alt+F`, then `Enter` |
 | See exams, notes to revise and tasks | the *Home* note in `08_Meta/Dashboards` |
 | Track wake-up time, study, reading, research and fitness | the numbers at the top of the daily note |
-| Finish the day | *End of the day* in the daily note, then Yukti → **Plan tomorrow** |
+| Finish the day | *End of the day* in the daily note |
 | Write a little more | copy a set from *Extra Questions* in `01_Journal` |
 
 On a Mac, `Ctrl` is `Cmd` and `Alt` is `Option`. On a phone, tap **☰** at the bottom right: **Log something** is `Ctrl+Alt+L`, and **Start the timer** is `Ctrl+Alt+F`.
 
-You can add details to any task:
+A task can have a last day and smaller steps:
 
 ```
-- [ ] Solve one past paper [due:: 2027-01-15] [est:: 2h] [priority:: high]
+- [ ] 2027-01-15 Solve one past paper
     - [ ] a step (press Tab to indent it)
 ```
 
@@ -90,13 +84,13 @@ You can add details to any task:
 00_Inbox/        Anything you can't place yet. Empty it once a week
 01_Journal/      Daily, weekly, monthly, semester and yearly notes, Extra Questions
 02_Areas/        Parts of life: studies, health, money, friends, career…
-03_Projects/     Things to finish. One folder = one project in Yukti
+03_Projects/     Things to finish. One folder = one project
 04_Resources/    Subjects (class notes), Life-Basics, books, courses, cheat sheets
 05_Notes/        Your own ideas and questions
 06_People/       Friends, teachers, and Emergency Contacts
 07_Archive/      Finished projects and old subjects
 08_Meta/         Templates, overview pages, help
-GETTING-STARTED.md   Download, open and turn on the plugins, with pictures
+GETTING-STARTED.md   Download, open and turn on the plugin, with pictures
 START-HERE.md        How it all works, on one page
 ```
 
@@ -113,21 +107,19 @@ START-HERE.md        How it all works, on one page
 | Problem | Fix |
 | --- | --- |
 | The vault looks empty, with one folder in it | You opened the outer folder. Open the one inside it, where `00_Inbox` is |
-| No board icon or notebook icon on the left (on a phone: in ☰) | Settings → Community plugins → **Exit Restricted mode**, then turn on **Yukti** and **Day Logger** |
+| No notebook icon or play icon on the left (on a phone: in ☰) | Settings → Community plugins → **Exit Restricted mode**, then turn on **Day Logger** |
 | A new note shows `{{title}}` or `{{date}}` | Add templates with `Ctrl+P` → *Insert template*, not by copying the file |
 | An overview table is missing | Update Obsidian to 1.9 or newer, and keep the *Bases* core plugin on |
-| A task isn't on Today or the Board | It's over 14 days old with no date. Look in Yukti → **Review** |
-| A task isn't in *My task list* | That list shows only the tasks in `00_Inbox/Tasks Inbox`. Add them with `Ctrl+Alt+L` → **Task** |
+| A task isn't in *My task list* | That list shows only the tasks in `00_Inbox/Tasks Inbox`. All the others are on *Home*, under *Open tasks* |
 | I can't type in a note | It's open for reading only. Click the pencil icon at the top right |
-| A checklist shows up as tasks | Add `tasks: false` to that note's properties |
 
 More answers are in [`08_Meta/FAQ.md`](08_Meta/FAQ.md).
 
 ## 💡 Good to know
 
-- **Private:** the plugins never go online. If you put your own vault on GitHub, make that repository private, because it holds your diary, your money notes and phone numbers. Never write passwords, PINs or card numbers in it.
+- **Private:** the plugin never goes online. If you put your own vault on GitHub, make that repository private, because it holds your diary, your money notes and phone numbers. Never write passwords, PINs or card numbers in it.
 - **On a phone:** copy or sync the whole folder, with the hidden `.obsidian` folder, and leave Restricted mode there once. [Getting Started](GETTING-STARTED.md) shows how.
-- **To update a plugin:** copy the new `main.js`, `manifest.json` and `styles.css` over the old ones in `.obsidian/plugins/`. Keep `data.json`, which holds your settings.
+- **To update the plugin:** copy the new `main.js`, `manifest.json` and `styles.css` over the old ones in `.obsidian/plugins/day-logger`. Keep `data.json`, which holds your settings.
 
 ## 📜 License
 

@@ -1,6 +1,5 @@
 ---
 tags: [meta]
-tasks: false
 ---
 
 # 🧠 Start here
@@ -10,16 +9,16 @@ This vault helps you with three things: **your studies, your daily life, and wha
 ## ⚡ Only remember this
 
 1. **Morning:** click the **calendar icon** on the left. That's today's note.
-2. **Any time:** press `Ctrl+Alt+L`. Write what you did, or pick **Task** for something you have to do.
+2. **Any time:** press `Ctrl+Alt+L` and write what you did. Something to do? Type it under *Tasks today*.
 3. **Night:** answer the first question under *End of the day*. Stop when you like.
 
-**On a phone,** tap **☰** at the bottom right: **Open today's daily note**, **Log something**, **Start the timer** and **Open Yukti** are there.
+**On a phone,** tap **☰** at the bottom right: **Open today's daily note**, **Log something** and **Start the timer** are there.
 
 That's enough. Everything below is extra, for when you want it.
 
 ## 🚀 Your first 10 minutes
 
-**Plugins not on yet?** [[GETTING-STARTED]] shows how, with pictures. **New to Obsidian?** Read [[How to Write]] first. It takes 3 minutes, and you can practise there.
+**Plugin not on yet?** [[GETTING-STARTED]] shows how, with pictures. **New to Obsidian?** Read [[How to Write]] first. It takes 3 minutes, and you can practise there.
 
 Do these in order. Each step tells you what you should see.
 
@@ -27,13 +26,13 @@ Do these in order. Each step tells you what you should see.
 | --- | --- | --- |
 | **1. Make today's note** | Click the **calendar icon** on the left | A note with today's date. You do this every morning |
 | **2. Log something** | Press `Ctrl+Alt+L`, write *I opened my vault*, press `Ctrl+Enter` | A line with the time under 🕒 **Log** |
-| **3. Add a task** | Press `Ctrl+Alt+L`, pick **Task**, write one thing you have to do, press `Ctrl+Enter` | Your task, when you click **My task list** |
-| **4. Finish a task** | Tick its box in *My task list* | A line through it |
+| **3. Add a task** | Click beside the box under ✅ **Tasks today** and type one thing you have to do | Your task with a box in front. `Enter` gives the next box |
+| **4. Finish a task** | Click its box | A line through it |
 | **5. Answer one question** | Click on the empty line under the first question in 🌙 **End of the day** and type a few words | Your answer. That's a full daily note |
 | **6. Time your study** | Press `Ctrl+Alt+F`, write what you study, press `Enter` | A clock at the top. To stop: `Ctrl+Alt+F` again, then **Stop and save**. The time goes under **Log** |
-| **7. See everything to do** | Click the **board icon** on the left | Yukti, with your tasks and projects |
+| **7. See everything to do** | Open [[Home]] and go to *Open tasks* | Every task you haven't ticked, from all your notes |
 
-**Can't type?** Click the pencil icon at the top right. **Nothing happens at step 2?** Settings → Community plugins → **Exit Restricted mode**, then turn on **Day Logger** and **Yukti**.
+**Can't type?** Click the pencil icon at the top right. **Nothing happens at step 2?** Settings → Community plugins → **Exit Restricted mode**, then turn on **Day Logger**.
 
 ## 📚 Then make it yours, this week
 
@@ -47,9 +46,9 @@ Do these in order. Each step tells you what you should see.
 | When | Do this |
 | --- | --- |
 | Morning, 1 min | In the daily note: one thing you are thankful for, and a look at *Tasks today* |
-| Something to do comes up | `Ctrl+Alt+L` → **Task**, type it, `Ctrl+Enter`. It shows up in the daily note: click *My task list* to open it |
+| Something to do comes up | For today: type it under *Tasks today*. For later: type it in [[Tasks Inbox]]. The daily note shows it under *My task list* |
 | In or after class | A class note in the subject's folder. A photo of the board is fine |
-| While you study | `Ctrl+Alt+F` starts a timer. The crosshair icon times a task from your list |
+| While you study | `Ctrl+Alt+F` starts a timer |
 | Evening, 2 min | Fill in the numbers at the top of the daily note and *End of the day*. A few words each. Skip what doesn't fit today. Want more? [[Extra Questions]] |
 | Sunday, 30 min | Empty `00_Inbox` and write a weekly review |
 
@@ -77,7 +76,7 @@ On a phone, ☰ → **Log something** is `Ctrl+Alt+L`, and ☰ → **Start the t
 | --- | --- |
 | The top | Wake-up, last bed time, energy, and minutes of study, reading, research and fitness |
 | 🌅 Start of the day | What you are thankful for |
-| ✅ Tasks today | Type a task, or click **My task list** to open the tasks you added |
+| ✅ Tasks today | Type what you want to do today. **My task list** opens the tasks for later |
 | 🕒 Log | What you did, with the time. Day Logger writes here |
 | 🌙 End of the day | Short questions, easiest first. A few words each |
 | 📝 Notes | Anything else |
@@ -89,8 +88,8 @@ Fill in only the numbers you care about: [[Home]], [[Reading]] and [[Health and 
 | It is… | Put it in |
 | --- | --- |
 | Notes from a class | `04_Resources/Subjects`, in the subject's folder |
-| One thing to do | `- [ ] my task` in its project, or `Ctrl+Alt+L` → **Task** |
-| An assignment | *Assignments and Lab Work*, with `[due:: 2027-01-20]` |
+| One thing to do | *Tasks today* in the daily note, [[Tasks Inbox]] for later, or its project |
+| An assignment | *Assignments and Lab Work*, with its last day in front: `2027-01-20 Lab record` |
 | Something with an end and more than one step | `03_Projects` |
 | A part of life: money, health, friends | `02_Areas` |
 | How to do everyday things | `04_Resources/Life-Basics` |
@@ -114,7 +113,7 @@ Make a new note, then `Ctrl+P` → **Insert template** → choose one.
 | A big choice | `T - Decision Log` |
 | A skill, a book, a person | `T - Skill Learning Log`, `T - Book Note`, `T - Person` |
 
-New projects are easier in Yukti → Projects → **New project**.
+**A new project:** make a folder in `03_Projects`, then a note in it with the same name, and insert `T - Project`.
 
 ## 🏷️ Names
 

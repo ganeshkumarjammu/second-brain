@@ -13,7 +13,7 @@ tags: [type/project]
 **Done when:** I have finished one thing I can show to a friend.
 
 ## Tasks
-- [ ] Choose one small thing to make or learn [est:: 10m]
-- [ ] Spend the first half hour on it [est:: 30m]
+- [ ] Choose one small thing to make or learn
+- [ ] Spend the first half hour on it
 
 ## 📝 Notes

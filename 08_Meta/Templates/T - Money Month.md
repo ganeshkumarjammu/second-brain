@@ -2,7 +2,6 @@
 type: money
 month: "{{date:YYYY-MM}}"
 area: "[[Money and Finance]]"
-tasks: false
 tags: [type/money]
 ---
 

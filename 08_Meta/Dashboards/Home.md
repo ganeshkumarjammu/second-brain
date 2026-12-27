@@ -10,8 +10,9 @@ tags: [meta/dashboard]
 ## ☀️ Today
 | I want to… | Do this |
 | --- | --- |
-| See what to do | *Tasks today* in the daily note |
-| Add a task | `Ctrl+Alt+L` → **Task** |
+| See what to do | *Tasks today* in the daily note, and *Open tasks* on this page |
+| Add a task for today | Type it under *Tasks today* in the daily note |
+| Add a task for later | [[Tasks Inbox]] |
 | Write down what I did | `Ctrl+Alt+L` |
 | Time my study | `Ctrl+Alt+F` |
 | Open today's note | The calendar icon on the left, or `Ctrl+P` → *Open today's daily note* |
@@ -20,8 +21,6 @@ tags: [meta/dashboard]
 | Know what to use when | [[GETTING-STARTED]] |
 | Learn how to type and make lists | [[How to Write]] |
 | Save a thought for later | [[Inbox]] |
-
-*Yukti, the board icon on the left, shows today's tasks, your projects and your routines.*
 
 ## 📅 Exams coming up
 *Write `exam_date` in a subject's note, and it shows up here.*
@@ -87,6 +86,8 @@ views:
 ```
 
 ## ✅ Open tasks
+*Every task you haven't ticked yet, from all your notes. Click one to go to it.*
+
 ```query
 task-todo:/[^\s\[\]*-]/ -path:08_Meta -path:07_Archive -file:README
 ```

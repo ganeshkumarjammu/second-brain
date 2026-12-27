@@ -13,7 +13,7 @@ tags: [type/project]
 **Done when:** I have written down my spending for 3 months and saved one month of basic costs.
 
 ## Tasks
-- [ ] Write down what I get and what I must pay each month [est:: 20m]
-- [ ] Note the last days for fees and scholarships [est:: 15m]
+- [ ] Write down what I get and what I must pay each month
+- [ ] Note the last days for fees and scholarships
 
 ## 📝 Notes

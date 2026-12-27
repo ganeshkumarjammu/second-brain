@@ -2,7 +2,6 @@
 type: weekly
 week: "{{date:gggg-[W]ww}}"
 date: "{{date:YYYY-MM-DD}}"
-tasks: false
 tags: [journal/weekly]
 ---
 

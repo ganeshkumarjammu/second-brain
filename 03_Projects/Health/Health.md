@@ -8,12 +8,12 @@ tags: [type/project]
 
 # Health
 
-> For a goal with an end. For things that repeat, such as sleep or a walk, add a routine in Yukti.
+> For a goal with an end. For things that repeat, such as sleep or a walk, use the habits in [[Health and Fitness]].
 
 **Done when:** I have reached the one health goal I wrote here.
 
 ## Tasks
-- [ ] Choose one health goal for this semester [est:: 10m]
-- [ ] Save the emergency numbers in Emergency Contacts [est:: 10m]
+- [ ] Choose one health goal for this semester
+- [ ] Save the emergency numbers in Emergency Contacts
 
 ## 📝 Notes

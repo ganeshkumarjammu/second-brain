@@ -1,7 +1,6 @@
 ---
 type: yearly
 year: "{{date:YYYY}}"
-tasks: false
 tags: [journal/yearly]
 ---
 

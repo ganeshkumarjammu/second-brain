@@ -1,7 +1,6 @@
 ---
 type: monthly
 month: "{{date:YYYY-MM}}"
-tasks: false
 tags: [journal/monthly]
 ---
 

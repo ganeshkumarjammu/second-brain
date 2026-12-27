@@ -13,8 +13,8 @@ tags: [type/project]
 **Done when:** I have sat the exam, after at least 3 full timed papers.
 
 ## Tasks
-- [ ] Write down the exam date and the topics [est:: 15m]
-- [ ] Solve one past paper [est:: 2h]
-- [ ] List the 3 topics that cost me the most marks [est:: 20m]
+- [ ] Write down the exam date and the topics
+- [ ] Solve one past paper
+- [ ] List the 3 topics that cost me the most marks
 
 ## 📝 Notes

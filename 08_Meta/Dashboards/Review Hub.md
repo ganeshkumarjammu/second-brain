@@ -33,8 +33,6 @@ views:
     limit: 12
 ```
 
-> **With the Yukti plugin:** *Plan tomorrow* helps every evening, *Review* lists your old tasks, and `Ctrl+P` → *Routines this year* shows every routine.
-
 ## 🎓 End of semester checklist
 - [ ] Read the monthly reviews again. What keeps repeating?
 - [ ] Give each area a score. Choose the 2 weakest for next semester
