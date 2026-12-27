@@ -7,7 +7,7 @@ tasks: false
 
 This vault helps you with three things: **your studies, your daily life, and what you want to become.**
 
-## Your first 15 minutes
+## 🚀 Your first 15 minutes
 
 1. Open `06_People` → [[Emergency Contacts]] and fill in the first five.
 2. Open `04_Resources/Subjects`. Copy the way *Example Subject* is made: one folder for each of your subjects. Write the exam dates.
@@ -15,7 +15,7 @@ This vault helps you with three things: **your studies, your daily life, and wha
 4. Press `Ctrl+Alt+L`, write what you just did, and press `Ctrl+Enter`. Your first daily note is ready.
 5. Open [[Home]] and pin it.
 
-## Every day and every week
+## 📅 Every day and every week
 
 | When | Do this |
 | --- | --- |
@@ -28,7 +28,7 @@ This vault helps you with three things: **your studies, your daily life, and wha
 
 The numbers are your wake-up time and last bed time, your energy out of 5, minutes of study, minutes and pages read in books outside college, minutes of research and minutes of fitness. Fill in only the ones you care about: [[Home]], [[Reading]] and [[Health and Fitness]] add them up and work out your hours of sleep.
 
-## Where does it go?
+## 🧭 Where does it go?
 
 | It is… | Put it in |
 | --- | --- |
@@ -46,7 +46,7 @@ The numbers are your wake-up time and last bed time, your energy out of 5, minut
 
 **Subject, project or area?** *Physics* is a subject. *Pass the physics exam in May* ends, so it's a project. *Health* never ends, so it's an area.
 
-## Use a template
+## 📋 Use a template
 
 Make a new note, then `Ctrl+P` → **Insert template** → choose one.
 
@@ -60,7 +60,7 @@ Make a new note, then `Ctrl+P` → **Insert template** → choose one.
 
 New projects are easier in Yukti → Projects → **New project**.
 
-## Names
+## 🏷️ Names
 
 - Days `2027-01-15` · weeks `2027-W02` · months `2027-01`
 - Class notes: the topic, for example *Newton's second law*

@@ -16,4 +16,4 @@ tags: [type/project]
 - [ ] Write a one-page CV [est:: 1h]
 - [ ] List 5 places or people to ask [est:: 30m]
 
-## Notes
+## 📝 Notes

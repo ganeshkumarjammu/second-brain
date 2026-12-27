@@ -7,7 +7,7 @@ tags: [meta/moc]
 
 The method, compressed. Read this when you're unsure what to do with something.
 
-## The decision tree
+## 🧭 The decision tree
 
 ```
 Encountered something interesting
@@ -23,7 +23,7 @@ Encountered something interesting
         └─ Is it just reference material? ─ yes ──> 04_Resources
 ```
 
-## Anatomy of a good Permanent note
+## 💎 Anatomy of a good Permanent note
 
 | Property | Bad | Good |
 |---|---|---|
@@ -33,20 +33,20 @@ Encountered something interesting
 | Links | 0 | 2+ |
 | Standalone? | needs the book | readable alone in 5 years |
 
-## The four failure modes
+## ⚠️ The four failure modes
 
 1. **Collector's fallacy** — saving ≠ knowing. Highlighting a book feels like learning and isn't.
 2. **Over-structuring** — spending Sunday reorganizing folders instead of writing notes.
 3. **Copy-paste** — the words must go through your own head or nothing is encoded.
 4. **Write-only memory** — never rereading. Schedule the reread; that's where insight lives.
 
-## The one question to ask on every note
+## ❓ The one question to ask on every note
 
 > **"What does this connect to?"**
 
 If nothing — either you don't understand it yet, or you don't actually need it.
 
-## Progressive summarization (for long sources)
+## 📚 Progressive summarization (for long sources)
 
 1. Capture the passage
 2. **Bold** the parts that matter
@@ -56,6 +56,6 @@ If nothing — either you don't understand it yet, or you don't actually need it
 
 Do layers 1–2 while reading. Layers 3–5 only when you return to the note for a reason. Never do all five up front — that's busywork.
 
-## Related
+## 🔗 Related
 - [[Thinking Toolkit]]
 - [[START-HERE]]

@@ -5,7 +5,7 @@ tags: [meta]
 
 # ❓ FAQ
 
-## Task, project, area or idea?
+## 🧭 Task, project, area or idea?
 
 | | Does it end? | Example |
 | --- | --- | --- |
@@ -15,7 +15,7 @@ tags: [meta]
 | **Area** | Never | *Health* |
 | **Idea** | You haven't decided yet | *Maybe learn the guitar* |
 
-## How do I add a subject?
+## 📚 How do I add a subject?
 
 1. Make a folder in `04_Resources/Subjects`, for example `Physics`.
 2. In it, make a note with the same name and insert the template `T - Subject`.
@@ -23,7 +23,7 @@ tags: [meta]
 
 When the course is over, move the folder to `07_Archive`.
 
-## Do I have to fill in all the numbers in the daily note?
+## 🔢 Do I have to fill in all the numbers in the daily note?
 
 No. An empty one is just left out. Write only the number, without words, or it can't be added up. Hours of sleep are worked out for you from `last_bed_time` and `wake_up`.
 
@@ -38,53 +38,53 @@ No. An empty one is just left out. Write only the number, without words, or it c
 | `research_min` | Minutes of your own research |
 | `fitness_min` | Minutes of sport, walking or exercise |
 
-## Where do longer notes go?
+## 📝 Where do longer notes go?
 
 The daily note is meant to take 2 minutes: a few words under each question, and leave a question empty if it doesn't fit today. Write more only when you want to, under *Notes*. A class gets a `T - Class Note`, a book a `T - Book Note`, and something you want to find out a `T - Question`.
 
-## Where do I write down money?
+## 💰 Where do I write down money?
 
 Not every day. Make one page a month with the template `T - Money Month`, in `02_Areas/Money-and-Finance`, and add a line every few days.
 
-## Can I use handwritten notes?
+## ✍️ Can I use handwritten notes?
 
 Yes. Take a photo and paste it into the class note. Still type the *In one sentence* line and the three questions: that's the part that makes you remember.
 
-## Can I use this on my phone in class?
+## 📱 Can I use this on my phone in class?
 
 Yes, once the vault is on your phone. The notebook icon writes down a line. The toolbar above the keyboard has headings, lists, checkboxes and the paper clip for photos.
 
-## Where are the Active and Someday folders?
+## 📁 Where are the Active and Someday folders?
 
 You don't need them. Every folder in `03_Projects` is a project, and `status` in its note says how it stands: `active`, `someday`, `waiting` or `done`. When it's finished, move the folder to `07_Archive`.
 
-## Where do my tasks go?
+## ✅ Where do my tasks go?
 
 - **In a project:** under `## Tasks` in the project's note.
 - **Without a project:** in [[Tasks Inbox]].
 - **In any other note:** they can stay there. [[Home]] lists every open task.
 
-## What does `[est:: 15m]` mean?
+## ⏱️ What does `[est:: 15m]` mean?
 
 It says the task takes about 15 minutes. You can leave it out. The Yukti plugin uses it to tell you what still fits today.
 
-## How do I make a weekly or monthly note?
+## 📅 How do I make a weekly or monthly note?
 
 Make a new note in `01_Journal/Weekly`, name it `2027-W02`, then `Ctrl+P` → **Insert template** → `T - Weekly Review`.
 
-## Can I rename the folders?
+## 🏷️ Can I rename the folders?
 
 Yes. For the journal, put the new name in Settings → Daily notes too. For the others, only the lists on [[Home]] and Yukti's settings use the names.
 
-## A task has disappeared from Yukti
+## 🔍 A task has disappeared from Yukti
 
 A task older than 14 days with no date waits in Yukti → **Review**. Give it a date, do it, or delete it.
 
-## A checklist shows up as tasks
+## 📋 A checklist shows up as tasks
 
 Add `tasks: false` to that note's properties. The review templates already have it.
 
-## Which timer do I use?
+## ⏲️ Which timer do I use?
 
 The **crosshair** for a task or a routine. The **play icon** (Day Logger) for everything else, such as travel or a call. Only one runs at a time.
 

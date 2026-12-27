@@ -7,7 +7,7 @@ tags: [meta/dashboard]
 
 `Capture → Fleeting → Literature → Permanent → Use it`
 
-## Fleeting: decide within a week
+## ⚡ Fleeting: decide within a week
 ```base
 filters:
   and:
@@ -24,7 +24,7 @@ views:
         direction: ASC
 ```
 
-## Literature: notes about a source
+## 📚 Literature: notes about a source
 ```base
 filters:
   and:
@@ -43,7 +43,7 @@ views:
     limit: 20
 ```
 
-## Permanent: ideas in my own words
+## 💎 Permanent: ideas in my own words
 ```base
 filters:
   and:
@@ -61,7 +61,7 @@ views:
         direction: DESC
 ```
 
-## Open questions
+## ❓ Open questions
 ```base
 filters:
   and:
@@ -79,7 +79,7 @@ views:
         direction: DESC
 ```
 
-## Mental models
+## 🧠 Mental models
 ```base
 filters:
   and:

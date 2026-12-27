@@ -5,7 +5,7 @@ tags: [meta/dashboard]
 
 # 🎓 Study Hub
 
-## My subjects
+## 📚 My subjects
 ```base
 filters:
   and:
@@ -23,7 +23,7 @@ views:
         direction: ASC
 ```
 
-## Class notes to revise
+## 🔁 Class notes to revise
 ```base
 filters:
   and:
@@ -44,7 +44,7 @@ views:
     limit: 15
 ```
 
-## Newest class notes
+## 📝 Newest class notes
 ```base
 filters:
   and:
@@ -63,7 +63,7 @@ views:
     limit: 15
 ```
 
-## Exams coming up
+## 📅 Exams coming up
 ```base
 filters:
   and:
@@ -84,7 +84,7 @@ views:
 
 ---
 
-## Four weeks before an exam
+## 🗓️ Four weeks before an exam
 | When | Do |
 | --- | --- |
 | 4 weeks | List the topics. Mark each one: know it, partly, not yet |
@@ -93,7 +93,7 @@ views:
 | 1 week | Only mistakes and formulas. One last full paper |
 | The night before | Pack the bag: hall ticket, ID, pens, water. Sleep |
 
-## In the exam
+## ✍️ In the exam
 1. Read the whole paper first.
 2. Start with what you know. Leave hard ones for later.
 3. Watch the clock: minutes ÷ marks tells you how long each mark may take.

@@ -8,7 +8,7 @@ tags: [journal/weekly]
 
 # Week {{date:ww, gggg}}
 
-## Clear the decks
+## 🧹 Clear the decks
 - [ ] `00_Inbox` is empty
 - [ ] Every old task is done, dated or deleted
 - [ ] Every project has a next task
@@ -16,7 +16,7 @@ tags: [journal/weekly]
 - [ ] Phone photos of the board or notes saved in the right subject
 - [ ] Bag, clothes and room ready for Monday
 
-## My week in numbers
+## 📈 My week in numbers
 ```base
 formulas:
   woke: 'if(wake_up, date(wake_up).format("HH:mm"))'
@@ -62,23 +62,23 @@ views:
       energy_out_of_5: Average of filled days
 ```
 
-## Subjects
+## 📚 Subjects
 | Subject | Missed a class? | Behind? | Next step |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## What went well this week
+## 🌟 What went well this week
 - 
 
-## What slipped, and the real reason
+## 🔧 What slipped, and the real reason
 | What | Real reason (not "no time") |
 | --- | --- |
 |  |  |
 
-## What I learned
+## 💡 What I learned
 - 
 
-## Moving forward
+## 🚀 Moving forward
 *Two honest answers are enough.*
 
 - **What is stuck, and the first small step:** 
@@ -88,7 +88,7 @@ views:
 - **An idea from a book or my own research that I used:** 
 - **One step for my future work:** 
 
-## Area check-in
+## 🧭 Area check-in
 Rate 1 to 5. Anything at 2 or below gets one action next week.
 
 | Area | Score | Note |
@@ -104,7 +104,7 @@ Rate 1 to 5. Anything at 2 or below gets one action next week.
 | Creativity & Output |  |  |
 | Philosophy & Self |  |  |
 
-## Next week
+## ➡️ Next week
 **The one thing that would make next week a success:** 
 
 **Top 3:**

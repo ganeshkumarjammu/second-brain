@@ -12,28 +12,28 @@ confidence: medium
 > [!abstract] The idea in one sentence
 > <!-- Write it as a CLAIM, not a topic. If you can't state it in one sentence, you don't understand it yet. -->
 
-## Explanation
+## 📖 Explanation
 <!-- Your own words. Assume the reader has never seen the source. -->
 
 
-## Why it matters / where it applies
+## 🎯 Why it matters / where it applies
 
 
-## Evidence & examples
+## 🔍 Evidence & examples
 -
 
-## Counter-argument / when this breaks
+## ⚖️ Counter-argument / when this breaks
 <!-- A note without this section is propaganda, not thinking. -->
 
 
-## Connections
+## 🔗 Connections
 - Builds on:: [[ ]]
 - Contradicts:: [[ ]]
 - Similar to:: [[ ]]
 - Applies to:: [[ ]]
 
-## Source
+## 📚 Source
 - [[ ]]
 
-## Open questions
+## ❓ Open questions
 - [[ ]]

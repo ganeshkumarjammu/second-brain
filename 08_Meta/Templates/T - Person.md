@@ -15,23 +15,23 @@ tags: [type/person]
 | **Subject or work** |  |
 | **Birthday** |  |
 
-## What they like
+## 💛 What they like
 - 
 
-## What they are good at
+## 🌟 What they are good at
 - 
 
-## What is hard for them right now
+## 🌧️ What is hard for them right now
 - 
 
-## What I can help them with
+## 🤝 What I can help them with
 - 
 
-## What I can learn from them
+## 💡 What I can learn from them
 - 
 
-## When we talked
+## 💬 When we talked
 - {{date:YYYY-MM-DD}}: 
 
-## To do
+## ✅ To do
 - [ ] 

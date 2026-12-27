@@ -13,7 +13,7 @@ tags: [type/decision]
 **What I must decide, and by when:** 
 **Can I change it later?** yes / no. If yes, decide fast. If no, take your time.
 
-## Choices
+## 🔀 Choices
 | Choice | Good | Bad | Cost |
 | --- | --- | --- | --- |
 | A |  |  |  |
@@ -22,11 +22,11 @@ tags: [type/decision]
 
 **Who I asked:** 
 
-## What I chose, and why
+## ✅ What I chose, and why
 
 
 **What I think will happen:** 
 
-## Later
+## ⏳ Later
 **What really happened:** 
 **Lesson:** 

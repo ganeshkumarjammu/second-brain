@@ -16,4 +16,4 @@ tags: [type/project]
 - [ ] Choose one health goal for this semester [est:: 10m]
 - [ ] Save the emergency numbers in Emergency Contacts [est:: 10m]
 
-## Notes
+## 📝 Notes

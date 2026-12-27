@@ -17,4 +17,4 @@ tags: [type/project]
 - [ ] Solve one past paper [est:: 2h]
 - [ ] List the 3 topics that cost me the most marks [est:: 20m]
 
-## Notes
+## 📝 Notes

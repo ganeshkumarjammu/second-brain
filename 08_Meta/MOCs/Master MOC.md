@@ -8,7 +8,7 @@ tags: [meta/moc]
 A **MOC (Map of Content)** is a hand-curated index. Folders hold notes; MOCs give them *meaning*.
 Rule of thumb: **when a topic has 5+ notes, give it a MOC.**
 
-## Life areas
+## 🌳 Life areas
 - [[Health and Fitness|🏃 Health & Fitness]]
 - [[Mind and Learning|🧠 Mind & Learning]]
 - [[Career and Work|💼 Career & Work]]
@@ -20,7 +20,7 @@ Rule of thumb: **when a topic has 5+ notes, give it a MOC.**
 - [[Philosophy and Self|🕯 Philosophy & Self]]
 - [[Home and Environment|🏡 Home & Environment]]
 
-## Life basics
+## 🧰 Life basics
 - [[Money Basics|💰 Money]]
 - [[Health Basics|🩺 Health]]
 - [[Food and Cooking Basics|🍳 Food and cooking]]
@@ -30,23 +30,23 @@ Rule of thumb: **when a topic has 5+ notes, give it a MOC.**
 - [[Writing to Teachers and Offices|✉️ Writing to teachers and offices]]
 - [[Emergency Contacts|🚨 Emergency contacts]]
 
-## Dashboards
+## 📊 Dashboards
 - [[Home|🏠 Home]]
 - [[Study Hub|🎓 Study Hub]]
 - [[Review Hub|🔁 Review Hub]]
 - [[Knowledge|🧠 Knowledge]]
 - [[Reading|📚 Reading]]
 
-## Method notes
+## 📖 Method notes
 - [[START-HERE]]
 - [[How to Take Smart Notes|✍️ How to take smart notes]]
 - [[Thinking Toolkit|🧰 Thinking toolkit]]
 
-## Topic MOCs
+## 🗺️ Topic MOCs
 <!-- Create as your vault grows. Examples: -->
 - [[ ]] 
 
-## All MOCs
+## 🗂️ All MOCs
 ```base
 filters:
   and:

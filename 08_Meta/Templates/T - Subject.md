@@ -13,12 +13,12 @@ tags: [type/subject]
 **What I want to score:** 
 **How the marks are split:** 
 
-## Topics
+## 📋 Topics
 | Topic | Understood | Practised | Marks in past papers |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## My notes for this subject
+## 📝 My notes for this subject
 ```base
 filters:
   and:
@@ -36,14 +36,14 @@ views:
         direction: DESC
 ```
 
-## Mistakes
+## 🔧 Mistakes
 <!-- topic - what I missed - the rule. Solve each one again after 3 days. -->
 - 
 
-## Past papers
+## 📄 Past papers
 | Paper | Date | Score | Weakest topic |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## Links and files
+## 🔗 Links and files
 - 

@@ -18,4 +18,4 @@ tags: [type/project]
 - [ ] Show it to someone outside the team and ask what is not clear [est:: 30m]
 - [ ] Go through every page once more before handing it in [est:: 45m]
 
-## Notes
+## 📝 Notes

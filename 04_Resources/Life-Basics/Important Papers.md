@@ -23,7 +23,7 @@ Keep the **original** in one folder, a **photocopy** in another place, and a **s
 | Room or rent agreement |  |  |  |
 | Driving licence |  |  |  |
 
-## Good to know
+## 💡 Good to know
 - Keep 6 passport photos and a pen in the folder.
 - Write down dates that run out, and put a task 2 months earlier.
 - On a copy, write what it's for and the date, so nobody can use it for something else.

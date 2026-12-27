@@ -10,19 +10,19 @@ tags: [journal/semester]
 
 **If only one thing goes well this semester, it should be:** 
 
-## Subjects
+## 📚 Subjects
 | Subject | What I want to score | Hard part | Exam date |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## Weekly timetable
+## 🗓️ Weekly timetable
 | | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Morning |  |  |  |  |  |  |  |
 | Afternoon |  |  |  |  |  |  |  |
 | Evening |  |  |  |  |  |  |  |
 
-## Dates I can't miss
+## 📌 Dates I can't miss
 | Date | What |
 | --- | --- |
 |  | Fees |
@@ -30,7 +30,7 @@ tags: [journal/semester]
 |  | Tests and exams |
 |  | Scholarship |
 
-## Money for the semester
+## 💰 Money for the semester
 | | Planned | Real |
 | --- | --- | --- |
 | Fees |  |  |
@@ -38,7 +38,7 @@ tags: [journal/semester]
 | Travel |  |  |
 | Food and room |  |  |
 
-## At the end
+## 🏁 At the end
 - **What worked:** 
 - **What didn't work:** 
 - **What I'll change next semester:** 

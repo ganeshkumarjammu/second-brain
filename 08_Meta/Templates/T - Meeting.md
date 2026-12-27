@@ -11,17 +11,17 @@ tags: [type/meeting]
 **With:** 
 **Why we meet:** group study / team project / teacher / interview
 
-## Notes
+## 📝 Notes
 - 
 
-## What the others think, in my own words
+## 💬 What the others think, in my own words
 <!-- Ask them if you understood it right. -->
 - 
 
-## What we decided
+## ✅ What we decided
 - 
 
-## Who does what
+## 👥 Who does what
 - [ ] Me: 
 - Others (what each one is good at): 
 

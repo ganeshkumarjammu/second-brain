@@ -13,7 +13,7 @@ tags: [meta/dashboard]
 | Every semester | 1 hour | A plan from `T - Semester Plan`, and the checklist below |
 | Every year | Half a day | A yearly note from `T - Yearly Review` |
 
-## My reviews
+## 🔁 My reviews
 ```base
 filters:
   and:
@@ -33,7 +33,7 @@ views:
 
 > **With the Yukti plugin:** *Plan tomorrow* helps every evening, *Review* lists your old tasks, and `Ctrl+P` → *Routines this year* shows every routine.
 
-## End of semester checklist
+## 🎓 End of semester checklist
 - [ ] Read the monthly reviews again. What keeps repeating?
 - [ ] Give each area a score. Choose the 2 weakest for next semester
 - [ ] Move finished projects and old subjects to `07_Archive`
@@ -42,7 +42,7 @@ views:
 - [ ] Put mark sheets and receipts in the folder, and scan them: [[Important Papers]]
 - [ ] Make the plan for the next semester
 
-## Is this vault still helping?
+## 🩺 Is this vault still helping?
 | Sign | Good |
 | --- | --- |
 | Daily notes a week | 5 or more |

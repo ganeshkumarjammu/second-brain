@@ -16,4 +16,4 @@ tags: [type/project]
 - [ ] List every assignment and lab record of this semester with its last day [est:: 20m]
 - [ ] Start the one that is due first [est:: 45m]
 
-## Notes
+## 📝 Notes

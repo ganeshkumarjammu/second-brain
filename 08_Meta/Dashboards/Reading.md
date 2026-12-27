@@ -7,7 +7,7 @@ tags: [meta/dashboard]
 
 > Books outside your college subjects. What you read for a class is on [[Study Hub]].
 
-## Pages and research, last 14 days
+## 📈 Pages and research, last 14 days
 *From `reading_min`, `pages_read` and `research_min` at the top of your daily notes.*
 
 ```base
@@ -33,7 +33,7 @@ views:
       research_min: Sum
 ```
 
-## Reading now
+## 📖 Reading now
 ```base
 filters:
   and:
@@ -48,7 +48,7 @@ views:
       - started
 ```
 
-## Finished
+## 🏁 Finished
 ```base
 filters:
   and:
@@ -64,7 +64,7 @@ views:
       - rating
 ```
 
-## To read
+## 📚 To read
 ```base
 filters:
   and:
@@ -79,7 +79,7 @@ views:
       - kind
 ```
 
-## Articles, videos and courses
+## 🎬 Articles, videos and courses
 ```base
 filters:
   and:
@@ -100,7 +100,7 @@ views:
 
 ---
 
-## Rules that make reading actually pay off
+## 📏 Rules that make reading actually pay off
 
 1. **No note, no read.** If a book doesn't produce at least one Literature note, you didn't read it — you looked at it.
 2. **Quit books.** 50 pages in, if it isn't worth your time, stop. Sunk cost is not a reading strategy.

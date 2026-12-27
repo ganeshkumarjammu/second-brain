@@ -15,7 +15,7 @@ It works on a computer and a phone, without internet or an account. Your notes a
 
 > Not a student? Use [`daily-log-and-tasks`](https://github.com/ganeshkumarjammu/second-brain/tree/daily-log-and-tasks), or the simpler [`daily-log`](https://github.com/ganeshkumarjammu/second-brain/tree/daily-log).
 
-## What you can do with it
+## ✨ What you can do with it
 
 - **Studies:** one folder for each subject, class notes with your own test questions, a list of notes to revise, your mistakes, exam dates
 - **Tasks:** assignments and projects with their last days, and what to do today
@@ -24,7 +24,7 @@ It works on a computer and a phone, without internet or an account. Your notes a
 - **Health:** fitness minutes, wake-up time and hours of sleep, worked out for you
 - **Life basics:** short pages about money, health, cooking, your room, important papers, staying safe, and writing to teachers
 
-## Start in 4 steps
+## 🚀 Start in 4 steps
 
 You need Obsidian 1.9 or newer (free).
 
@@ -33,7 +33,7 @@ You need Obsidian 1.9 or newer (free).
 3. When Obsidian asks if you trust the author, choose **Trust author and enable plugins**. If it doesn't ask: Settings → Community plugins → **Turn on community plugins**.
 4. Click the **board icon** on the left. That's Yukti: open **Projects** and you'll see the examples.
 
-## Make it yours
+## 🎨 Make it yours
 
 1. **Emergency contacts:** fill in the first five in `06_People`.
 2. **Subjects:** in `04_Resources/Subjects`, make one folder for each subject, like *Example Subject*. Add the exam dates.
@@ -43,7 +43,7 @@ You need Obsidian 1.9 or newer (free).
 
 You don't have to use everything. *START-HERE* and *First 30 Days* add it a little at a time.
 
-## Every day
+## ☀️ Every day
 
 | I want to… | Do this |
 | --- | --- |
@@ -66,7 +66,7 @@ You can add details to any task:
     - [ ] a step (press Tab to indent it)
 ```
 
-## The folders
+## 📁 The folders
 
 ```
 00_Inbox/        Anything you can't place yet. Empty it once a week
@@ -81,7 +81,7 @@ You can add details to any task:
 START-HERE.md    How it all works, on one page
 ```
 
-## If something is wrong
+## 🛠️ If something is wrong
 
 | Problem | Fix |
 | --- | --- |
@@ -93,12 +93,12 @@ START-HERE.md    How it all works, on one page
 
 More answers are in [`08_Meta/FAQ.md`](08_Meta/FAQ.md).
 
-## Good to know
+## 💡 Good to know
 
 - **Private:** the plugins never go online. If you put your own vault on GitHub, make that repository private, because it holds your diary, your money notes and phone numbers. Never write passwords, PINs or card numbers in it.
 - **On a phone:** copy or sync the whole folder, with the hidden `.obsidian` folder, and turn on community plugins there once.
 - **To update a plugin:** copy the new `main.js`, `manifest.json` and `styles.css` over the old ones in `.obsidian/plugins/`. Keep `data.json`, which holds your settings.
 
-## License
+## 📜 License
 
 [MIT No Attribution](LICENSE) for this vault: use it, change it, share it. A link back is welcome, not required. The Soft Paper theme by Nick Milo is under GPL-3.0.

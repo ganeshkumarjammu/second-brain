@@ -16,4 +16,4 @@ tags: [type/project]
 - [ ] Write down what I get and what I must pay each month [est:: 20m]
 - [ ] Note the last days for fees and scholarships [est:: 15m]
 
-## Notes
+## 📝 Notes

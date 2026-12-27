@@ -8,14 +8,14 @@ tags: [meta]
 **Rule: capture fast, sort later.** Anything you can't file in 5 seconds goes here.
 Empty this to zero every week. Non-negotiable — an inbox that's never emptied stops being trusted, and an untrusted inbox stops being used.
 
-## Quick capture
+## ⚡ Quick capture
 <!-- Dump lines here. Process during the weekly review. -->
 <!-- If the line is an idea, start it with #idea so it shows up on the Home page. -->
 - 
 
 ---
 
-## Processing decision tree
+## 🧭 Processing decision tree
 For each item ask: **what is this, and what do I do with it?**
 
 | It is... | Send it to |

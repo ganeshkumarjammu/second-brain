@@ -18,4 +18,4 @@ tags: [type/project]
 ## Tasks
 - [ ] 
 
-## Notes
+## 📝 Notes

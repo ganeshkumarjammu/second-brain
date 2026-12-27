@@ -14,36 +14,36 @@ tags: [journal/daily]
 
 # {{date:dddd, DD MMMM YYYY}}
 
-## Start of the day
-**What am I thankful for this morning?**
+## 🌅 Start of the day
+**🙏 What am I thankful for this morning?**
 
 
-## Tasks today
+## ✅ Tasks today
 - [ ] 
 
 > [!todo]- My task list
-> ![[Tasks Inbox#Inbox tasks]]
+> ![[Tasks Inbox#📥 Inbox tasks]]
 
-## Log
+## 🕒 Log
 - 
 
-## End of the day
-**What went well today, and who or what made my day better?**
+## 🌙 End of the day
+**🌟 What went well today, and who or what made my day better?**
 
 
-**What did not go well, and what will I try next time?**
+**🔧 What did not go well, and what will I try next time?**
 
 
-**Which challenge or discomfort am I grateful for today?**
+**💪 Which challenge or discomfort am I grateful for today?**
 
 
-**What new things did I learn today?**
+**💡 What new things did I learn today?**
 
 
-**What did I do for my family or others?**
+**🏠 What did I do for my family or others?**
 
 
-**What one thing from today do I want to remember forever?**
+**💎 What one thing from today do I want to remember forever?**
 
 
-## Notes
+## 📝 Notes

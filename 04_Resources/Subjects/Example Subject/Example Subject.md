@@ -15,13 +15,13 @@ tags: [type/subject]
 **What I want to score:** 
 **How the marks are split:** 
 
-## Topics
+## 📋 Topics
 | Topic | Understood | Practised | Marks in past papers |
 | --- | --- | --- | --- |
 | Percentages | yes | 10 problems | 5 |
 | Probability | partly | not yet | 8 |
 
-## My notes for this subject
+## 📝 My notes for this subject
 ```base
 filters:
   and:
@@ -39,14 +39,14 @@ views:
         direction: DESC
 ```
 
-## Mistakes
+## 🔧 Mistakes
 <!-- topic - what I missed - the rule. Solve each one again after 3 days. -->
 - Percentages - used the new price as the base - the base is always the old value
 
-## Past papers
+## 📄 Past papers
 | Paper | Date | Score | Weakest topic |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## Links and files
+## 🔗 Links and files
 - 

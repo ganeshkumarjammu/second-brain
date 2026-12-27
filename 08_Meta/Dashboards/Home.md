@@ -7,7 +7,7 @@ tags: [meta/dashboard]
 
 > [!tip] Keep this page open: right-click its tab → **Pin**.
 
-## Today
+## ☀️ Today
 | I want to… | Do this |
 | --- | --- |
 | See what to do | *Tasks today* in the daily note |
@@ -19,7 +19,7 @@ tags: [meta/dashboard]
 
 *Yukti, the board icon on the left, shows today's tasks, your projects and your routines.*
 
-## Exams coming up
+## 📅 Exams coming up
 *Write `exam_date` in a subject's note, and it shows up here.*
 
 ```base
@@ -40,7 +40,7 @@ views:
         direction: ASC
 ```
 
-## Class notes to revise
+## 🔁 Class notes to revise
 *Notes older than 3 days that aren't ticked `revised`. Answer your own questions first, then tick it.*
 
 ```base
@@ -63,7 +63,7 @@ views:
     limit: 15
 ```
 
-## Projects
+## 📁 Projects
 ```base
 filters:
   and:
@@ -82,12 +82,12 @@ views:
         direction: ASC
 ```
 
-## Open tasks
+## ✅ Open tasks
 ```query
 task-todo:/[^\s\[\]*-]/ -path:08_Meta -path:07_Archive -file:README
 ```
 
-## My last 7 days
+## 📈 My last 7 days
 *From the top of your daily notes.*
 
 ```base
@@ -134,7 +134,7 @@ views:
       energy_out_of_5: Average of filled days
 ```
 
-## Ideas
+## 💡 Ideas
 ```query
 tag:#idea -path:08_Meta -file:Inbox
 ```

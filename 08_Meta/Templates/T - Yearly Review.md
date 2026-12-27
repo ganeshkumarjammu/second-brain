@@ -7,16 +7,16 @@ tags: [journal/yearly]
 
 # My year {{date:YYYY}}
 
-## The year on one page
+## 📅 The year on one page
 
 
-## What I'm proud of
+## 🏆 What I'm proud of
 1. 
 
-## My biggest mistakes, and the lesson from each
+## 🔧 My biggest mistakes, and the lesson from each
 1. 
 
-## Where I got better
+## 📈 Where I got better
 | | Start of the year | End of the year |
 | --- | --- | --- |
 | Studies |  |  |
@@ -25,10 +25,10 @@ tags: [journal/yearly]
 | Money |  |  |
 | Friends and family |  |  |
 
-## People who helped me
+## 🙏 People who helped me
 - 
 
-## Hard questions
+## ❓ Hard questions
 - What did I keep putting off, and why?
 - What did I say yes to only because others did?
 - Am I studying this because I want to? What would I choose today?
@@ -37,7 +37,7 @@ tags: [journal/yearly]
 - Who is doing better because I was there?
 - What keeps running well even when I'm not looking after it?
 
-## Next year
+## ➡️ Next year
 - **Theme:** 
 - **Three results that would make it a great year:** 
 - **What I will stop:** 

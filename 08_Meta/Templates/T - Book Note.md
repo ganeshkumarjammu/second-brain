@@ -19,24 +19,24 @@ tags: [type/literature, source/book]
 
 **The book in 3 lines:** 
 
-## Ideas worth keeping
+## 💡 Ideas worth keeping
 | Page | Idea, in my own words | Where I can use it |
 | --- | --- | --- |
 |  |  |  |
 
-## A person in this book
+## 👤 A person in this book
 <!-- Real or made up. What did they do when it was hard? What would I have done? -->
 - 
 
-## Lines I like
+## 💬 Lines I like
 > 
 
-## Where I don't agree
+## 🤔 Where I don't agree
 - 
 
-## What I will try
+## 🎯 What I will try
 - [ ] 
 
-## After two weeks
+## ⏳ After two weeks
 - **Did I try it, and what happened:** 
 - **Who I told about this book:** 

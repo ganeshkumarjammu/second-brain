@@ -8,7 +8,7 @@ tags: [meta]
 
 Don't use everything on day one. Add a little each week.
 
-## Week 1: write
+## ✏️ Week 1: write
 - [ ] Fill in [[Emergency Contacts]]
 - [ ] Make a folder and a note for each subject
 - [ ] Keep 2 to 4 projects and delete the others
@@ -16,27 +16,27 @@ Don't use everything on day one. Add a little each week.
 
 **Done well = 5 daily notes.**
 
-## Week 2: study
+## 📚 Week 2: study
 - [ ] Write one class note a day, with 3 questions to test yourself
 - [ ] Put every assignment and exam date in
 - [ ] Do the first weekly review: 30 minutes on Sunday
 
 **Done well = no last day is only in your head.**
 
-## Week 3: money and health
+## 💰 Week 3: money and health
 - [ ] Make this month's money page and write what you spend for 7 days
 - [ ] Fill in pages read and fitness minutes for 7 days
 - [ ] Add one small routine in Yukti: sleep on time, a walk, 10 minutes of revision
 
 **Done well = you know where your money went.**
 
-## Week 4: look back
+## 🔁 Week 4: look back
 - [ ] Do the monthly review
 - [ ] Solve every old mistake again
 - [ ] Check where your papers are: [[Important Papers]]
 - [ ] Delete the folders and templates you never opened
 
-## To keep it going
+## 🌱 To keep it going
 1. **On a bad day, write one line.** That's enough.
 2. **In exam weeks, use only *Tasks today* and the *Log*.** The rest can wait.
 3. **Don't decorate the vault instead of studying.**

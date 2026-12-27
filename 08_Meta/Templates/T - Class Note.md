@@ -10,19 +10,19 @@ tags: [type/class-note]
 
 **In one sentence:** 
 
-## Notes
+## 📝 Notes
 
 
-## Formulas and words to remember
+## 🧮 Formulas and words to remember
 - 
 
-## One example, solved by me
+## ✏️ One example, solved by me
 
 
-## Questions I still have
+## ❓ Questions I still have
 - 
 
-## Test myself
+## 🎯 Test myself
 <!-- Write 3 questions. In 3 days, answer them without looking, then tick "revised" at the top. -->
 1. 
 2. 

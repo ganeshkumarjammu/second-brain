@@ -8,7 +8,7 @@ tags: [type/reference, area/relationships]
 
 **Say who you are, what you need, and by when.** Keep it short, be polite, and read it once more before you send it.
 
-## Asking for help
+## 🙋 Asking for help
 > Subject: Question about [topic], [class and roll number]
 >
 > Dear [name],
@@ -18,7 +18,7 @@ tags: [type/reference, area/relationships]
 > Thank you,
 > [name]
 
-## Asking for more time
+## ⏳ Asking for more time
 > Dear [name],
 >
 > I can't hand in [work] by [date] because [short, true reason]. I have finished [part]. May I hand it in by [new date]?
@@ -26,7 +26,7 @@ tags: [type/reference, area/relationships]
 > Thank you,
 > [name], [roll number]
 
-## Asking for an internship
+## 💼 Asking for an internship
 > Subject: Internship in [month], [your course]
 >
 > Dear [name],
@@ -36,7 +36,7 @@ tags: [type/reference, area/relationships]
 > Thank you for your time,
 > [name], [phone]
 
-## Good to know
+## 💡 Good to know
 - Ask early. The day before is too late.
 - No answer after a week? Send one friendly reminder.
 - Say thank you afterwards, and tell them how it went.

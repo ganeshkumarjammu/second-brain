@@ -16,4 +16,4 @@ tags: [type/project]
 - [ ] Choose one small thing to make or learn [est:: 10m]
 - [ ] Spend the first half hour on it [est:: 30m]
 
-## Notes
+## 📝 Notes
